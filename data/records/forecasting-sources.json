@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ts-arena",
+    "name": "TS-Arena",
+    "url": "https://ts-arena.live/",
+    "maintainer": "Paderborn University (DAG group)",
+    "ordering": "Arena rank (API field 'rank'); reference track only",
+    "retrieved": "2026-12-28",
+    "entries": 47
+  },
+  {
+    "id": "boom",
+    "name": "BOOM",
+    "url": "https://huggingface.co/spaces/Datadog/BOOM",
+    "maintainer": "Datadog",
+    "ordering": "Rank ascending (mean rank over series)",
+    "retrieved": "2026-12-28",
+    "entries": 23
+  },
+  {
+    "id": "cref",
+    "name": "CREF",
+    "url": "https://huggingface.co/spaces/autogluon/fev-bench",
+    "maintainer": "AWS",
+    "ordering": "MASE skill score descending (Live mode, overall board)",
+    "retrieved": "2026-12-28",
+    "entries": 26
+  },
+  {
+    "id": "impermanent",
+    "name": "Impermanent",
+    "url": "https://impermanent.timecopilot.dev/",
+    "maintainer": "TimeCopilot",
+    "ordering": "Order of the page's summary table",
+    "retrieved": "2026-12-28",
+    "entries": 18
+  },
+  {
+    "id": "cafe",
+    "name": "CAFE (Forgis)",
+    "url": "https://huggingface.co/spaces/Forgis/CAFE-leaderboard",
+    "maintainer": "Forgis",
+    "ordering": "FE score descending (forecasting events, chance-normalised AUROC)",
+    "retrieved": "2026-12-28",
+    "entries": 21
+  },
+  {
+    "id": "gift-eval",
+    "name": "GIFT-Eval",
+    "url": "https://huggingface.co/spaces/Salesforce/GIFT-Eval",
+    "maintainer": "Salesforce AI Research",
+    "ordering": "Leakage group (No, Yes, N/A), then mean MASE rank ascending",
+    "retrieved": "2026-12-28",
+    "entries": 211
+  },
+  {
+    "id": "fev-bench",
+    "name": "fev-bench",
+    "url": "https://huggingface.co/spaces/autogluon/fev-bench",
+    "maintainer": "AWS (AutoGluon team)",
+    "ordering": "Win rate on SQL, descending (Space default view)",
+    "retrieved": "2026-12-28",
+    "entries": 42
+  },
+  {
+    "id": "time",
+    "name": "TIME",
+    "url": "https://huggingface.co/spaces/Real-TSF/TIME-leaderboard",
+    "maintainer": "Real-TSF (authors of the TIME benchmark)",
+    "ordering": "MASE normalised by Seasonal Naive, geometric mean, ascending",
+    "retrieved": "2026-12-28",
+    "entries": 56
+  }
+]

@@ -1,0 +1,6 @@
+# numpy: TIME publishes its metrics as .npz arrays.
+# pandas: reproduces the sources' own ranking code (for example GIFT-Eval's rank(method="average")).
+# pyyaml: fev-bench keeps its model metadata in models.yaml.
+numpy>=1.26
+pandas>=2.0
+pyyaml>=6.0

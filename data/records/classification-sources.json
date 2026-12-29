@@ -1,0 +1,20 @@
+[
+  {
+    "id": "tsc-fm",
+    "name": "TSC-FM",
+    "url": "https://tsc-fm.github.io/leaderboard/",
+    "maintainer": "DMIR Lab (Guangdong University of Technology) and Huawei Noah's Ark Lab",
+    "ordering": "Overall track, rank by average accuracy descending",
+    "retrieved": "2026-12-28",
+    "entries": 17
+  },
+  {
+    "id": "cafe",
+    "name": "CAFE (Forgis)",
+    "url": "https://huggingface.co/spaces/Forgis/CAFE-leaderboard",
+    "maintainer": "Forgis",
+    "ordering": "C score descending (classification, chance-normalised balanced accuracy)",
+    "retrieved": "2026-12-28",
+    "entries": 21
+  }
+]

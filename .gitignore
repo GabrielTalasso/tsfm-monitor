@@ -1,0 +1,56 @@
+# Claude Code: instructions, settings and local files. Kept on this machine only
+# (maintainer request, 2026-12-23).
+CLAUDE.md
+CLAUDE.local.md
+**/CLAUDE.md
+**/CLAUDE.local.md
+.claude/
+.mcp.json
+.claudeignore
+
+# Downloaded source files, re-fetched by the pipeline.
+cache/
+
+# Local experiments, not part of the site.
+experiments/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Node, if a tool is ever added
+node_modules/
+
+# Secrets and local settings
+.env
+.env.*
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+
+# Internal notes and raw copies of the sources. Kept on this machine only
+# (maintainer decision, 2026-12-29).
+data/private/
+data/snapshots/
+docs/research/
+docs/updates/
+docs/weekly-update.md

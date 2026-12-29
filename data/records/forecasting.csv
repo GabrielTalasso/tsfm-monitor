@@ -1,0 +1,446 @@
+source,order,name,label,metric,value,higher_is_better,flags,retrieved
+boom,1,toto_2.0_2.5b,,mean rank,3.876,False,"{""CRPS"": ""0.349"", ""MASE"": ""0.581""}",2026-12-28
+boom,2,toto_2.0_1b,,mean rank,3.964,False,"{""CRPS"": ""0.349"", ""MASE"": ""0.582""}",2026-12-28
+boom,3,toto_2.0_313m,,mean rank,4.258,False,"{""CRPS"": ""0.351"", ""MASE"": ""0.585""}",2026-12-28
+boom,4,toto_2.0_22m,,mean rank,5.525,False,"{""CRPS"": ""0.363"", ""MASE"": ""0.601""}",2026-12-28
+boom,5,Toto-Open-Base-1.0,,mean rank,6.939,False,"{""CRPS"": ""0.375"", ""MASE"": ""0.617""}",2026-12-28
+boom,6,toto_2.0_4m,,mean rank,7.173,False,"{""CRPS"": ""0.377"", ""MASE"": ""0.624""}",2026-12-28
+boom,7,chronos_2,,mean rank,7.39,False,"{""CRPS"": ""0.392"", ""MASE"": ""0.641""}",2026-12-28
+boom,8,timesfm_2_5_200m,,mean rank,7.702,False,"{""CRPS"": ""0.382"", ""MASE"": ""0.632""}",2026-12-28
+boom,9,moirai_1.1_base,,mean rank,10.395,False,"{""CRPS"": ""0.428"", ""MASE"": ""0.71""}",2026-12-28
+boom,10,moirai_1.1_large,,mean rank,10.743,False,"{""CRPS"": ""0.436"", ""MASE"": ""0.72""}",2026-12-28
+boom,11,moirai_1.1_small,,mean rank,11.244,False,"{""CRPS"": ""0.442"", ""MASE"": ""0.729""}",2026-12-28
+boom,12,moirai_2_small,,mean rank,11.286,False,"{""CRPS"": ""0.427"", ""MASE"": ""0.672""}",2026-12-28
+boom,13,timesfm_2_0_500m,,mean rank,11.907,False,"{""CRPS"": ""0.447"", ""MASE"": ""0.725""}",2026-12-28
+boom,14,chronos_bolt_base,,mean rank,12.339,False,"{""CRPS"": ""0.451"", ""MASE"": ""0.726""}",2026-12-28
+boom,15,chronos_bolt_small,,mean rank,12.74,False,"{""CRPS"": ""0.455"", ""MASE"": ""0.733""}",2026-12-28
+boom,16,autoarima,statistical,mean rank,17.14,False,"{""CRPS"": ""0.736"", ""MASE"": ""0.824""}",2026-12-28
+boom,17,time-moe-50M,,mean rank,17.522,False,"{""CRPS"": ""0.649"", ""MASE"": ""0.806""}",2026-12-28
+boom,18,time-moe-200M,,mean rank,17.538,False,"{""CRPS"": ""0.643"", ""MASE"": ""0.881""}",2026-12-28
+boom,19,timer,,mean rank,17.59,False,"{""CRPS"": ""0.639"", ""MASE"": ""0.796""}",2026-12-28
+boom,20,visionts,,mean rank,18.725,False,"{""CRPS"": ""0.673"", ""MASE"": ""0.988""}",2026-12-28
+boom,21,autoets,statistical,mean rank,19.352,False,"{""CRPS"": ""1.975"", ""MASE"": ""0.842""}",2026-12-28
+boom,22,autotheta,statistical,mean rank,20.235,False,"{""CRPS"": ""1.018"", ""MASE"": ""1.123""}",2026-12-28
+boom,23,seasonalnaive,statistical,mean rank,20.418,False,"{""CRPS"": ""1.0"", ""MASE"": ""1.0""}",2026-12-28
+cafe,1,ci-proto,verified,FE (chance-normalised AUROC),0.7341921170552571,True,"{""org"": ""Continuous Intelligence"", ""parameters"": ""167M""}",2026-12-28
+cafe,2,Kabosu-0.6M,verified,FE (chance-normalised AUROC),0.7329853137334188,True,"{""org"": ""Gruzver Romario Phocco Cáceres"", ""parameters"": ""0.62M""}",2026-12-28
+cafe,3,TimeJEPA-EBM,verified,FE (chance-normalised AUROC),0.7307340145111084,True,"{""org"": ""Yvann Vincent"", ""parameters"": ""1.1M""}",2026-12-28
+cafe,4,Saturn-20M,CAFE 1.0,FE (chance-normalised AUROC),0.7299301266670227,True,"{""org"": ""Forgis"", ""parameters"": ""20.8M""}",2026-12-28
+cafe,5,Saturn-10M,CAFE 1.0,FE (chance-normalised AUROC),0.724901266892751,True,"{""org"": ""Forgis"", ""parameters"": ""10.6M""}",2026-12-28
+cafe,6,Saturn-1M,CAFE 1.0,FE (chance-normalised AUROC),0.7218981424967448,True,"{""org"": ""Forgis"", ""parameters"": ""0.97M""}",2026-12-28
+cafe,7,Chronos-2,CAFE 1.0,FE (chance-normalised AUROC),0.7208236376444499,True,"{""org"": ""Amazon"", ""parameters"": ""119.5M""}",2026-12-28
+cafe,8,ci-proto-submission-1,verified,FE (chance-normalised AUROC),0.7117811044057211,True,"{""org"": ""Continuous Intelligence"", ""parameters"": ""167M""}",2026-12-28
+cafe,9,Mantis,CAFE 1.0,FE (chance-normalised AUROC),0.6935914913813274,True,"{""org"": ""Huawei Paris"", ""parameters"": ""8.1M""}",2026-12-28
+cafe,10,Tafsut-Synth,verified,FE (chance-normalised AUROC),0.6820065061251323,True,"{""org"": ""Tafsut-FM"", ""parameters"": ""102.9M""}",2026-12-28
+cafe,11,t0,CAFE 1.0,FE (chance-normalised AUROC),0.6554418047269185,True,"{""org"": ""The Forecasting Company"", ""parameters"": ""255.6M""}",2026-12-28
+cafe,12,NuTime,CAFE 1.0,FE (chance-normalised AUROC),0.6552881439526875,True,"{""org"": ""Lin et al."", ""parameters"": ""1.2M""}",2026-12-28
+cafe,13,Timestral-5M,CAFE 1.0,FE (chance-normalised AUROC),0.6528191129366557,True,"{""org"": ""Mistral AI"", ""parameters"": ""5.2M""}",2026-12-28
+cafe,14,TiRex-2,CAFE 1.0,FE (chance-normalised AUROC),0.6523622512817383,True,"{""org"": ""NX-AI"", ""parameters"": ""82.5M""}",2026-12-28
+cafe,15,Timestral-28M,CAFE 1.0,FE (chance-normalised AUROC),0.649839989344279,True,"{""org"": ""Mistral AI"", ""parameters"": ""27.8M""}",2026-12-28
+cafe,16,Timestral-209M,CAFE 1.0,FE (chance-normalised AUROC),0.6395707488059997,True,"{""org"": ""Mistral AI"", ""parameters"": ""209.3M""}",2026-12-28
+cafe,17,Timestral-123M,CAFE 1.0,FE (chance-normalised AUROC),0.6384401281674703,True,"{""org"": ""Mistral AI"", ""parameters"": ""122.6M""}",2026-12-28
+cafe,18,Toto-Open-Base-1.0,CAFE 1.0,FE (chance-normalised AUROC),0.6276031692822774,True,"{""org"": ""Datadog"", ""parameters"": ""151.3M""}",2026-12-28
+cafe,19,kumo-forecast,CAFE 1.0,FE (chance-normalised AUROC),0.6269368728001913,True,"{""org"": ""NVIDIA"", ""parameters"": ""341.2M""}",2026-12-28
+cafe,20,TimesFM-3,CAFE 1.0,FE (chance-normalised AUROC),0.6214052200317383,True,"{""org"": ""Google Research"", ""parameters"": ""330.7M""}",2026-12-28
+cafe,21,TimesFM-2.5-200M,CAFE 1.0,FE (chance-normalised AUROC),0.6080959240595499,True,"{""org"": ""Google Research"", ""parameters"": ""231.3M""}",2026-12-28
+cref,1,chronos-2,pretrained,MASE skill score,0.361128,True,"{""missing_count"": 11, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,2,toto-2-1b,pretrained,MASE skill score,0.34952,True,"{""missing_count"": 296, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,3,flowstate-r1-1,pretrained,MASE skill score,0.347319,True,"{""missing_count"": 0, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,4,timesfm-2-5,pretrained,MASE skill score,0.346157,True,"{""missing_count"": 11, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,5,dp-chronos2-sonnet-4-6,llm-based,MASE skill score,0.330716,True,"{""missing_count"": 245, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,6,tirex,pretrained,MASE skill score,0.322312,True,"{""missing_count"": 11, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,7,tabpfn-ts-3,pretrained,MASE skill score,0.321794,True,"{""missing_count"": 362, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,8,tirex-2,pretrained,MASE skill score,0.321168,True,"{""missing_count"": 625, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,9,moirai-2-small,pretrained,MASE skill score,0.303382,True,"{""missing_count"": 11, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,10,direct-prompt-opus-4-6,llm-based,MASE skill score,0.298978,True,"{""missing_count"": 117, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,11,dp-chronos2-gpt-5-6-sol,llm-based,MASE skill score,0.290953,True,"{""missing_count"": 961, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,12,timesfm-3,pretrained,MASE skill score,0.287826,True,"{""missing_count"": 1099, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,13,chronos-bolt-base,pretrained,MASE skill score,0.286829,True,"{""missing_count"": 11, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,14,agentic-kiro-cli,agentic,MASE skill score,0.286542,True,"{""missing_count"": 2000, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,15,dp-chronos2-opus-5,llm-based,MASE skill score,0.27786,True,"{""missing_count"": 962, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,16,agentic-kiro-cli-opus-5,agentic,MASE skill score,0.267616,True,"{""missing_count"": 4583, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,17,t0-gamma,pretrained,MASE skill score,0.26253,True,"{""missing_count"": 5713, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,18,direct-prompt-sonnet-4-6,llm-based,MASE skill score,0.2607,True,"{""missing_count"": 13, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,19,direct-prompt-opus-5,llm-based,MASE skill score,0.260007,True,"{""missing_count"": 958, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,20,direct-prompt-gpt-5-6-sol,llm-based,MASE skill score,0.254005,True,"{""missing_count"": 961, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,21,direct-prompt-opus-4-8,llm-based,MASE skill score,0.21503,True,"{""missing_count"": 593, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,22,direct-prompt-sonnet-5,llm-based,MASE skill score,0.140727,True,"{""missing_count"": 1083, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,23,autotheta,statistical,MASE skill score,0.091013,True,"{""missing_count"": 11, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,24,__baseline__,,MASE skill score,0.0,True,"{""missing_count"": 0, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,25,autoets,statistical,MASE skill score,-0.05557,True,"{""missing_count"": 11, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+cref,26,naive,statistical,MASE skill score,-0.23775,True,"{""missing_count"": 0, ""timestamp"": ""2026-12-28T15:11:29.768026+00:00""}",2026-12-28
+fev-bench,1,Chronos-3 (Large),pretrained,win rate (SQL),0.945609756097561,True,"{""display_name"": ""Chronos-3 (Large)"", ""org"": ""Amazon"", ""results_file"": ""chronos-3-large"", ""url"": ""https://huggingface.co/amazon/chronos-3-large""}",2026-12-28
+fev-bench,2,Chronos-3 (Base),pretrained,win rate (SQL),0.9263414634146342,True,"{""display_name"": ""Chronos-3 (Base)"", ""org"": ""Amazon"", ""results_file"": ""chronos-3-base"", ""url"": ""https://huggingface.co/amazon/chronos-3-base""}",2026-12-28
+fev-bench,3,ci-proto,pretrained,win rate (SQL),0.8497560975609757,True,"{""display_name"": ""ci-proto"", ""org"": ""Continuous Intelligence"", ""results_file"": ""ci-proto"", ""url"": ""https://huggingface.co/ContinuousIntelligence/ci-proto""}",2026-12-28
+fev-bench,4,timeh2o-v1,pretrained,win rate (SQL),0.8460975609756098,True,"{""display_name"": ""TimeH2O-v1"", ""org"": ""H2O.ai"", ""results_file"": ""timeh2o-v1"", ""url"": ""https://huggingface.co/h2oai/timeh2o-v1""}",2026-12-28
+fev-bench,5,Farda-1-224M,pretrained,win rate (SQL),0.8448780487804878,True,"{""display_name"": ""Farda-1-224M"", ""org"": ""Predict.ai (by CelMind)"", ""results_file"": ""farda-1-224m"", ""url"": ""https://github.com/CelMind/predict-ai-farda-1""}",2026-12-28
+fev-bench,6,Timestral-209M,pretrained,win rate (SQL),0.8173170731707317,True,"{""display_name"": ""Timestral-209M"", ""org"": ""Mistral AI"", ""results_file"": ""timestral-209m"", ""url"": ""https://huggingface.co/mistralai/Timestral-209M""}",2026-12-28
+fev-bench,7,chakrats-os-10m,pretrained,win rate (SQL),0.7914634146341464,True,"{""display_name"": ""ChakraTS-OS-10M"", ""org"": ""YHat Labs"", ""results_file"": ""chakrats-os-10m"", ""url"": ""https://huggingface.co/yhatlabs/ChakraTS-OS-10M""}",2026-12-28
+fev-bench,8,t0-gamma,pretrained,win rate (SQL),0.788780487804878,True,"{""display_name"": ""t0-gamma"", ""org"": ""The Forecasting Company"", ""results_file"": ""t0-gamma"", ""url"": ""https://huggingface.co/theforecastingcompany/t0-gamma""}",2026-12-28
+fev-bench,9,Simons-297M,pretrained,win rate (SQL),0.7604878048780488,True,"{""display_name"": ""Simons-297M"", ""org"": ""Abel AI Lab"", ""results_file"": ""simons-297m"", ""url"": ""https://huggingface.co/abel-lab/Simons-297M""}",2026-12-28
+fev-bench,10,timesfm-3,pretrained,win rate (SQL),0.7404878048780489,True,"{""display_name"": ""TimesFM-3"", ""org"": ""Google"", ""results_file"": ""timesfm-3"", ""url"": ""https://huggingface.co/google/timesfm-3.0-pytorch""}",2026-12-28
+fev-bench,11,Tafsut-FEV,pretrained,win rate (SQL),0.6821951219512195,True,"{""display_name"": ""Tafsut-FEV"", ""org"": ""Tafsut-FM"", ""results_file"": ""tafsut-fev"", ""url"": ""https://huggingface.co/Tafsut-FM/tafsut-fev""}",2026-12-28
+fev-bench,12,iAmTime,pretrained,win rate (SQL),0.68,True,"{""display_name"": ""iAmTime-base-forecast"", ""org"": ""Walmart Labs"", ""results_file"": ""iamtime"", ""url"": ""https://huggingface.co/anishsaha/iAmTime-base-forecast""}",2026-12-28
+fev-bench,13,Chronos-2,pretrained,win rate (SQL),0.6578048780487805,True,"{""display_name"": ""Chronos-2"", ""org"": ""AWS"", ""results_file"": ""chronos-2"", ""url"": ""https://huggingface.co/amazon/chronos-2""}",2026-12-28
+fev-bench,14,Toto-2.0-2.5B,pretrained,win rate (SQL),0.635609756097561,True,"{""display_name"": ""Toto-2.0-2.5B"", ""org"": ""Datadog"", ""results_file"": ""toto-2_0-2_5b"", ""url"": ""https://huggingface.co/Datadog/Toto-2.0-2.5B""}",2026-12-28
+fev-bench,15,t0-beta,pretrained,win rate (SQL),0.6343902439024389,True,"{""display_name"": ""t0-beta"", ""org"": ""The Forecasting Company"", ""results_file"": ""t0-beta"", ""url"": ""https://huggingface.co/theforecastingcompany/t0-beta""}",2026-12-28
+fev-bench,16,PathFM-300M,pretrained,win rate (SQL),0.6275609756097561,True,"{""display_name"": ""PathFM-300M"", ""org"": ""Caltech / AWS"", ""results_file"": ""pathfm-300m"", ""url"": ""https://huggingface.co/autogluon/pathfm-300m""}",2026-12-28
+fev-bench,17,TiRex-2,pretrained,win rate (SQL),0.6209756097560974,True,"{""display_name"": ""TiRex-2"", ""org"": ""NX-AI"", ""results_file"": ""tirex-2"", ""url"": ""https://huggingface.co/NX-AI/TiRex-2-fevbench""}",2026-12-28
+fev-bench,18,Toto-2.0-22m,pretrained,win rate (SQL),0.558780487804878,True,"{""display_name"": ""Toto-2.0-22m"", ""org"": ""Datadog"", ""results_file"": ""toto-2_0-22m"", ""url"": ""https://huggingface.co/Datadog/Toto-2.0-22m""}",2026-12-28
+fev-bench,19,TiRex,pretrained,win rate (SQL),0.556829268292683,True,"{""display_name"": ""TiRex"", ""org"": ""NX-AI"", ""results_file"": ""tirex"", ""url"": ""https://huggingface.co/NX-AI/TiRex""}",2026-12-28
+fev-bench,20,TimesFM-2.5,pretrained,win rate (SQL),0.5236585365853659,True,"{""display_name"": ""TimesFM-2.5"", ""org"": ""Google"", ""results_file"": ""timesfm-2_5"", ""url"": ""https://huggingface.co/google/timesfm-2.5-200m-pytorch""}",2026-12-28
+fev-bench,21,TabPFN-TS-3,pretrained,win rate (SQL),0.4980487804878048,True,"{""display_name"": ""TabPFN-TS-3"", ""org"": ""Prior Labs"", ""results_file"": ""tabpfn-ts-3"", ""url"": ""https://huggingface.co/Prior-Labs/tabpfn_3""}",2026-12-28
+fev-bench,22,TS-ICL,pretrained,win rate (SQL),0.49341463414634146,True,"{""display_name"": ""TS-ICL"", ""org"": ""EDF-Lab"", ""results_file"": ""ts-icl"", ""url"": ""https://huggingface.co/taharnbl/TS-ICL""}",2026-12-28
+fev-bench,23,citras-fm,pretrained,win rate (SQL),0.47268292682926827,True,"{""display_name"": ""CITRAS-FM"", ""org"": ""Hitachi"", ""results_file"": ""citras-fm"", ""url"": ""https://huggingface.co/hitachi-nlp/citras-fm""}",2026-12-28
+fev-bench,24,FlowState,pretrained,win rate (SQL),0.4702439024390244,True,"{""display_name"": ""FlowState"", ""org"": ""IBM"", ""results_file"": ""flowstate"", ""url"": ""https://huggingface.co/ibm-granite/granite-timeseries-flowstate-r1""}",2026-12-28
+fev-bench,25,Toto-1.0,pretrained,win rate (SQL),0.4621951219512194,True,"{""display_name"": ""Toto-1.0"", ""org"": ""Datadog"", ""results_file"": ""toto-1_0"", ""url"": ""https://huggingface.co/Datadog/Toto-Open-Base-1.0""}",2026-12-28
+fev-bench,26,TabPFN-TS,pretrained,win rate (SQL),0.450609756097561,True,"{""display_name"": ""TabPFN-TS"", ""org"": ""Prior Labs"", ""results_file"": ""tabpfn-ts"", ""url"": ""https://huggingface.co/Prior-Labs/TabPFN-v2-reg""}",2026-12-28
+fev-bench,27,Moirai-2.0,pretrained,win rate (SQL),0.41146341463414626,True,"{""display_name"": ""Moirai-2.0"", ""org"": ""Salesforce"", ""results_file"": ""moirai-2_0"", ""url"": ""https://huggingface.co/Salesforce/moirai-2.0-R-small""}",2026-12-28
+fev-bench,28,Chronos-Bolt,pretrained,win rate (SQL),0.4024390243902439,True,"{""display_name"": ""Chronos-Bolt"", ""org"": ""AWS"", ""results_file"": ""chronos-bolt"", ""url"": ""https://huggingface.co/amazon/chronos-bolt-base""}",2026-12-28
+fev-bench,29,TFT,task-specific,win rate (SQL),0.3080487804878049,True,"{""display_name"": ""TFT"", ""org"": ""—"", ""results_file"": ""tft"", ""url"": ""https://github.com/awslabs/gluonts""}",2026-12-28
+fev-bench,30,atlas-ts,task-specific,win rate (SQL),0.295609756097561,True,"{""display_name"": ""Atlas-TS"", ""org"": ""ParadoxAI Lab"", ""results_file"": ""atlas-ts"", ""url"": ""https://github.com/paradoxailab/paradox-world-model""}",2026-12-28
+fev-bench,31,Sundial-Base,pretrained,win rate (SQL),0.2714634146341463,True,"{""display_name"": ""Sundial-Base"", ""org"": ""Tsinghua University"", ""results_file"": ""sundial-base"", ""url"": ""https://huggingface.co/thuml/sundial-base-128m""}",2026-12-28
+fev-bench,32,Stat. Ensemble,statistical,win rate (SQL),0.26975609756097557,True,"{""display_name"": ""Stat. Ensemble"", ""org"": ""—"", ""results_file"": ""stat_ensemble"", ""url"": ""https://nixtlaverse.nixtla.io/statsforecast/""}",2026-12-28
+fev-bench,33,PatchTST,task-specific,win rate (SQL),0.2634146341463415,True,"{""display_name"": ""PatchTST"", ""org"": ""—"", ""results_file"": ""patchtst"", ""url"": ""https://github.com/awslabs/gluonts""}",2026-12-28
+fev-bench,34,DeepAR,task-specific,win rate (SQL),0.2554878048780488,True,"{""display_name"": ""DeepAR"", ""org"": ""—"", ""results_file"": ""deepar"", ""url"": ""https://github.com/awslabs/gluonts""}",2026-12-28
+fev-bench,35,AutoARIMA,statistical,win rate (SQL),0.23097560975609754,True,"{""display_name"": ""AutoARIMA"", ""org"": ""—"", ""results_file"": ""autoarima"", ""url"": ""https://nixtlaverse.nixtla.io/statsforecast/""}",2026-12-28
+fev-bench,36,AutoETS,statistical,win rate (SQL),0.2001219512195122,True,"{""display_name"": ""AutoETS"", ""org"": ""—"", ""results_file"": ""autoets"", ""url"": ""https://nixtlaverse.nixtla.io/statsforecast/""}",2026-12-28
+fev-bench,37,CatBoost,task-specific,win rate (SQL),0.18804878048780485,True,"{""display_name"": ""CatBoost"", ""org"": ""—"", ""results_file"": ""catboost"", ""url"": ""https://nixtlaverse.nixtla.io/mlforecast""}",2026-12-28
+fev-bench,38,LightGBM,task-specific,win rate (SQL),0.17512195121951216,True,"{""display_name"": ""LightGBM"", ""org"": ""—"", ""results_file"": ""lightgbm"", ""url"": ""https://nixtlaverse.nixtla.io/mlforecast""}",2026-12-28
+fev-bench,39,AutoTheta,statistical,win rate (SQL),0.15707317073170732,True,"{""display_name"": ""AutoTheta"", ""org"": ""—"", ""results_file"": ""autotheta"", ""url"": ""https://nixtlaverse.nixtla.io/statsforecast/""}",2026-12-28
+fev-bench,40,Seasonal Naive,statistical,win rate (SQL),0.10365853658536585,True,"{""display_name"": ""Seasonal Naive"", ""org"": ""—"", ""results_file"": ""seasonal_naive"", ""url"": ""https://nixtlaverse.nixtla.io/statsforecast/""}",2026-12-28
+fev-bench,41,Naive,statistical,win rate (SQL),0.06743902439024392,True,"{""display_name"": ""Naive"", ""org"": ""—"", ""results_file"": ""naive"", ""url"": ""https://nixtlaverse.nixtla.io/statsforecast/""}",2026-12-28
+fev-bench,42,Drift,statistical,win rate (SQL),0.06365853658536585,True,"{""display_name"": ""Drift"", ""org"": ""—"", ""results_file"": ""drift"", ""url"": ""https://nixtlaverse.nixtla.io/statsforecast/""}",2026-12-28
+gift-eval,1,Taichu-TimeSeries-Chongzhi,agentic,mean MASE rank,14.731958762886597,False,"{""org"": ""zidongtaichu""}",2026-12-28
+gift-eval,2,LLDW,agentic,mean MASE rank,18.649484536082475,False,"{""org"": ""Longshine TODC""}",2026-12-28
+gift-eval,3,Acto-Agent-1.1,agentic,mean MASE rank,19.536082474226806,False,"{""org"": ""ActionBasis""}",2026-12-28
+gift-eval,4,Bora-Agent-v1,agentic,mean MASE rank,20.814432989690722,False,"{""org"": ""Guanqiao Chen (Independent)""}",2026-12-28
+gift-eval,5,Ternix-Forecast-Agent,agentic,mean MASE rank,24.288659793814432,False,"{""org"": ""Ternix AI""}",2026-12-28
+gift-eval,6,TS-Evolve-v2,agentic,mean MASE rank,24.628865979381445,False,"{""org"": ""Longshine BG-AI""}",2026-12-28
+gift-eval,7,RegLab-AH-3,agentic,mean MASE rank,25.030927835051546,False,"{""org"": ""RegLab""}",2026-12-28
+gift-eval,8,Albert,agentic,mean MASE rank,29.701030927835053,False,"{""org"": ""Harbin Institute of Technology, Shenzhen""}",2026-12-28
+gift-eval,9,NX-HEB-C3-DM-v4,pretrained,mean MASE rank,31.298969072164947,False,"{""org"": ""Stadelman""}",2026-12-28
+gift-eval,10,Taichu-TimeSeries-Agent-v2,agentic,mean MASE rank,31.7319587628866,False,"{""org"": ""zidongtaichu""}",2026-12-28
+gift-eval,11,MADI-ST-v4,agentic,mean MASE rank,32.58762886597938,False,"{""org"": ""MADI""}",2026-12-28
+gift-eval,12,TS-Evolve-v1,agentic,mean MASE rank,32.618556701030926,False,"{""org"": ""zyx research""}",2026-12-28
+gift-eval,13,LLG,agentic,mean MASE rank,34.47422680412371,False,"{""org"": ""BST""}",2026-12-28
+gift-eval,14,PSK-Base,agentic,mean MASE rank,35.5,False,"{""org"": ""Dartmouth College""}",2026-12-28
+gift-eval,15,PSK-Full,agentic,mean MASE rank,36.891752577319586,False,"{""org"": ""Dartmouth College""}",2026-12-28
+gift-eval,16,Chronos-3 (Large),pretrained,mean MASE rank,37.670103092783506,False,"{""org"": ""Amazon""}",2026-12-28
+gift-eval,17,STRIDE w/ Synapse,agentic,mean MASE rank,39.81443298969072,False,"{""org"": ""Google Cloud AI Research""}",2026-12-28
+gift-eval,18,Chronos-3 (Base),pretrained,mean MASE rank,40.47422680412371,False,"{""org"": ""Amazon""}",2026-12-28
+gift-eval,19,ChakraTS,pretrained,mean MASE rank,40.50515463917526,False,"{""org"": ""YHat Labs""}",2026-12-28
+gift-eval,20,agent-brie-v1,agentic,mean MASE rank,41.891752577319586,False,"{""org"": ""SolvedBy.AI""}",2026-12-28
+gift-eval,21,Chronos-3 (Small),pretrained,mean MASE rank,43.329896907216494,False,"{""org"": ""Amazon""}",2026-12-28
+gift-eval,22,RegLab-AH-2,agentic,mean MASE rank,46.608247422680414,False,"{""org"": ""RegLab""}",2026-12-28
+gift-eval,23,EndForecast,agentic,mean MASE rank,47.48453608247423,False,"{""org"": """"}",2026-12-28
+gift-eval,24,EXAONE-Forecast-Agent,agentic,mean MASE rank,48.52577319587629,False,"{""org"": ""LG AI Research""}",2026-12-28
+gift-eval,25,HCR,agentic,mean MASE rank,48.52577319587629,False,"{""org"": ""Hitsz iLearn-ML""}",2026-12-28
+gift-eval,26,MADI-ST-v1,agentic,mean MASE rank,49.391752577319586,False,"{""org"": ""MADI""}",2026-12-28
+gift-eval,27,TSRouter,agentic,mean MASE rank,49.74226804123711,False,"{""org"": ""Hitsz-iLearn""}",2026-12-28
+gift-eval,28,PDM-Nano,zero-shot,mean MASE rank,51.71649484536083,False,"{""org"": ""Flashmind UAE""}",2026-12-28
+gift-eval,29,limix_moe,agentic,mean MASE rank,51.94845360824742,False,"{""org"": """"}",2026-12-28
+gift-eval,30,Timestral-209M,zero-shot,mean MASE rank,51.97938144329897,False,"{""org"": ""Mistral AI""}",2026-12-28
+gift-eval,31,TW3Cast,agentic,mean MASE rank,52.144329896907216,False,"{""org"": ""TW3 Partners""}",2026-12-28
+gift-eval,32,OpenTSLM-TeeMoE,agentic,mean MASE rank,52.628865979381445,False,"{""org"": ""OpenTSLM""}",2026-12-28
+gift-eval,33,Zitra-Titan-3.5,pretrained,mean MASE rank,52.94845360824742,False,"{""org"": ""Zitra""}",2026-12-28
+gift-eval,34,LS-MoE,agentic,mean MASE rank,53.36082474226804,False,"{""org"": ""LongShine AI Research""}",2026-12-28
+gift-eval,35,TimeH2O-v1,zero-shot,mean MASE rank,53.4639175257732,False,"{""org"": ""H2O.ai""}",2026-12-28
+gift-eval,36,Falcon-Agent,agentic,mean MASE rank,53.93814432989691,False,"{""org"": ""ant-intl""}",2026-12-28
+gift-eval,37,PERSONA-AI-T4,agentic,mean MASE rank,54.24226804123711,False,"{""org"": ""PERSONA AI""}",2026-12-28
+gift-eval,38,Chronos-3 (Mini),pretrained,mean MASE rank,56.329896907216494,False,"{""org"": ""Amazon""}",2026-12-28
+gift-eval,39,Timestral-123M,zero-shot,mean MASE rank,56.56701030927835,False,"{""org"": ""Mistral AI""}",2026-12-28
+gift-eval,40,IK-QuadTSFM,agentic,mean MASE rank,57.123711340206185,False,"{""org"": ""Independent Research""}",2026-12-28
+gift-eval,41,LS-Agent,agentic,mean MASE rank,57.54639175257732,False,"{""org"": ""LongShine AI Research""}",2026-12-28
+gift-eval,42,CastStar,agentic,mean MASE rank,58.144329896907216,False,"{""org"": ""USTC-AGI""}",2026-12-28
+gift-eval,43,NiTSFM,zero-shot,mean MASE rank,59.22680412371134,False,"{""org"": ""Nio""}",2026-12-28
+gift-eval,44,Zitra-Core-v3,pretrained,mean MASE rank,60.29896907216495,False,"{""org"": ""Zitra""}",2026-12-28
+gift-eval,45,TIMEHEDGE,agentic,mean MASE rank,61.144329896907216,False,"{""org"": ""Neurogica Inc.""}",2026-12-28
+gift-eval,46,Zitra-Core-3.5,pretrained,mean MASE rank,61.81443298969072,False,"{""org"": ""Zitra""}",2026-12-28
+gift-eval,47,PDM-Pico,zero-shot,mean MASE rank,61.896907216494846,False,"{""org"": ""Flashmind UAE""}",2026-12-28
+gift-eval,48,RegLab-AH-1,agentic,mean MASE rank,63.350515463917525,False,"{""org"": ""RegLab""}",2026-12-28
+gift-eval,49,Prism,agentic,mean MASE rank,64.77319587628865,False,"{""org"": ""Birla AI Labs""}",2026-12-28
+gift-eval,50,RacineCast-1-NC,agentic,mean MASE rank,65.54639175257732,False,"{""org"": ""Racine.ai""}",2026-12-28
+gift-eval,51,RacineCast-1,agentic,mean MASE rank,65.88659793814433,False,"{""org"": ""Racine.ai""}",2026-12-28
+gift-eval,52,Simons-297M,zero-shot,mean MASE rank,66.64948453608247,False,"{""org"": ""Abel AI Lab""}",2026-12-28
+gift-eval,53,ChakraTS-OS-10M,zero-shot,mean MASE rank,67.37113402061856,False,"{""org"": ""YHat Labs""}",2026-12-28
+gift-eval,54,FastCastrage,agentic,mean MASE rank,68.12371134020619,False,"{""org"": ""sme""}",2026-12-28
+gift-eval,55,TimesFM-3,zero-shot,mean MASE rank,68.5360824742268,False,"{""org"": ""Google Research""}",2026-12-28
+gift-eval,56,ChakraTS-Lab,agentic,mean MASE rank,69.85567010309278,False,"{""org"": ""YHat Labs""}",2026-12-28
+gift-eval,57,Toto-2.0-FnF,agentic,mean MASE rank,70.64948453608247,False,"{""org"": ""Datadog""}",2026-12-28
+gift-eval,58,t0-gamma,pretrained,mean MASE rank,71.47422680412372,False,"{""org"": ""The Forecasting Company""}",2026-12-28
+gift-eval,59,Cobra-Agent,agentic,mean MASE rank,71.80412371134021,False,"{""org"": ""Dalpha AI""}",2026-12-28
+gift-eval,60,Simons-178M,zero-shot,mean MASE rank,71.80412371134021,False,"{""org"": ""Abel AI Lab""}",2026-12-28
+gift-eval,61,Chronos-3 (Tiny),pretrained,mean MASE rank,73.78350515463917,False,"{""org"": ""Amazon""}",2026-12-28
+gift-eval,62,metis-autocast,agentic,mean MASE rank,76.94845360824742,False,"{""org"": ""Metis""}",2026-12-28
+gift-eval,63,EXAONE-Forecast,zero-shot,mean MASE rank,76.96907216494846,False,"{""org"": ""LG AI Research""}",2026-12-28
+gift-eval,64,Timestral-28M,zero-shot,mean MASE rank,77.02061855670104,False,"{""org"": ""Mistral AI""}",2026-12-28
+gift-eval,65,ForecastMate,agentic,mean MASE rank,77.31958762886597,False,"{""org"": ""Zhejiang University""}",2026-12-28
+gift-eval,66,Toto-2.0-2.5B-FT,fine-tuned,mean MASE rank,77.36082474226804,False,"{""org"": ""Datadog""}",2026-12-28
+gift-eval,67,Taichu-TimeSeries-Agent,agentic,mean MASE rank,78.25773195876289,False,"{""org"": ""zidongtaichu""}",2026-12-28
+gift-eval,68,QiYao-M,pretrained,mean MASE rank,78.38144329896907,False,"{""org"": ""ECNU & Huawei Technologies Co., Ltd.""}",2026-12-28
+gift-eval,69,TSOrchestra,agentic,mean MASE rank,78.75257731958763,False,"{""org"": ""Melady Lab @ USC""}",2026-12-28
+gift-eval,70,Simons-60M,zero-shot,mean MASE rank,78.84536082474227,False,"{""org"": ""Abel AI Lab""}",2026-12-28
+gift-eval,71,RAES-Conductance-Ensemble-V,agentic,mean MASE rank,79.70618556701031,False,"{""org"": ""SETI""}",2026-12-28
+gift-eval,72,Lingjiang2.0,zero-shot,mean MASE rank,80.15463917525773,False,"{""org"": ""Alibaba Cloud""}",2026-12-28
+gift-eval,73,iAmTime,pretrained,mean MASE rank,80.3298969072165,False,"{""org"": ""Walmart Labs""}",2026-12-28
+gift-eval,74,Falcon-2.0,pretrained,mean MASE rank,81.10309278350516,False,"{""org"": ""ant-intl""}",2026-12-28
+gift-eval,75,DeOSAlphaTimeGPTPredictor-2025,zero-shot,mean MASE rank,82.0,False,"{""org"": ""vencortex®""}",2026-12-28
+gift-eval,76,TimeRouter,agentic,mean MASE rank,82.91752577319588,False,"{""org"": ""UConn & Morgan Stanley""}",2026-12-28
+gift-eval,77,STRIDE (+Chronos-2),pretrained,mean MASE rank,83.85567010309278,False,"{""org"": ""Google Cloud AI Research""}",2026-12-28
+gift-eval,78,Granite-timeseries-ensemble-r1-probabilistic,agentic,mean MASE rank,83.97938144329896,False,"{""org"": ""IBM TSFM""}",2026-12-28
+gift-eval,79,Granite-timeseries-ensemble-r1-iqr,agentic,mean MASE rank,86.11340206185567,False,"{""org"": ""IBM TSFM""}",2026-12-28
+gift-eval,80,Simons-25M,zero-shot,mean MASE rank,86.8659793814433,False,"{""org"": ""Abel AI Lab""}",2026-12-28
+gift-eval,81,Tafsut-GIFT,zero-shot,mean MASE rank,88.10309278350516,False,"{""org"": ""Tafsut-FM (Huawei Fourier Research Center x EURECOM)""}",2026-12-28
+gift-eval,82,PDM-Femto,zero-shot,mean MASE rank,88.50515463917526,False,"{""org"": ""Flashmind UAE""}",2026-12-28
+gift-eval,83,Granite-PatchTST-FM-r2,zero-shot,mean MASE rank,89.0721649484536,False,"{""org"": ""IBM TSFM & Rensselaer Polytechnic Institute""}",2026-12-28
+gift-eval,84,TimeH2O-v1-tiny,zero-shot,mean MASE rank,90.61855670103093,False,"{""org"": ""H2O.ai""}",2026-12-28
+gift-eval,85,MoiraiAgent,agentic,mean MASE rank,90.79381443298969,False,"{""org"": ""Salesforce AI Research""}",2026-12-28
+gift-eval,86,Tabby,fine-tuned,mean MASE rank,91.11340206185567,False,"{""org"": ""Huawei Noah's Ark Lab""}",2026-12-28
+gift-eval,87,Morpheus-2.0,pretrained,mean MASE rank,91.91752577319588,False,"{""org"": ""JP Morgan Chase""}",2026-12-28
+gift-eval,88,STRIDE (+Timer-S1),pretrained,mean MASE rank,92.0,False,"{""org"": ""Google Cloud AI Research""}",2026-12-28
+gift-eval,89,Credence,agentic,mean MASE rank,92.43298969072166,False,"{""org"": ""ContinualIST""}",2026-12-28
+gift-eval,90,Axiomorph-Chronos2-v1,pretrained,mean MASE rank,92.91752577319588,False,"{""org"": ""Axiomorph Research""}",2026-12-28
+gift-eval,91,Toto-2.0-2.5B,pretrained,mean MASE rank,94.03092783505154,False,"{""org"": ""Datadog""}",2026-12-28
+gift-eval,92,TurkForecast-FM-Chronos2-LoRA-v1,fine-tuned,mean MASE rank,94.0721649484536,False,"{""org"": ""TurkForecast (Mert Karatay)""}",2026-12-28
+gift-eval,93,Axiomorph-Chronos2-99M-v1,pretrained,mean MASE rank,94.49484536082474,False,"{""org"": ""Axiomorph Research""}",2026-12-28
+gift-eval,94,Axiomorph-TiRex2-v1,pretrained,mean MASE rank,96.31958762886597,False,"{""org"": ""Axiomorph Research""}",2026-12-28
+gift-eval,95,Samay,agentic,mean MASE rank,96.56701030927834,False,"{""org"": ""Kairosity""}",2026-12-28
+gift-eval,96,TiRex-2-Pretrained,pretrained,mean MASE rank,97.04639175257732,False,"{""org"": ""NXAI""}",2026-12-28
+gift-eval,97,ZooCast-Top1,agentic,mean MASE rank,97.38659793814433,False,"{""org"": """"}",2026-12-28
+gift-eval,98,Migas-1.0,pretrained,mean MASE rank,97.51546391752578,False,"{""org"": ""Synthefy""}",2026-12-28
+gift-eval,99,Toto-2.0-1B,pretrained,mean MASE rank,98.57731958762886,False,"{""org"": ""Datadog""}",2026-12-28
+gift-eval,100,Utopia-1.0-Base,zero-shot,mean MASE rank,98.87628865979381,False,"{""org"": ""Theylor Machado""}",2026-12-28
+gift-eval,101,TimeCopilot,agentic,mean MASE rank,100.04123711340206,False,"{""org"": """"}",2026-12-28
+gift-eval,102,Toto-2.0-313m,pretrained,mean MASE rank,100.56701030927834,False,"{""org"": ""Datadog""}",2026-12-28
+gift-eval,103,t0-beta,pretrained,mean MASE rank,101.0618556701031,False,"{""org"": ""The Forecasting Company""}",2026-12-28
+gift-eval,104,Chronos-2,pretrained,mean MASE rank,101.08247422680412,False,"{""org"": ""AWS""}",2026-12-28
+gift-eval,105,Synapse,agentic,mean MASE rank,101.12371134020619,False,"{""org"": ""Google Cloud AI Research""}",2026-12-28
+gift-eval,106,Tabby-Pretrain,pretrained,mean MASE rank,103.95876288659794,False,"{""org"": ""Huawei Noah's Ark Lab""}",2026-12-28
+gift-eval,107,Mobius-0.5,zero-shot,mean MASE rank,104.64948453608247,False,"{""org"": ""Central South University""}",2026-12-28
+gift-eval,108,EFG-base,zero-shot,mean MASE rank,104.89690721649484,False,"{""org"": ""LAIR""}",2026-12-28
+gift-eval,109,TimeSSM-10M,zero-shot,mean MASE rank,105.14432989690722,False,"{""org"": ""Yvann Vincent""}",2026-12-28
+gift-eval,110,Zeus,pretrained,mean MASE rank,106.16494845360825,False,"{""org"": ""GestaltCog Lab @ ICT""}",2026-12-28
+gift-eval,111,Timestral-5M,zero-shot,mean MASE rank,107.58762886597938,False,"{""org"": ""Mistral AI""}",2026-12-28
+gift-eval,112,Granite-FlowState-r1.1,zero-shot,mean MASE rank,107.78350515463917,False,"{""org"": ""IBM TSFM""}",2026-12-28
+gift-eval,113,Falcon-X,pretrained,mean MASE rank,108.30927835051547,False,"{""org"": ""ant-intl""}",2026-12-28
+gift-eval,114,tafsut-legacy,pretrained,mean MASE rank,108.62886597938144,False,"{""org"": ""Tafsut-FM (Huawei GTS x EURECOM)""}",2026-12-28
+gift-eval,115,Timer-S1,pretrained,mean MASE rank,108.94845360824742,False,"{""org"": ""Tsinghua & ByteDance""}",2026-12-28
+gift-eval,116,FlowState-r1.1,zero-shot,mean MASE rank,109.26804123711341,False,"{""org"": ""IBM TSFM""}",2026-12-28
+gift-eval,117,TiRex-2-Zeroshot,zero-shot,mean MASE rank,109.31958762886597,False,"{""org"": ""NXAI""}",2026-12-28
+gift-eval,118,ValBestSingle-cmtt,agentic,mean MASE rank,109.45360824742268,False,"{""org"": ""N/A""}",2026-12-28
+gift-eval,119,PatchTST-FM-r1,zero-shot,mean MASE rank,110.30927835051547,False,"{""org"": ""IBM TSFM & Rensselaer Polytechnic Institute""}",2026-12-28
+gift-eval,120,HART-36M,zero-shot,mean MASE rank,111.21649484536083,False,"{""org"": """"}",2026-12-28
+gift-eval,121,Axiomorph-TimesFM2.5-v1,pretrained,mean MASE rank,111.31958762886597,False,"{""org"": ""Axiomorph Research""}",2026-12-28
+gift-eval,122,PatchFM-2,zero-shot,mean MASE rank,111.35051546391753,False,"{""org"": ""LITIS""}",2026-12-28
+gift-eval,123,TimesFM-2.5,zero-shot,mean MASE rank,112.6082474226804,False,"{""org"": ""Google Research""}",2026-12-28
+gift-eval,124,PCFM,pretrained,mean MASE rank,115.75257731958763,False,"{""org"": ""Software Competence Center Hagenberg""}",2026-12-28
+gift-eval,125,LongSeer-v1.0,zero-shot,mean MASE rank,116.18556701030928,False,"{""org"": ""LongShine AI Research""}",2026-12-28
+gift-eval,126,TiRex,zero-shot,mean MASE rank,118.45876288659794,False,"{""org"": ""NXAI""}",2026-12-28
+gift-eval,127,Toto-2.0-22m,pretrained,mean MASE rank,119.38144329896907,False,"{""org"": ""Datadog""}",2026-12-28
+gift-eval,128,Granite-PatchTST-FM-r1,zero-shot,mean MASE rank,120.14432989690722,False,"{""org"": ""IBM TSFM & Rensselaer Polytechnic Institute""}",2026-12-28
+gift-eval,129,Xihe-ultra,zero-shot,mean MASE rank,120.37113402061856,False,"{""org"": ""Ant""}",2026-12-28
+gift-eval,130,Chronos-2-Synth,zero-shot,mean MASE rank,120.64948453608247,False,"{""org"": ""AWS""}",2026-12-28
+gift-eval,131,Reverso,zero-shot,mean MASE rank,120.73195876288659,False,"{""org"": ""MIT""}",2026-12-28
+gift-eval,132,Tafsut-Synth,zero-shot,mean MASE rank,121.04123711340206,False,"{""org"": ""Tafsut-FM (Huawei Fourier Research Center x EURECOM)""}",2026-12-28
+gift-eval,133,TTM-R3-FT,fine-tuned,mean MASE rank,123.44329896907216,False,"{""org"": ""IBM TSFM""}",2026-12-28
+gift-eval,134,VISIT-2.0,pretrained,mean MASE rank,124.50515463917526,False,"{""org"": """"}",2026-12-28
+gift-eval,135,Xihe-max,zero-shot,mean MASE rank,125.88659793814433,False,"{""org"": ""Ant""}",2026-12-28
+gift-eval,136,t0-alpha,pretrained,mean MASE rank,126.98969072164948,False,"{""org"": ""The Forecasting Company""}",2026-12-28
+gift-eval,137,FlowState-9.1M,zero-shot,mean MASE rank,128.61855670103094,False,"{""org"": ""IBM Research""}",2026-12-28
+gift-eval,138,TTM-R3-PT,pretrained,mean MASE rank,129.38144329896906,False,"{""org"": ""IBM TSFM""}",2026-12-28
+gift-eval,139,PatchFM-1,zero-shot,mean MASE rank,129.60824742268042,False,"{""org"": ""LITIS""}",2026-12-28
+gift-eval,140,Kairos_50m,zero-shot,mean MASE rank,130.37113402061857,False,"{""org"": ""ShanghaiTech University""}",2026-12-28
+gift-eval,141,Reverso-Small,zero-shot,mean MASE rank,131.50515463917526,False,"{""org"": ""MIT""}",2026-12-28
+gift-eval,142,AugmentedFormer-Plus,deep-learning,mean MASE rank,131.6701030927835,False,"{""org"": ""ImpactiveAI""}",2026-12-28
+gift-eval,143,Moirai2,pretrained,mean MASE rank,134.88659793814432,False,"{""org"": ""Salesforce AI Research""}",2026-12-28
+gift-eval,144,Kairos_23m,zero-shot,mean MASE rank,137.69072164948454,False,"{""org"": ""ShanghaiTech University""}",2026-12-28
+gift-eval,145,Toto_Open_Base_1.0,zero-shot,mean MASE rank,139.39175257731958,False,"{""org"": ""Datadog""}",2026-12-28
+gift-eval,146,Kairos_10m,zero-shot,mean MASE rank,140.18556701030928,False,"{""org"": ""ShanghaiTech University""}",2026-12-28
+gift-eval,147,TimeSSM-2.5M,zero-shot,mean MASE rank,141.72164948453607,False,"{""org"": ""Yvann Vincent""}",2026-12-28
+gift-eval,148,Yug,pretrained,mean MASE rank,141.82474226804123,False,"{""org"": ""Birla AI Labs""}",2026-12-28
+gift-eval,149,Toto-2.0-4m,pretrained,mean MASE rank,142.36082474226805,False,"{""org"": ""Datadog""}",2026-12-28
+gift-eval,150,CHARM,zero-shot,mean MASE rank,142.81443298969072,False,"{""org"": ""C3 AI""}",2026-12-28
+gift-eval,151,sundial_base_128m,zero-shot,mean MASE rank,143.60824742268042,False,"{""org"": ""Tsinghua University""}",2026-12-28
+gift-eval,152,AugmentedFormer,deep-learning,mean MASE rank,144.51546391752578,False,"{""org"": ""ImpactiveAI""}",2026-12-28
+gift-eval,153,xLSTM-Mixer,deep-learning,mean MASE rank,145.64948453608247,False,"{""org"": ""AIML Lab @ TU Darmstadt""}",2026-12-28
+gift-eval,154,CleanTS-65M,zero-shot,mean MASE rank,149.63917525773195,False,"{""org"": ""Shandong University""}",2026-12-28
+gift-eval,155,recursive-moirai-2,pretrained,mean MASE rank,150.22680412371133,False,"{""org"": ""Emilio Cantu""}",2026-12-28
+gift-eval,156,Reverso-Nano,zero-shot,mean MASE rank,152.0,False,"{""org"": ""MIT""}",2026-12-28
+gift-eval,157,tabSutra_39M_v1.0,zero-shot,mean MASE rank,152.5463917525773,False,"{""org"": ""tabSutra""}",2026-12-28
+gift-eval,158,goia-forecast-nano-v0,zero-shot,mean MASE rank,154.49484536082474,False,"{""org"": ""Gredio""}",2026-12-28
+gift-eval,159,Lingjiang,zero-shot,mean MASE rank,154.55670103092783,False,"{""org"": ""Alibaba Cloud""}",2026-12-28
+gift-eval,160,TabPFN-TS,zero-shot,mean MASE rank,154.9278350515464,False,"{""org"": ""PriorLabs""}",2026-12-28
+gift-eval,161,YingLong_300m,zero-shot,mean MASE rank,155.38144329896906,False,"{""org"": ""Alibaba""}",2026-12-28
+gift-eval,162,YingLong_110m,zero-shot,mean MASE rank,155.4536082474227,False,"{""org"": ""Alibaba""}",2026-12-28
+gift-eval,163,TempoPFN,zero-shot,mean MASE rank,156.5979381443299,False,"{""org"": ""University of Freiburg""}",2026-12-28
+gift-eval,164,TinyCast,zero-shot,mean MASE rank,157.4536082474227,False,"{""org"": ""RAWS Labs""}",2026-12-28
+gift-eval,165,Moirai_large,zero-shot,mean MASE rank,159.54123711340208,False,"{""org"": ""Salesforce AI Research""}",2026-12-28
+gift-eval,166,Metamorph1.0-4.5M,pretrained,mean MASE rank,159.68041237113403,False,"{""org"": ""SRI International""}",2026-12-28
+gift-eval,167,YingLong_50m,zero-shot,mean MASE rank,160.8659793814433,False,"{""org"": ""Alibaba""}",2026-12-28
+gift-eval,168,Moirai_base,zero-shot,mean MASE rank,161.77835051546393,False,"{""org"": ""Salesforce AI Research""}",2026-12-28
+gift-eval,169,LiteSpecFormer,zero-shot,mean MASE rank,162.88659793814432,False,"{""org"": ""FlowVortex (Xidian University)""}",2026-12-28
+gift-eval,170,Metamorph1.0,pretrained,mean MASE rank,165.31958762886597,False,"{""org"": ""SRI International""}",2026-12-28
+gift-eval,171,Nring-Sampled-0.121pctPerEpoch-30epoch,deep-learning,mean MASE rank,166.82474226804123,False,"{""org"": ""Say Hello 2 Reviewer qGbp""}",2026-12-28
+gift-eval,172,PatchTST,deep-learning,mean MASE rank,171.96391752577318,False,"{""org"": ""Princeton University""}",2026-12-28
+gift-eval,173,FLAIR,statistical,mean MASE rank,172.8659793814433,False,"{""org"": ""Mellon Inc.""}",2026-12-28
+gift-eval,174,iTransformer,deep-learning,mean MASE rank,174.6443298969072,False,"{""org"": ""Tsinghua University""}",2026-12-28
+gift-eval,175,YingLong_6m,zero-shot,mean MASE rank,176.84536082474227,False,"{""org"": ""Alibaba""}",2026-12-28
+gift-eval,176,TFT,deep-learning,mean MASE rank,178.30927835051546,False,"{""org"": ""Google Research""}",2026-12-28
+gift-eval,177,DLinear-t,deep-learning,mean MASE rank,178.5979381443299,False,"{""org"": ""Big Data CBNU""}",2026-12-28
+gift-eval,178,Moirai_small,zero-shot,mean MASE rank,181.91752577319588,False,"{""org"": ""Salesforce AI Research""}",2026-12-28
+gift-eval,179,N-BEATS,deep-learning,mean MASE rank,182.94329896907217,False,"{""org"": ""ServiceNow""}",2026-12-28
+gift-eval,180,VisionTS,zero-shot,mean MASE rank,182.96391752577318,False,"{""org"": ""Zhejiang University""}",2026-12-28
+gift-eval,181,FFM,deep-learning,mean MASE rank,183.1340206185567,False,"{""org"": ""IBM Research""}",2026-12-28
+gift-eval,182,Auto_Arima,statistical,mean MASE rank,183.97938144329896,False,"{""org"": """"}",2026-12-28
+gift-eval,183,Crossformer,deep-learning,mean MASE rank,185.06185567010309,False,"{""org"": ""Shanghai Jiao Tong University""}",2026-12-28
+gift-eval,184,Auto_ETS,statistical,mean MASE rank,187.02061855670104,False,"{""org"": """"}",2026-12-28
+gift-eval,185,Auto_Theta,statistical,mean MASE rank,187.87113402061857,False,"{""org"": """"}",2026-12-28
+gift-eval,186,Seasonal_Naive,statistical,mean MASE rank,190.84536082474227,False,"{""org"": """"}",2026-12-28
+gift-eval,187,DLinear,deep-learning,mean MASE rank,192.77319587628867,False,"{""org"": ""The Chinese University of Hong Kong""}",2026-12-28
+gift-eval,188,DeepAR,deep-learning,mean MASE rank,193.64948453608247,False,"{""org"": ""Amazon Research""}",2026-12-28
+gift-eval,189,IJON-0.0,zero-shot,mean MASE rank,194.16494845360825,False,"{""org"": ""Forecast Intelligence Labs""}",2026-12-28
+gift-eval,190,TIDE,deep-learning,mean MASE rank,194.22164948453607,False,"{""org"": ""Google Research""}",2026-12-28
+gift-eval,191,Naive,statistical,mean MASE rank,198.53608247422682,False,"{""org"": """"}",2026-12-28
+gift-eval,192,VISIT-1.0,pretrained,mean MASE rank,198.58762886597938,False,"{""org"": """"}",2026-12-28
+gift-eval,193,RAES-Conductance-Ensemble,agentic,mean MASE rank,70.91237113402062,False,"{""org"": ""California State University Northridge""}",2026-12-28
+gift-eval,194,MoiraiAgent-leaking,agentic,mean MASE rank,84.64948453608247,False,"{""org"": ""Salesforce AI Research""}",2026-12-28
+gift-eval,195,TEMPO_ENSEMBLE,fine-tuned,mean MASE rank,104.49484536082474,False,"{""org"": ""Melady Lab @ USC""}",2026-12-28
+gift-eval,196,TSOrchestra-test,fine-tuned,mean MASE rank,104.72164948453609,False,"{""org"": ""Melady Lab @ USC""}",2026-12-28
+gift-eval,197,timesfm_2_0_500m,pretrained,mean MASE rank,136.27835051546393,False,"{""org"": ""Google Research""}",2026-12-28
+gift-eval,198,chronos_bolt_base,pretrained,mean MASE rank,138.20618556701032,False,"{""org"": ""AWS AI Labs""}",2026-12-28
+gift-eval,199,TTM-R2-Finetuned,fine-tuned,mean MASE rank,140.7835051546392,False,"{""org"": ""IBM Research""}",2026-12-28
+gift-eval,200,chronos_bolt_small,pretrained,mean MASE rank,149.02061855670104,False,"{""org"": ""AWS AI Labs""}",2026-12-28
+gift-eval,201,Fracast-0,pretrained,mean MASE rank,159.30927835051546,False,"{""org"": ""ztxtech""}",2026-12-28
+gift-eval,202,Chronos_large,pretrained,mean MASE rank,165.68556701030928,False,"{""org"": ""AWS AI Labs""}",2026-12-28
+gift-eval,203,CalendarResidualLEAR-v2,statistical,mean MASE rank,166.46391752577318,False,"{""org"": ""Independent Researcher""}",2026-12-28
+gift-eval,204,Chronos_base,pretrained,mean MASE rank,167.8762886597938,False,"{""org"": ""AWS AI Labs""}",2026-12-28
+gift-eval,205,TimeTron-v2-33M,pretrained,mean MASE rank,168.4020618556701,False,"{""org"": ""Corteri Intelligence""}",2026-12-28
+gift-eval,206,Chronos_small,pretrained,mean MASE rank,171.8762886597938,False,"{""org"": ""AWS AI Labs""}",2026-12-28
+gift-eval,207,Super-Linear,pretrained,mean MASE rank,176.5257731958763,False,"{""org"": ""Ben-Gurion University of the Negev""}",2026-12-28
+gift-eval,208,TimesFM,pretrained,mean MASE rank,178.05670103092783,False,"{""org"": ""Google Research""}",2026-12-28
+gift-eval,209,TTM-R2-Pretrained,pretrained,mean MASE rank,186.3298969072165,False,"{""org"": ""IBM Research""}",2026-12-28
+gift-eval,210,TTM-R1-Pretrained,pretrained,mean MASE rank,188.8556701030928,False,"{""org"": ""IBM Research""}",2026-12-28
+gift-eval,211,Lag-Llama,pretrained,mean MASE rank,198.57731958762886,False,"{""org"": ""Morgan Stanley & Service Now""}",2026-12-28
+impermanent,1,ZeroModel,,summary order,,True,"{""avg_crps"": 0.2, ""avg_mase"": 0.199, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,2,AutoNHITS,,summary order,,True,"{""avg_crps"": 3.928, ""avg_mase"": 1.18, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,3,AutoNBEATS,,summary order,,True,"{""avg_crps"": 3.975, ""avg_mase"": 1.652, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,4,Toto,,summary order,,True,"{""avg_crps"": 2.646, ""avg_mase"": 0.777, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,5,Moirai,,summary order,,True,"{""avg_crps"": 5.722, ""avg_mase"": 1.297, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,6,TiRex,,summary order,,True,"{""avg_crps"": 2.822, ""avg_mase"": 0.925, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,7,AutoPatchTST,,summary order,,True,"{""avg_crps"": 15.274, ""avg_mase"": 2.58, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,8,TimesFM,,summary order,,True,"{""avg_crps"": 4.286, ""avg_mase"": 0.804, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,9,Chronos,,summary order,,True,"{""avg_crps"": 3.032, ""avg_mase"": 1.094, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,10,AutoTFT,,summary order,,True,"{""avg_crps"": 7.062, ""avg_mase"": 15.874, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,11,SeasonalNaive,,summary order,,True,"{""avg_crps"": 181.163, ""avg_mase"": 1.728, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,12,FlowState,,summary order,,True,"{""avg_crps"": 7.439, ""avg_mase"": 2.204, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,13,DynamicOptimizedTheta,,summary order,,True,"{""avg_crps"": 92.16, ""avg_mase"": 1.477, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,14,AutoCES,,summary order,,True,"{""avg_crps"": 95.587, ""avg_mase"": 2.569, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,15,AutoARIMA,,summary order,,True,"{""avg_crps"": 97.464, ""avg_mase"": 6.459, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,16,AutoETS,,summary order,,True,"{""avg_crps"": 96.343, ""avg_mase"": 7.316, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,17,Prophet,,summary order,,True,"{""avg_crps"": 103.329, ""avg_mase"": 45.636, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+impermanent,18,HistoricAverage,,summary order,,True,"{""avg_crps"": 123.277, ""avg_mase"": 57.063, ""last_cutoff"": ""2026-12-13-00""}",2026-12-28
+time,1,TimeRSI-1.5,,MASE (norm.),0.6144939761506876,False,"{""org"": ""Georgia Tech, USC & Samay AI""}",2026-12-28
+time,2,Chronos-3-large,,MASE (norm.),0.6159539830090616,False,"{""org"": ""Amazon""}",2026-12-28
+time,3,Chronos-3-base,,MASE (norm.),0.6189207884264332,False,"{""org"": ""Amazon""}",2026-12-28
+time,4,Chronos-3-small,,MASE (norm.),0.6230472771905889,False,"{""org"": ""Amazon""}",2026-12-28
+time,5,ChakraTS,,MASE (norm.),0.6234826010885921,False,"{""org"": ""YHat Labs""}",2026-12-28
+time,6,PDM-Nano,,MASE (norm.),0.624923175160216,False,"{""org"": ""Flashmind UAE""}",2026-12-28
+time,7,Timestral-209M,,MASE (norm.),0.6262292649358813,False,"{""org"": ""Mistral AI""}",2026-12-28
+time,8,Timestral-123M,,MASE (norm.),0.6277433186403834,False,"{""org"": ""Mistral AI""}",2026-12-28
+time,9,TimeRSI,,MASE (norm.),0.6300106133128781,False,"{""org"": ""Georgia Tech, USC & Samay AI""}",2026-12-28
+time,10,PDM-Pico,,MASE (norm.),0.6308040797667648,False,"{""org"": ""Flashmind UAE""}",2026-12-28
+time,11,Zitra-Titan-3.5,,MASE (norm.),0.6313570668373412,False,"{""org"": ""Zitra""}",2026-12-28
+time,12,Chronos-3-mini,,MASE (norm.),0.6333673605718995,False,"{""org"": ""Amazon""}",2026-12-28
+time,13,ci-proto,,MASE (norm.),0.6337360760175503,False,"{""org"": ""Continuous Intelligence""}",2026-12-28
+time,14,t0_gamma,,MASE (norm.),0.6370161168968581,False,"{""org"": ""The Forecasting Company""}",2026-12-28
+time,15,Simons-297M,,MASE (norm.),0.63709776980672,False,"{""org"": ""Abel AI Lab""}",2026-12-28
+time,16,Timestral-28M,,MASE (norm.),0.6381594017374097,False,"{""org"": ""Mistral AI""}",2026-12-28
+time,17,QiYao-M,,MASE (norm.),0.6382799616948454,False,"{""org"": ""ECNU & Huawei""}",2026-12-28
+time,18,Simons-178M,,MASE (norm.),0.6393177225229839,False,"{""org"": ""Abel AI Lab""}",2026-12-28
+time,19,TimesFM-3,,MASE (norm.),0.6397679585473807,False,"{""org"": ""Google Research""}",2026-12-28
+time,20,Zitra-Core-3.5,,MASE (norm.),0.6397842405775889,False,"{""org"": ""Zitra""}",2026-12-28
+time,21,ChakraTS-OS-10M,,MASE (norm.),0.6415973449616051,False,"{""org"": ""YHat Labs""}",2026-12-28
+time,22,Toto-2.0-2.5B,,MASE (norm.),0.6418586154117962,False,"{""org"": ""Datadog""}",2026-12-28
+time,23,Simons-60M,,MASE (norm.),0.6427022332438993,False,"{""org"": ""Abel AI Lab""}",2026-12-28
+time,24,Chronos-3-tiny,,MASE (norm.),0.6436171544670685,False,"{""org"": ""Amazon""}",2026-12-28
+time,25,Toto-2.0-313m,,MASE (norm.),0.6443745701737674,False,"{""org"": ""Datadog""}",2026-12-28
+time,26,Toto-2.0-1B,,MASE (norm.),0.6447644580678821,False,"{""org"": ""Datadog""}",2026-12-28
+time,27,PDM-Femto,,MASE (norm.),0.6455549920742745,False,"{""org"": ""Flashmind UAE""}",2026-12-28
+time,28,Simons-25M,,MASE (norm.),0.6473463015642782,False,"{""org"": ""Abel AI Lab""}",2026-12-28
+time,29,TimeSSM-2,,MASE (norm.),0.6505899502549636,False,"{""org"": ""Yvann Vincent""}",2026-12-28
+time,30,Timestral-5M,,MASE (norm.),0.6518393398453377,False,"{""org"": ""Mistral AI""}",2026-12-28
+time,31,PatchTST-FM-Extended,,MASE (norm.),0.661833121371906,False,"{""org"": ""Rensselaer Polytechnic Institute & IBM Research""}",2026-12-28
+time,32,Chronos-2,,MASE (norm.),0.6620037152020314,False,"{""org"": ""AWS""}",2026-12-28
+time,33,t0_beta,,MASE (norm.),0.6646781525683371,False,"{""org"": ""The Forecasting Company""}",2026-12-28
+time,34,Hart-36M,,MASE (norm.),0.6657734897343824,False,"{""org"": ""Guangdong University of Technology et al.""}",2026-12-28
+time,35,Tabby,,MASE (norm.),0.6683790044219186,False,"{""org"": ""Huawei Noah's Ark Lab""}",2026-12-28
+time,36,OmniScient,,MASE (norm.),0.6685023754815347,False,"{""org"": ""360 Labs""}",2026-12-28
+time,37,TimesFM-2.5,,MASE (norm.),0.6686014280786501,False,"{""org"": ""Google Research""}",2026-12-28
+time,38,Toto-2.0-22m,,MASE (norm.),0.670320739976779,False,"{""org"": ""Datadog""}",2026-12-28
+time,39,PatchTST-FM-R1,,MASE (norm.),0.6709980098171023,False,"{""org"": ""IBM Research & Rensselaer Polytechnic Institute""}",2026-12-28
+time,40,Tabby-Pretrain,,MASE (norm.),0.6778620085436153,False,"{""org"": ""Huawei Noah's Ark Lab""}",2026-12-28
+time,41,TiRex,,MASE (norm.),0.6831217447949111,False,"{""org"": ""NXAI""}",2026-12-28
+time,42,Toto-2.0-4m,,MASE (norm.),0.6910015506736649,False,"{""org"": ""Datadog""}",2026-12-28
+time,43,TS-ICL,,MASE (norm.),0.694111897900964,False,"{""org"": ""EDF Lab""}",2026-12-28
+time,44,Toto,,MASE (norm.),0.6979674101676896,False,"{""org"": ""Datadog""}",2026-12-28
+time,45,Eidos,,MASE (norm.),0.699605940186415,False,"{""org"": ""Nankai University et al.""}",2026-12-28
+time,46,Timer-S1,,MASE (norm.),0.7021184785882495,False,"{""org"": ""Tsinghua University & ByteDance""}",2026-12-28
+time,47,Moirai2,,MASE (norm.),0.702995847065206,False,"{""org"": ""Salesforce AI Research""}",2026-12-28
+time,48,TimesFM-2.0,,MASE (norm.),0.7176853502529847,False,"{""org"": ""Google Research""}",2026-12-28
+time,49,Chronos-bolt,,MASE (norm.),0.7328395328796173,False,"{""org"": ""AWS""}",2026-12-28
+time,50,Kairos,,MASE (norm.),0.7394732876941911,False,"{""org"": ""ShanghaiTech University & Ant Group""}",2026-12-28
+time,51,sundial_base,,MASE (norm.),0.7575500982662795,False,"{""org"": ""Tsinghua University""}",2026-12-28
+time,52,Fracast-0,,MASE (norm.),0.7679647333158603,False,"{""org"": ""ztxtech""}",2026-12-28
+time,53,litespecformer,,MASE (norm.),0.7869221632126718,False,"{""org"": ""FlowVortex (Xidian University)""}",2026-12-28
+time,54,TimesFM-1.0,,MASE (norm.),0.7883095231846532,False,"{""org"": ""Google Research""}",2026-12-28
+time,55,visiontspp_base,,MASE (norm.),0.8050627574886644,False,"{""org"": ""Zhejiang University""}",2026-12-28
+time,56,Moirai_base,,MASE (norm.),0.8255908131885704,False,"{""org"": ""Salesforce AI Research""}",2026-12-28
+time,57,seasonal_naive,baseline,MASE (norm.),1.0,False,"{""org"": ""TIME baseline""}",2026-12-28
+ts-arena,1,ci-proto,reference,Arena Score,63.57674638659856,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Continuous Intelligence"", ""provisional"": false, ""rank"": 3}",2026-12-28
+ts-arena,2,timestral-209m,reference,Arena Score,61.36305960088334,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Mistral AI"", ""provisional"": false, ""rank"": 6}",2026-12-28
+ts-arena,3,timestral-123m,reference,Arena Score,61.12212754430695,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Mistral AI"", ""provisional"": false, ""rank"": 7}",2026-12-28
+ts-arena,4,toto-2.0-2.5b,reference,Arena Score,60.519200835405975,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Datadog"", ""provisional"": false, ""rank"": 8}",2026-12-28
+ts-arena,5,t0-gamma,reference,Arena Score,60.47400490689836,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""The Forecasting Company"", ""provisional"": false, ""rank"": 9}",2026-12-28
+ts-arena,6,chronos-2,reference,Arena Score,60.18258825720382,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""amazon"", ""provisional"": false, ""rank"": 10}",2026-12-28
+ts-arena,7,timestral-28m,reference,Arena Score,59.90491963159111,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Mistral AI"", ""provisional"": false, ""rank"": 11}",2026-12-28
+ts-arena,8,toto-2.0-313m,reference,Arena Score,59.82322668312986,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Datadog"", ""provisional"": false, ""rank"": 12}",2026-12-28
+ts-arena,9,chakrats-os-10m,reference,Arena Score,59.67177147542145,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""YHat Labs"", ""provisional"": false, ""rank"": 14}",2026-12-28
+ts-arena,10,timesfm-3.0,reference,Arena Score,59.23423462274117,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""google"", ""provisional"": false, ""rank"": 15}",2026-12-28
+ts-arena,11,tabby-pretrain,reference,Arena Score,58.84256729060897,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Huawei Noah Ark Paris"", ""provisional"": false, ""rank"": 17}",2026-12-28
+ts-arena,12,tirex-2,reference,Arena Score,58.37911931703819,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""NX/AI"", ""provisional"": false, ""rank"": 18}",2026-12-28
+ts-arena,13,tabby,reference,Arena Score,58.29507612789337,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Huawei Noah Ark Paris"", ""provisional"": false, ""rank"": 19}",2026-12-28
+ts-arena,14,timestral-5m,reference,Arena Score,58.19120559714729,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Mistral AI"", ""provisional"": false, ""rank"": 20}",2026-12-28
+ts-arena,15,visiontspp-large,reference,Arena Score,58.13710148760342,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Zhejiang University"", ""provisional"": false, ""rank"": 21}",2026-12-28
+ts-arena,16,moirai-2-small,reference,Arena Score,57.18819032061185,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Salesforce"", ""provisional"": false, ""rank"": 23}",2026-12-28
+ts-arena,17,t0-beta,reference,Arena Score,57.16519021505223,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""The Forecasting Company"", ""provisional"": false, ""rank"": 24}",2026-12-28
+ts-arena,18,visiontspp-base,reference,Arena Score,56.998013550699675,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Zhejiang University"", ""provisional"": false, ""rank"": 25}",2026-12-28
+ts-arena,19,toto-2.0-22m,reference,Arena Score,56.57747513996093,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Datadog"", ""provisional"": false, ""rank"": 26}",2026-12-28
+ts-arena,20,tirex,reference,Arena Score,56.154112958496505,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""NX/AI"", ""provisional"": false, ""rank"": 27}",2026-12-28
+ts-arena,21,flowstate,reference,Arena Score,55.86410559170657,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""IBM"", ""provisional"": false, ""rank"": 28}",2026-12-28
+ts-arena,22,chronos-bolt-base,reference,Arena Score,55.118818987635606,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""amazon"", ""provisional"": false, ""rank"": 29}",2026-12-28
+ts-arena,23,timesfm-2.5-200m,reference,Arena Score,54.822133518292915,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""google"", ""provisional"": false, ""rank"": 30}",2026-12-28
+ts-arena,24,chronos-bolt-small,reference,Arena Score,54.19519417275289,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""amazon"", ""provisional"": false, ""rank"": 31}",2026-12-28
+ts-arena,25,chronos-bolt-mini,reference,Arena Score,54.01840360888771,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""amazon"", ""provisional"": false, ""rank"": 33}",2026-12-28
+ts-arena,26,t0-alpha,reference,Arena Score,53.68221737716039,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""The Forecasting Company"", ""provisional"": false, ""rank"": 34}",2026-12-28
+ts-arena,27,chronos-bolt-tiny,reference,Arena Score,53.30067891987559,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""amazon"", ""provisional"": false, ""rank"": 35}",2026-12-28
+ts-arena,28,toto-2.0-4m,reference,Arena Score,52.63281893233012,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Datadog"", ""provisional"": false, ""rank"": 37}",2026-12-28
+ts-arena,29,sundial-128m,reference,Arena Score,51.32521713178502,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""thuml"", ""provisional"": false, ""rank"": 38}",2026-12-28
+ts-arena,30,kairos-50m,reference,Arena Score,51.28703031284356,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""ShanghaiTech / Ant Group"", ""provisional"": false, ""rank"": 39}",2026-12-28
+ts-arena,31,toto,reference,Arena Score,51.19954495491494,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Datadog"", ""provisional"": false, ""rank"": 40}",2026-12-28
+ts-arena,32,timesfm-2.0-500m,reference,Arena Score,50.98487975024862,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""google"", ""provisional"": false, ""rank"": 41}",2026-12-28
+ts-arena,33,kairos-10m,reference,Arena Score,49.51539148061933,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""ShanghaiTech / Ant Group"", ""provisional"": false, ""rank"": 42}",2026-12-28
+ts-arena,34,tabpfn-ts,reference,Arena Score,45.9312041575204,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Prior Labs"", ""provisional"": false, ""rank"": 44}",2026-12-28
+ts-arena,35,time-moe-200m,reference,Arena Score,44.41098817382816,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Maple728"", ""provisional"": false, ""rank"": 45}",2026-12-28
+ts-arena,36,time-moe-50m,reference,Arena Score,44.171241381529924,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Maple728"", ""provisional"": false, ""rank"": 46}",2026-12-28
+ts-arena,37,tinytimemixer-r2-1024-96,reference,Arena Score,42.537230319497525,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""IBM"", ""provisional"": false, ""rank"": 47}",2026-12-28
+ts-arena,38,moirai-base-model,reference,Arena Score,41.56482684633856,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Salesforce"", ""provisional"": false, ""rank"": 48}",2026-12-28
+ts-arena,39,tinytimemixer-r1-1024-96,reference,Arena Score,40.86167361216919,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""IBM"", ""provisional"": false, ""rank"": 49}",2026-12-28
+ts-arena,40,moirai-large,reference,Arena Score,40.717180525307654,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Salesforce"", ""provisional"": false, ""rank"": 50}",2026-12-28
+ts-arena,41,moirai-small,reference,Arena Score,35.34740120200205,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""Salesforce"", ""provisional"": false, ""rank"": 52}",2026-12-28
+ts-arena,42,seasonal-naive,reference,Arena Score,26.811027991962188,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""None"", ""provisional"": false, ""rank"": 56}",2026-12-28
+ts-arena,43,seasonal-average,reference,Arena Score,25.04784399579934,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""None"", ""provisional"": false, ""rank"": 58}",2026-12-28
+ts-arena,44,simple-moving-average,reference,Arena Score,-7.285338876768977,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""None"", ""provisional"": false, ""rank"": 61}",2026-12-28
+ts-arena,45,moment-base-model,reference,Arena Score,-20.217136085284302,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""AutonLab"", ""provisional"": false, ""rank"": 62}",2026-12-28
+ts-arena,46,moment-large,reference,Arena Score,-22.65283309407774,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""AutonLab"", ""provisional"": false, ""rank"": 63}",2026-12-28
+ts-arena,47,moment-small,reference,Arena Score,-29.092011190349066,True,"{""calculation_date"": ""2026-12-28"", ""low_coverage"": false, ""org"": ""AutonLab"", ""provisional"": false, ""rank"": 64}",2026-12-28

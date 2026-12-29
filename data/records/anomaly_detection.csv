@@ -1,0 +1,85 @@
+source,order,name,label,metric,value,higher_is_better,flags,retrieved
+cafe,1,Kabosu-0.6M,verified,A (chance-normalised VUS-PR),0.671537046359568,True,"{""org"": ""Gruzver Romario Phocco Cáceres"", ""parameters"": ""0.62M""}",2026-12-28
+cafe,2,ci-proto,verified,A (chance-normalised VUS-PR),0.6598238037913507,True,"{""org"": ""Continuous Intelligence"", ""parameters"": ""167M""}",2026-12-28
+cafe,3,Saturn-10M,CAFE 1.0,A (chance-normalised VUS-PR),0.659272968866265,True,"{""org"": ""Forgis"", ""parameters"": ""10.6M""}",2026-12-28
+cafe,4,Saturn-20M,CAFE 1.0,A (chance-normalised VUS-PR),0.6591786327785513,True,"{""org"": ""Forgis"", ""parameters"": ""20.8M""}",2026-12-28
+cafe,5,Saturn-1M,CAFE 1.0,A (chance-normalised VUS-PR),0.6549254970744673,True,"{""org"": ""Forgis"", ""parameters"": ""0.97M""}",2026-12-28
+cafe,6,Mantis,CAFE 1.0,A (chance-normalised VUS-PR),0.6545452989389745,True,"{""org"": ""Huawei Paris"", ""parameters"": ""8.1M""}",2026-12-28
+cafe,7,NuTime,CAFE 1.0,A (chance-normalised VUS-PR),0.6501020539655218,True,"{""org"": ""Lin et al."", ""parameters"": ""1.2M""}",2026-12-28
+cafe,8,Chronos-2,CAFE 1.0,A (chance-normalised VUS-PR),0.642761107861984,True,"{""org"": ""Amazon"", ""parameters"": ""119.5M""}",2026-12-28
+cafe,9,ci-proto-submission-1,verified,A (chance-normalised VUS-PR),0.6411176065966872,True,"{""org"": ""Continuous Intelligence"", ""parameters"": ""167M""}",2026-12-28
+cafe,10,kumo-forecast,CAFE 1.0,A (chance-normalised VUS-PR),0.6356176365172298,True,"{""org"": ""NVIDIA"", ""parameters"": ""341.2M""}",2026-12-28
+cafe,11,TimeJEPA-EBM,verified,A (chance-normalised VUS-PR),0.6350504523824637,True,"{""org"": ""Yvann Vincent"", ""parameters"": ""1.1M""}",2026-12-28
+cafe,12,TiRex-2,CAFE 1.0,A (chance-normalised VUS-PR),0.6326868556024128,True,"{""org"": ""NX-AI"", ""parameters"": ""82.5M""}",2026-12-28
+cafe,13,Toto-Open-Base-1.0,CAFE 1.0,A (chance-normalised VUS-PR),0.6311242541213818,True,"{""org"": ""Datadog"", ""parameters"": ""151.3M""}",2026-12-28
+cafe,14,Timestral-209M,CAFE 1.0,A (chance-normalised VUS-PR),0.6304043618223591,True,"{""org"": ""Mistral AI"", ""parameters"": ""209.3M""}",2026-12-28
+cafe,15,Tafsut-Synth,verified,A (chance-normalised VUS-PR),0.6285340942448409,True,"{""org"": ""Tafsut-FM"", ""parameters"": ""102.9M""}",2026-12-28
+cafe,16,Timestral-123M,CAFE 1.0,A (chance-normalised VUS-PR),0.6279075642078092,True,"{""org"": ""Mistral AI"", ""parameters"": ""122.6M""}",2026-12-28
+cafe,17,t0,CAFE 1.0,A (chance-normalised VUS-PR),0.6271308516662909,True,"{""org"": ""The Forecasting Company"", ""parameters"": ""255.6M""}",2026-12-28
+cafe,18,TimesFM-3,CAFE 1.0,A (chance-normalised VUS-PR),0.6225825162947171,True,"{""org"": ""Google Research"", ""parameters"": ""330.7M""}",2026-12-28
+cafe,19,Timestral-28M,CAFE 1.0,A (chance-normalised VUS-PR),0.6149331277141978,True,"{""org"": ""Mistral AI"", ""parameters"": ""27.8M""}",2026-12-28
+cafe,20,Timestral-5M,CAFE 1.0,A (chance-normalised VUS-PR),0.6114231802311637,True,"{""org"": ""Mistral AI"", ""parameters"": ""5.2M""}",2026-12-28
+cafe,21,TimesFM-2.5-200M,CAFE 1.0,A (chance-normalised VUS-PR),0.6031588578076517,True,"{""org"": ""Google Research"", ""parameters"": ""231.3M""}",2026-12-28
+tsb-ad,1,TopoVoid-0.2B-Acoustic,pretrained,TSB-AD-U (VUS-PR),0.73,True,"{""TSB-AD-M"": 0.57, ""category"": ""Foundation Model"", ""code"": ""Binary"", ""online"": false, ""open_weights"": false, ""pretrained"": true}",2026-12-28
+tsb-ad,2,DualRefKNN,,TSB-AD-U (VUS-PR),0.72,True,"{""TSB-AD-M"": 0.57, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,3,DR-kNN,,TSB-AD-U (VUS-PR),0.72,True,"{""TSB-AD-M"": 0.57, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,4,MSGeomAD,,TSB-AD-U (VUS-PR),0.7,True,"{""TSB-AD-M"": null, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,5,Syntropic-MP,pretrained,TSB-AD-U (VUS-PR),0.69,True,"{""TSB-AD-M"": null, ""category"": ""Hybrid"", ""code"": ""Open"", ""online"": false, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,6,CHARM (kNN),pretrained,TSB-AD-U (VUS-PR),0.68,True,"{""TSB-AD-M"": 0.54, ""category"": ""Hybrid"", ""code"": ""Open"", ""online"": false, ""open_weights"": false, ""pretrained"": true}",2026-12-28
+tsb-ad,7,TiFAD,pretrained,TSB-AD-U (VUS-PR),0.68,True,"{""TSB-AD-M"": 0.5, ""category"": ""Hybrid"", ""code"": ""Open"", ""online"": false, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,8,Syntropic,pretrained,TSB-AD-U (VUS-PR),0.67,True,"{""TSB-AD-M"": null, ""category"": ""Hybrid"", ""code"": ""Open"", ""online"": false, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,9,NeuroPrism,,TSB-AD-U (VUS-PR),0.67,True,"{""TSB-AD-M"": 0.58, ""category"": ""Hybrid"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,10,PrismAD,,TSB-AD-U (VUS-PR),0.66,True,"{""TSB-AD-M"": 0.56, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,11,HYDRA,,TSB-AD-U (VUS-PR),0.65,True,"{""TSB-AD-M"": 0.45, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,12,HYDRA (Exact),,TSB-AD-U (VUS-PR),0.65,True,"{""TSB-AD-M"": 0.43, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,13,KNN-MeanRef,,TSB-AD-U (VUS-PR),0.64,True,"{""TSB-AD-M"": null, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,14,CHARM (ZS),pretrained,TSB-AD-U (VUS-PR),0.61,True,"{""TSB-AD-M"": 0.46, ""category"": ""Hybrid"", ""code"": ""Open"", ""online"": false, ""open_weights"": false, ""pretrained"": true}",2026-12-28
+tsb-ad,15,VERITY-AD,,TSB-AD-U (VUS-PR),0.61,True,"{""TSB-AD-M"": null, ""category"": ""Undisclosed"", ""code"": ""Binary"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,16,Anlu,pretrained,TSB-AD-U (VUS-PR),0.6,True,"{""TSB-AD-M"": null, ""category"": ""Foundation Model"", ""code"": ""Open"", ""online"": true, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,17,Time-RCD+MAFT (FT),pretrained,TSB-AD-U (VUS-PR),0.59,True,"{""TSB-AD-M"": null, ""category"": ""Foundation Model"", ""code"": ""Binary"", ""online"": false, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,18,TiFAD (ZS),pretrained,TSB-AD-U (VUS-PR),0.58,True,"{""TSB-AD-M"": 0.41, ""category"": ""Foundation Model"", ""code"": ""Open"", ""online"": true, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,19,VETime,pretrained,TSB-AD-U (VUS-PR),0.57,True,"{""TSB-AD-M"": 0.39, ""category"": ""Foundation Model"", ""code"": ""Open"", ""online"": false, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,20,TSPulse (FT),pretrained,TSB-AD-U (VUS-PR),0.55,True,"{""TSB-AD-M"": 0.39, ""category"": ""Foundation Model"", ""code"": ""Open"", ""online"": true, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,21,Time-RCD,pretrained,TSB-AD-U (VUS-PR),0.52,True,"{""TSB-AD-M"": 0.32, ""category"": ""Foundation Model"", ""code"": ""Open"", ""online"": true, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,22,TSPulse (ZS),pretrained,TSB-AD-U (VUS-PR),0.48,True,"{""TSB-AD-M"": 0.36, ""category"": ""Foundation Model"", ""code"": ""Open"", ""online"": true, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,23,StreamVAE,,TSB-AD-U (VUS-PR),0.45,True,"{""TSB-AD-M"": 0.44, ""category"": ""Neural Network"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,24,MMPAD,,TSB-AD-U (VUS-PR),0.44,True,"{""TSB-AD-M"": 0.35, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,25,AxonAD,,TSB-AD-U (VUS-PR),0.43,True,"{""TSB-AD-M"": 0.5, ""category"": ""Neural Network"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,26,PCA,,TSB-AD-U (VUS-PR),0.42,True,"{""TSB-AD-M"": 0.31, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,27,xLSTMAD,,TSB-AD-U (VUS-PR),0.4,True,"{""TSB-AD-M"": 0.39, ""category"": ""Neural Network"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,28,KShapeAD,,TSB-AD-U (VUS-PR),0.4,True,"{""TSB-AD-M"": null, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,29,POLY,,TSB-AD-U (VUS-PR),0.39,True,"{""TSB-AD-M"": null, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,30,Series2Graph,,TSB-AD-U (VUS-PR),0.39,True,"{""TSB-AD-M"": null, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,31,MOMENT (FT),pretrained,TSB-AD-U (VUS-PR),0.39,True,"{""TSB-AD-M"": null, ""category"": ""Foundation Model"", ""code"": ""Open"", ""online"": true, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,32,MOMENT (ZS),pretrained,TSB-AD-U (VUS-PR),0.38,True,"{""TSB-AD-M"": null, ""category"": ""Foundation Model"", ""code"": ""Open"", ""online"": true, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,33,KMeansAD,,TSB-AD-U (VUS-PR),0.37,True,"{""TSB-AD-M"": 0.29, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,34,USAD,,TSB-AD-U (VUS-PR),0.36,True,"{""TSB-AD-M"": 0.3, ""category"": ""Neural Network"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,35,MatrixProfile,,TSB-AD-U (VUS-PR),0.35,True,"{""TSB-AD-M"": null, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,36,KNN,,TSB-AD-U (VUS-PR),0.35,True,"{""TSB-AD-M"": 0.18, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,37,SAND,,TSB-AD-U (VUS-PR),0.34,True,"{""TSB-AD-M"": null, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,38,CNN,,TSB-AD-U (VUS-PR),0.34,True,"{""TSB-AD-M"": 0.31, ""category"": ""Neural Network"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,39,LSTMAD,,TSB-AD-U (VUS-PR),0.33,True,"{""TSB-AD-M"": 0.31, ""category"": ""Neural Network"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,40,SR,,TSB-AD-U (VUS-PR),0.32,True,"{""TSB-AD-M"": null, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,41,TimesFM,pretrained,TSB-AD-U (VUS-PR),0.3,True,"{""TSB-AD-M"": null, ""category"": ""Foundation Model"", ""code"": ""Open"", ""online"": true, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,42,IForest,,TSB-AD-U (VUS-PR),0.3,True,"{""TSB-AD-M"": 0.2, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,43,OmniAnomaly,,TSB-AD-U (VUS-PR),0.29,True,"{""TSB-AD-M"": 0.31, ""category"": ""Neural Network"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,44,Lag-Llama,pretrained,TSB-AD-U (VUS-PR),0.27,True,"{""TSB-AD-M"": null, ""category"": ""Foundation Model"", ""code"": ""Open"", ""online"": true, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,45,Chronos,pretrained,TSB-AD-U (VUS-PR),0.27,True,"{""TSB-AD-M"": null, ""category"": ""Foundation Model"", ""code"": ""Open"", ""online"": true, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,46,AutoEncoder,,TSB-AD-U (VUS-PR),0.26,True,"{""TSB-AD-M"": 0.3, ""category"": ""Neural Network"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,47,TimesNet,,TSB-AD-U (VUS-PR),0.26,True,"{""TSB-AD-M"": 0.19, ""category"": ""Neural Network"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,48,TranAD,,TSB-AD-U (VUS-PR),0.26,True,"{""TSB-AD-M"": 0.18, ""category"": ""Neural Network"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,49,FITS,,TSB-AD-U (VUS-PR),0.26,True,"{""TSB-AD-M"": 0.21, ""category"": ""Neural Network"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,50,LOF,,TSB-AD-U (VUS-PR),0.25,True,"{""TSB-AD-M"": 0.14, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,51,OFA,pretrained,TSB-AD-U (VUS-PR),0.24,True,"{""TSB-AD-M"": 0.21, ""category"": ""Foundation Model"", ""code"": ""Open"", ""online"": true, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,52,MCD,,TSB-AD-U (VUS-PR),0.24,True,"{""TSB-AD-M"": 0.27, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,53,OCSVM,,TSB-AD-U (VUS-PR),0.23,True,"{""TSB-AD-M"": 0.26, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,54,HBOS,,TSB-AD-U (VUS-PR),0.23,True,"{""TSB-AD-M"": 0.19, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,55,Sub-IForest,,TSB-AD-U (VUS-PR),0.22,True,"{""TSB-AD-M"": null, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,56,Donut,,TSB-AD-U (VUS-PR),0.2,True,"{""TSB-AD-M"": 0.26, ""category"": ""Neural Network"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,57,AnomalyTransformer,,TSB-AD-U (VUS-PR),0.12,True,"{""TSB-AD-M"": 0.12, ""category"": ""Neural Network"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,58,RobustPCA,,TSB-AD-U (VUS-PR),,True,"{""TSB-AD-M"": 0.24, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,59,CBLOF,,TSB-AD-U (VUS-PR),,True,"{""TSB-AD-M"": 0.27, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,60,EIF,,TSB-AD-U (VUS-PR),,True,"{""TSB-AD-M"": 0.21, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,61,COPOD,,TSB-AD-U (VUS-PR),,True,"{""TSB-AD-M"": 0.2, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": false, ""open_weights"": null, ""pretrained"": false}",2026-12-28
+tsb-ad,62,SRSA,pretrained,TSB-AD-U (VUS-PR),,True,"{""TSB-AD-M"": 0.47, ""category"": ""Foundation Model"", ""code"": ""Open"", ""online"": false, ""open_weights"": true, ""pretrained"": true}",2026-12-28
+tsb-ad,63,GravBits,,TSB-AD-U (VUS-PR),,True,"{""TSB-AD-M"": 0.34, ""category"": ""Statistical"", ""code"": ""Open"", ""online"": true, ""open_weights"": null, ""pretrained"": false}",2026-12-28

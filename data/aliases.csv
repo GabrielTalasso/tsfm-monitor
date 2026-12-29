@@ -1,0 +1,538 @@
+source,name,model_id,evidence,note
+boom,Toto-Open-Base-1.0,toto-open-base-1.0,name states version and size,
+boom,autoarima,,not a foundation model,the source labels it 'statistical'
+boom,autoets,,not a foundation model,the source labels it 'statistical'
+boom,autotheta,,not a foundation model,the source labels it 'statistical'
+boom,chronos_2,chronos-2,name states version and size,
+boom,chronos_bolt_base,chronos-bolt-base,name states version and size,
+boom,chronos_bolt_small,chronos-bolt-small,name states version and size,
+boom,moirai_1.1_base,moirai-1.1-r-base,name states version and size,
+boom,moirai_1.1_large,moirai-1.1-r-large,name states version and size,
+boom,moirai_1.1_small,moirai-1.1-r-small,name states version and size,
+boom,moirai_2_small,moirai-2.0-r-small,name states version and size,
+boom,seasonalnaive,,not a foundation model,the source labels it 'statistical'
+boom,time-moe-200M,time-moe-200m,name states version and size,
+boom,time-moe-50M,time-moe-50m,name states version and size,
+boom,timer,,excluded,version not stated
+boom,timesfm_2_0_500m,timesfm-2.0-500m,name states version and size,
+boom,timesfm_2_5_200m,timesfm-2.5-200m,name states version and size,
+boom,toto_2.0_1b,toto-2.0-1b,name states version and size,
+boom,toto_2.0_2.5b,toto-2.0-2.5b,name states version and size,
+boom,toto_2.0_22m,toto-2.0-22m,name states version and size,
+boom,toto_2.0_313m,toto-2.0-313m,name states version and size,
+boom,toto_2.0_4m,toto-2.0-4m,name states version and size,
+boom,visionts,,excluded,version and size not stated
+cafe,Chronos-2,chronos-2,same weights repository,
+cafe,Kabosu-0.6M,kabosu-0.6m,only source with this model; source's own metadata,
+cafe,Mantis,mantis,only source with this model; source's own metadata,
+cafe,NuTime,nutime,only source with this model; source's own metadata,
+cafe,Saturn-10M,saturn-10m,only source with this model; source's own metadata,
+cafe,Saturn-1M,saturn-1m,only source with this model; source's own metadata,
+cafe,Saturn-20M,saturn-20m,only source with this model; source's own metadata,
+cafe,Tafsut-Synth,tafsut-synth,name and developer,CAFE lists no weights for this entry
+cafe,TiRex-2,tirex-2,same weights repository,
+cafe,TimeJEPA-EBM,timejepa-ebm,only source with this model; source's own metadata,
+cafe,TimesFM-2.5-200M,timesfm-2.5-200m,same weights repository,
+cafe,TimesFM-3,timesfm-3,same weights repository,
+cafe,Timestral-123M,timestral-123m,same weights repository,
+cafe,Timestral-209M,timestral-209m,same weights repository,
+cafe,Timestral-28M,timestral-28m,same weights repository,
+cafe,Timestral-5M,timestral-5m,same weights repository,
+cafe,Toto-Open-Base-1.0,toto-open-base-1.0,same weights repository,
+cafe,ci-proto,ci-proto,same weights repository,
+cafe,ci-proto-submission-1,ci-proto,same weights repository,CAFE lists the same ci-proto weights revision (ee30313) as for its ci-proto entry
+cafe,kumo-forecast,kumo-forecast,only source with this model; source's own metadata,
+cafe,t0,t0-gamma,same weights repository,
+cref,__baseline__,,not a foundation model,Seasonal Naive baseline
+cref,agentic-kiro-cli,,not a foundation model,the source labels it 'agentic'
+cref,agentic-kiro-cli-opus-5,,not a foundation model,the source labels it 'agentic'
+cref,autoets,,not a foundation model,the source labels it 'statistical'
+cref,autotheta,,not a foundation model,the source labels it 'statistical'
+cref,chronos-2,chronos-2,same weights repository,
+cref,chronos-bolt-base,chronos-bolt-base,same weights repository,
+cref,direct-prompt-gpt-5-6-sol,,not a foundation model,the source labels it 'llm-based'
+cref,direct-prompt-opus-4-6,,not a foundation model,the source labels it 'llm-based'
+cref,direct-prompt-opus-4-8,,not a foundation model,the source labels it 'llm-based'
+cref,direct-prompt-opus-5,,not a foundation model,the source labels it 'llm-based'
+cref,direct-prompt-sonnet-4-6,,not a foundation model,the source labels it 'llm-based'
+cref,direct-prompt-sonnet-5,,not a foundation model,the source labels it 'llm-based'
+cref,dp-chronos2-gpt-5-6-sol,,not a foundation model,the source labels it 'llm-based'
+cref,dp-chronos2-opus-5,,not a foundation model,the source labels it 'llm-based'
+cref,dp-chronos2-sonnet-4-6,,not a foundation model,the source labels it 'llm-based'
+cref,flowstate-r1-1,flowstate,same weights repository,
+cref,moirai-2-small,moirai-2.0-r-small,same weights repository,
+cref,naive,,not a foundation model,the source labels it 'statistical'
+cref,t0-gamma,t0-gamma,same weights repository,
+cref,tabpfn-ts-3,tabpfn-ts-3,same weights repository,
+cref,timesfm-2-5,timesfm-2.5-200m,same weights repository,
+cref,timesfm-3,timesfm-3,same weights repository,
+cref,tirex,tirex,same weights repository,
+cref,tirex-2,tirex-2,same weights repository,
+cref,toto-2-1b,toto-2.0-1b,same weights repository,
+fev-bench,AutoARIMA,,not a foundation model,the source labels it 'statistical'
+fev-bench,AutoETS,,not a foundation model,the source labels it 'statistical'
+fev-bench,AutoTheta,,not a foundation model,the source labels it 'statistical'
+fev-bench,CatBoost,,not a foundation model,the source labels it 'task-specific'
+fev-bench,Chronos-2,chronos-2,same weights repository,
+fev-bench,Chronos-3 (Base),chronos-3-base,same weights repository,
+fev-bench,Chronos-3 (Large),chronos-3-large,same weights repository,
+fev-bench,Chronos-Bolt,chronos-bolt-base,same weights repository,
+fev-bench,DeepAR,,not a foundation model,the source labels it 'task-specific'
+fev-bench,Drift,,not a foundation model,the source labels it 'statistical'
+fev-bench,FlowState,granite-flowstate-r1,same weights repository,
+fev-bench,LightGBM,,not a foundation model,the source labels it 'task-specific'
+fev-bench,Moirai-2.0,moirai-2.0-r-small,same weights repository,
+fev-bench,Naive,,not a foundation model,the source labels it 'statistical'
+fev-bench,PatchTST,,not a foundation model,the source labels it 'task-specific'
+fev-bench,PathFM-300M,pathfm-300m,same weights repository,
+fev-bench,Seasonal Naive,,not a foundation model,the source labels it 'statistical'
+fev-bench,Simons-297M,simons-297m,same weights repository,
+fev-bench,Stat. Ensemble,,not a foundation model,the source labels it 'statistical'
+fev-bench,Sundial-Base,sundial-base-128m,same weights repository,
+fev-bench,TFT,,not a foundation model,the source labels it 'task-specific'
+fev-bench,TS-ICL,ts-icl,same weights repository,
+fev-bench,TSFM-1-224M,tsfm-1-224m,only source with this model; source's own metadata,
+fev-bench,TabPFN-TS,tabpfn-ts,name and developer,fev-bench links the TabPFN v2 regressor that TabPFN-TS uses
+fev-bench,TabPFN-TS-3,tabpfn-ts-3,same weights repository,
+fev-bench,Tafsut-FEV,tafsut-fev,same weights repository,
+fev-bench,TiRex,tirex,same weights repository,
+fev-bench,TiRex-2,tirex-2-fevbench,same weights repository,
+fev-bench,TimesFM-2.5,timesfm-2.5-200m,same weights repository,
+fev-bench,Timestral-209M,timestral-209m,same weights repository,
+fev-bench,Toto-1.0,toto-open-base-1.0,same weights repository,
+fev-bench,Toto-2.0-2.5B,toto-2.0-2.5b,same weights repository,
+fev-bench,Toto-2.0-22m,toto-2.0-22m,same weights repository,
+fev-bench,chakrats-os-10m,chakrats-os-10m,same weights repository,
+fev-bench,ci-proto,ci-proto,same weights repository,
+fev-bench,citras-fm,citras-fm,only source with this model; source's own metadata,
+fev-bench,iAmTime,iamtime,same weights repository,
+fev-bench,t0-beta,t0-beta,same weights repository,
+fev-bench,t0-gamma,t0-gamma,same weights repository,
+fev-bench,timeh2o-v1,timeh2o-v1,same weights repository,
+fev-bench,timesfm-3,timesfm-3,same weights repository,
+gift-eval,Acto-Agent-1,,not a foundation model,the source labels it 'agentic'
+gift-eval,Albert,,not a foundation model,the source labels it 'agentic'
+gift-eval,AugmentedFormer,,not a foundation model,the source labels it 'deep-learning'
+gift-eval,AugmentedFormer-Plus,,not a foundation model,the source labels it 'deep-learning'
+gift-eval,Auto_Arima,,not a foundation model,the source labels it 'statistical'
+gift-eval,Auto_ETS,,not a foundation model,the source labels it 'statistical'
+gift-eval,Auto_Theta,,not a foundation model,the source labels it 'statistical'
+gift-eval,Axiomorph-Chronos2-99M-v1,axiomorph-chronos2-99m-v1,only source with this model; source's own metadata,
+gift-eval,Axiomorph-Chronos2-v1,axiomorph-chronos2-v1,only source with this model; source's own metadata,
+gift-eval,Axiomorph-TiRex2-v1,axiomorph-tirex2-v1,only source with this model; source's own metadata,
+gift-eval,Axiomorph-TimesFM2.5-v1,axiomorph-timesfm2.5-v1,only source with this model; source's own metadata,
+gift-eval,CHARM,charm,only source with this model; source's own metadata,
+gift-eval,CalendarResidualLEAR-v2,,not a foundation model,the source labels it 'statistical'
+gift-eval,CastStar,,not a foundation model,the source labels it 'agentic'
+gift-eval,ChakraTS,chakrats,same weights repository,
+gift-eval,ChakraTS-Lab,,not a foundation model,the source labels it 'agentic'
+gift-eval,ChakraTS-OS-10M,chakrats-os-10m,same weights repository,
+gift-eval,Chronos-2,chronos-2,same weights repository,
+gift-eval,Chronos-2-Synth,chronos-2-synth,same weights repository,
+gift-eval,Chronos-3 (Base),chronos-3-base,same weights repository,
+gift-eval,Chronos-3 (Large),chronos-3-large,same weights repository,
+gift-eval,Chronos-3 (Mini),chronos-3-mini,same weights repository,
+gift-eval,Chronos-3 (Small),chronos-3-small,same weights repository,
+gift-eval,Chronos-3 (Tiny),chronos-3-tiny,same weights repository,
+gift-eval,Chronos_base,chronos-t5-base,same weights repository,
+gift-eval,Chronos_large,chronos-t5-large,same weights repository,
+gift-eval,Chronos_small,chronos-t5-small,same weights repository,
+gift-eval,CleanTS-65M,cleants-65m,only source with this model; source's own metadata,
+gift-eval,Cobra-Agent,,not a foundation model,the source labels it 'agentic'
+gift-eval,Credence,,not a foundation model,the source labels it 'agentic'
+gift-eval,Crossformer,,not a foundation model,the source labels it 'deep-learning'
+gift-eval,DLinear,,not a foundation model,the source labels it 'deep-learning'
+gift-eval,DLinear-t,,not a foundation model,the source labels it 'deep-learning'
+gift-eval,DeOSAlphaTimeGPTPredictor-2025,deosalphatimegptpredictor-2025,only source with this model; source's own metadata,
+gift-eval,DeepAR,,not a foundation model,the source labels it 'deep-learning'
+gift-eval,EFG-base,efg-base,only source with this model; source's own metadata,
+gift-eval,EXAONE-Forecast,exaone-forecast,only source with this model; source's own metadata,
+gift-eval,EXAONE-Forecast-Agent,,not a foundation model,the source labels it 'agentic'
+gift-eval,EndForecast,,not a foundation model,the source labels it 'agentic'
+gift-eval,FFM,,not a foundation model,the source labels it 'deep-learning'
+gift-eval,FLAIR,,not a foundation model,the source labels it 'statistical'
+gift-eval,Falcon-2.0,falcon-2.0,only source with this model; source's own metadata,
+gift-eval,Falcon-Agent,,not a foundation model,the source labels it 'agentic'
+gift-eval,Falcon-X,falcon-x,only source with this model; source's own metadata,
+gift-eval,FastCastrage,,not a foundation model,the source labels it 'agentic'
+gift-eval,FlowState-9.1M,,excluded,same link as FlowState-r1.1 on this source; which checkpoint it is cannot be told
+gift-eval,FlowState-r1.1,flowstate,same weights repository,
+gift-eval,ForecastMate,,not a foundation model,the source labels it 'agentic'
+gift-eval,Fracast-0,fracast-0,only source with this model; source's own metadata,
+gift-eval,Granite-FlowState-r1.1,granite-flowstate-r1,same weights repository,
+gift-eval,Granite-PatchTST-FM-r1,granite-patchtst-fm-r1,same weights repository,
+gift-eval,Granite-PatchTST-FM-r2,granite-patchtst-fm-r2,same weights repository,
+gift-eval,Granite-timeseries-ensemble-r1-iqr,,not a foundation model,the source labels it 'agentic'
+gift-eval,Granite-timeseries-ensemble-r1-probabilistic,,not a foundation model,the source labels it 'agentic'
+gift-eval,HART-36M,hart-36m,only source with this model; source's own metadata,
+gift-eval,HCR,,not a foundation model,the source labels it 'agentic'
+gift-eval,IK-QuadTSFM,,not a foundation model,the source labels it 'agentic'
+gift-eval,Kairos_10m,kairos-10m,same weights repository,
+gift-eval,Kairos_23m,kairos-23m,same weights repository,
+gift-eval,Kairos_50m,kairos-50m,same weights repository,
+gift-eval,LLDW,,not a foundation model,the source labels it 'agentic'
+gift-eval,LLG,,not a foundation model,the source labels it 'agentic'
+gift-eval,LS-Agent,,not a foundation model,the source labels it 'agentic'
+gift-eval,LS-MoE,,not a foundation model,the source labels it 'agentic'
+gift-eval,Lag-Llama,lag-llama,only source with this model; source's own metadata,
+gift-eval,Lingjiang,lingjiang,only source with this model; source's own metadata,
+gift-eval,Lingjiang2.0,lingjiang2.0,only source with this model; source's own metadata,
+gift-eval,LiteSpecFormer,litespecformer,only source with this model; source's own metadata,
+gift-eval,LongSeer-v1.0,longseer-v1.0,only source with this model; source's own metadata,
+gift-eval,MADI-ST-v1,,not a foundation model,the source labels it 'agentic'
+gift-eval,MADI-ST-v2,,not a foundation model,the source labels it 'agentic'
+gift-eval,Metamorph1.0,metamorph1.0,only source with this model; source's own metadata,
+gift-eval,Metamorph1.0-4.5M,metamorph1.0-4.5m,only source with this model; source's own metadata,
+gift-eval,Migas-1.0,migas-1.0,only source with this model; source's own metadata,
+gift-eval,Mobius-0.5,mobius-0.5,only source with this model; source's own metadata,
+gift-eval,Moirai2,moirai-2.0-r-small,same weights repository,
+gift-eval,MoiraiAgent,,not a foundation model,the source labels it 'agentic'
+gift-eval,MoiraiAgent-leaking,,not a foundation model,the source labels it 'agentic'
+gift-eval,Moirai_base,moirai-1.1-r-base,same weights repository,
+gift-eval,Moirai_large,moirai-1.1-r-large,same weights repository,
+gift-eval,Moirai_small,,excluded,name says small but the published link is moirai-1.1-R-large; the source is inconsistent
+gift-eval,Morpheus-2.0,morpheus-2.0,only source with this model; source's own metadata,
+gift-eval,N-BEATS,,not a foundation model,the source labels it 'deep-learning'
+gift-eval,Naive,,not a foundation model,the source labels it 'statistical'
+gift-eval,Nring-Sampled-0.121pctPerEpoch-30epoch,,not a foundation model,the source labels it 'deep-learning'
+gift-eval,OpenTSLM-TeeMoE,,not a foundation model,the source labels it 'agentic'
+gift-eval,PCFM,pcfm,only source with this model; source's own metadata,
+gift-eval,PDM-Femto,pdm-femto,developer page link,
+gift-eval,PDM-Nano,pdm-nano,developer page link,
+gift-eval,PDM-Pico,pdm-pico,developer page link,
+gift-eval,PERSONA-AI-T4,,not a foundation model,the source labels it 'agentic'
+gift-eval,PSK-Base,,not a foundation model,the source labels it 'agentic'
+gift-eval,PSK-Full,,not a foundation model,the source labels it 'agentic'
+gift-eval,PatchFM,patchfm,only source with this model; source's own metadata,
+gift-eval,PatchTST,,not a foundation model,the source labels it 'deep-learning'
+gift-eval,PatchTST-FM-r1,patchtst-fm-r1,same weights repository,
+gift-eval,Prism,,not a foundation model,the source labels it 'agentic'
+gift-eval,QiYao-M,qiyao-m,only source with this model; source's own metadata,
+gift-eval,RAES-Conductance-Ensemble,,not a foundation model,the source labels it 'agentic'
+gift-eval,RAES-Conductance-Ensemble-V,,not a foundation model,the source labels it 'agentic'
+gift-eval,RacineCast-1,,not a foundation model,the source labels it 'agentic'
+gift-eval,RacineCast-1-NC,,not a foundation model,the source labels it 'agentic'
+gift-eval,RegLab-AH-1,,not a foundation model,the source labels it 'agentic'
+gift-eval,RegLab-AH-2,,not a foundation model,the source labels it 'agentic'
+gift-eval,RegLab-AH-3,,not a foundation model,the source labels it 'agentic'
+gift-eval,Reverso,reverso,only source with this model; source's own metadata,
+gift-eval,Reverso-Nano,reverso-nano,only source with this model; source's own metadata,
+gift-eval,Reverso-Small,reverso-small,only source with this model; source's own metadata,
+gift-eval,STRIDE (+Chronos-2),stride-chronos-2,only source with this model; source's own metadata,
+gift-eval,STRIDE (+Timer-S1),stride-timer-s1,only source with this model; source's own metadata,
+gift-eval,STRIDE w/ Synapse,,not a foundation model,the source labels it 'agentic'
+gift-eval,Samay,,not a foundation model,the source labels it 'agentic'
+gift-eval,Seasonal_Naive,,not a foundation model,the source labels it 'statistical'
+gift-eval,Simons-178M,simons-178m,same weights repository,
+gift-eval,Simons-25M,simons-25m,same weights repository,
+gift-eval,Simons-297M,simons-297m,same weights repository,
+gift-eval,Simons-60M,simons-60m,same weights repository,
+gift-eval,Super-Linear,super-linear,only source with this model; source's own metadata,
+gift-eval,Synapse,,not a foundation model,the source labels it 'agentic'
+gift-eval,TEMPO_ENSEMBLE,,not a foundation model,the source labels it 'fine-tuned'
+gift-eval,TFT,,not a foundation model,the source labels it 'deep-learning'
+gift-eval,TIDE,,not a foundation model,the source labels it 'deep-learning'
+gift-eval,TIMEHEDGE,,not a foundation model,the source labels it 'agentic'
+gift-eval,TS-Evolve-v1,,not a foundation model,the source labels it 'agentic'
+gift-eval,TS-Evolve-v2,,not a foundation model,the source labels it 'agentic'
+gift-eval,TSOrchestra,,not a foundation model,the source labels it 'agentic'
+gift-eval,TSOrchestra-test,,not a foundation model,the source labels it 'fine-tuned'
+gift-eval,TSRouter,,not a foundation model,the source labels it 'agentic'
+gift-eval,TTM-R1-Pretrained,ttm-r1,same weights repository,
+gift-eval,TTM-R2-Finetuned,,not a foundation model,the source labels it 'fine-tuned'
+gift-eval,TTM-R2-Pretrained,ttm-r2,same weights repository,
+gift-eval,TTM-R3-FT,,not a foundation model,the source labels it 'fine-tuned'
+gift-eval,TTM-R3-PT,ttm-r3,same weights repository,
+gift-eval,TW3Cast,,not a foundation model,the source labels it 'agentic'
+gift-eval,TabPFN-TS,tabpfn-ts,name and developer,GIFT-Eval links the GitHub package rather than weights
+gift-eval,Tabby,,not a foundation model,the source labels it 'fine-tuned'
+gift-eval,Tabby-Pretrain,tabby-pretrain,same weights repository,
+gift-eval,Tafsut-GIFT,tafsut-gift,same weights repository,
+gift-eval,Tafsut-Synth,tafsut-synth,same weights repository,
+gift-eval,Taichu-TimeSeries-Agent,,not a foundation model,the source labels it 'agentic'
+gift-eval,Taichu-TimeSeries-Agent-v2,,not a foundation model,the source labels it 'agentic'
+gift-eval,TempoPFN,tempopfn,only source with this model; source's own metadata,
+gift-eval,TiRex,tirex-1.1-gifteval,same weights repository,
+gift-eval,TiRex-2-Pretrained,tirex-2-gifteval-pretrain,same weights repository,
+gift-eval,TiRex-2-Zeroshot,tirex-2-gifteval-zs,same weights repository,
+gift-eval,TimeCopilot,,not a foundation model,the source labels it 'agentic'
+gift-eval,TimeH2O-v1,timeh2o-v1,same weights repository,
+gift-eval,TimeH2O-v1-tiny,timeh2o-v1-tiny,same weights repository,
+gift-eval,TimeRouter,,not a foundation model,the source labels it 'agentic'
+gift-eval,TimeSSM-10M,timessm-10m,only source with this model; source's own metadata,
+gift-eval,TimeSSM-2.5M,timessm-2.5m,only source with this model; source's own metadata,
+gift-eval,TimeTron-v2-33M,timetron-v2-33m,only source with this model; source's own metadata,
+gift-eval,Timer-S1,timer-s1,same weights repository,
+gift-eval,TimesFM,timesfm-1.0-200m,same weights repository,
+gift-eval,TimesFM-2.5,timesfm-2.5-200m,same weights repository,
+gift-eval,TimesFM-3,timesfm-3,same weights repository,
+gift-eval,Timestral-123M,timestral-123m,same weights repository,
+gift-eval,Timestral-209M,timestral-209m,same weights repository,
+gift-eval,Timestral-28M,timestral-28m,same weights repository,
+gift-eval,Timestral-5M,timestral-5m,same weights repository,
+gift-eval,TinyCast,tinycast,only source with this model; source's own metadata,
+gift-eval,Toto-2.0-1B,toto-2.0-1b,same weights repository,
+gift-eval,Toto-2.0-2.5B,toto-2.0-2.5b,same weights repository,
+gift-eval,Toto-2.0-2.5B-FT,,not a foundation model,the source labels it 'fine-tuned'
+gift-eval,Toto-2.0-22m,toto-2.0-22m,same weights repository,
+gift-eval,Toto-2.0-313m,toto-2.0-313m,same weights repository,
+gift-eval,Toto-2.0-4m,toto-2.0-4m,same weights repository,
+gift-eval,Toto-2.0-FnF,,not a foundation model,the source labels it 'agentic'
+gift-eval,Toto_Open_Base_1.0,toto-open-base-1.0,same weights repository,
+gift-eval,TurkForecast-FM-Chronos2-LoRA-v1,,not a foundation model,the source labels it 'fine-tuned'
+gift-eval,VISIT-1.0,visit-1.0,only source with this model; source's own metadata,
+gift-eval,VISIT-2.0,visit-2.0,only source with this model; source's own metadata,
+gift-eval,ValBestSingle-cmtt,,not a foundation model,the source labels it 'agentic'
+gift-eval,VisionTS,,excluded,size not stated (links the GitHub project)
+gift-eval,Xihe-max,xihe-max,only source with this model; source's own metadata,
+gift-eval,Xihe-ultra,xihe-ultra,only source with this model; source's own metadata,
+gift-eval,YingLong_110m,yinglong-110m,only source with this model; source's own metadata,
+gift-eval,YingLong_300m,yinglong-300m,only source with this model; source's own metadata,
+gift-eval,YingLong_50m,yinglong-50m,only source with this model; source's own metadata,
+gift-eval,YingLong_6m,yinglong-6m,only source with this model; source's own metadata,
+gift-eval,Yug,yug,only source with this model; source's own metadata,
+gift-eval,Zeus,zeus,only source with this model; source's own metadata,
+gift-eval,Zitra-Core-3.5,zitra-core-3.5,same weights repository,
+gift-eval,Zitra-Core-v3,zitra-core-v3,only source with this model; source's own metadata,
+gift-eval,Zitra-Titan-3.5,zitra-titan-3.5,same weights repository,
+gift-eval,ZooCast-Top1,,not a foundation model,the source labels it 'agentic'
+gift-eval,agent-brie-v1,,not a foundation model,the source labels it 'agentic'
+gift-eval,chronos_bolt_base,chronos-bolt-base,same weights repository,
+gift-eval,chronos_bolt_small,chronos-bolt-small,same weights repository,
+gift-eval,goia-forecast-nano-v0,goia-forecast-nano-v0,only source with this model; source's own metadata,
+gift-eval,iAmTime,iamtime,same weights repository,
+gift-eval,iTransformer,,not a foundation model,the source labels it 'deep-learning'
+gift-eval,limix_moe,,not a foundation model,the source labels it 'agentic'
+gift-eval,metis-autocast,,not a foundation model,the source labels it 'agentic'
+gift-eval,recursive-moirai-2,recursive-moirai-2,same weights repository,
+gift-eval,sundial_base_128m,sundial-base-128m,same weights repository,
+gift-eval,t0-alpha,t0-alpha,same weights repository,
+gift-eval,t0-beta,t0-beta,same weights repository,
+gift-eval,t0-gamma,t0-gamma,same weights repository,
+gift-eval,tabSutra_39M_v1.0,tabsutra-39m-v1.0,only source with this model; source's own metadata,
+gift-eval,tafsut-legacy,tafsut-univariate-base,same weights repository,
+gift-eval,timesfm_2_0_500m,timesfm-2.0-500m,same model; GIFT-Eval links the JAX release of the same weights,
+gift-eval,xLSTM-Mixer,,not a foundation model,the source labels it 'deep-learning'
+impermanent,AutoARIMA,,not a foundation model,statistical or deep learning baseline
+impermanent,AutoCES,,not a foundation model,statistical or deep learning baseline
+impermanent,AutoETS,,not a foundation model,statistical or deep learning baseline
+impermanent,AutoNBEATS,,not a foundation model,statistical or deep learning baseline
+impermanent,AutoNHITS,,not a foundation model,statistical or deep learning baseline
+impermanent,AutoPatchTST,,not a foundation model,statistical or deep learning baseline
+impermanent,AutoTFT,,not a foundation model,statistical or deep learning baseline
+impermanent,Chronos,chronos-2,version read from the source code (impermanent src/forecast/forecast.py; timecopilot 0.0.28 defaults),
+impermanent,DynamicOptimizedTheta,,not a foundation model,statistical or deep learning baseline
+impermanent,FlowState,flowstate,version read from the source code (impermanent src/forecast/forecast.py; timecopilot 0.0.28 defaults),
+impermanent,HistoricAverage,,not a foundation model,statistical or deep learning baseline
+impermanent,Moirai,moirai-1.0-r-large,version read from the source code (impermanent src/forecast/forecast.py; timecopilot 0.0.28 defaults),
+impermanent,Prophet,,not a foundation model,statistical or deep learning baseline
+impermanent,SeasonalNaive,,not a foundation model,statistical or deep learning baseline
+impermanent,TiRex,tirex,version read from the source code (impermanent src/forecast/forecast.py; timecopilot 0.0.28 defaults),
+impermanent,TimesFM,timesfm-2.5-200m,version read from the source code (impermanent src/forecast/forecast.py; timecopilot 0.0.28 defaults),
+impermanent,Toto,toto-open-base-1.0,version read from the source code (impermanent src/forecast/forecast.py; timecopilot 0.0.28 defaults),
+impermanent,ZeroModel,,not a foundation model,statistical or deep learning baseline
+time,ChakraTS,chakrats,same weights repository,
+time,ChakraTS-OS-10M,chakrats-os-10m,same weights repository,
+time,Chronos-2,chronos-2,same weights repository,
+time,Chronos-3-base,chronos-3-base,same weights repository,
+time,Chronos-3-large,chronos-3-large,same weights repository,
+time,Chronos-3-mini,chronos-3-mini,same weights repository,
+time,Chronos-3-small,chronos-3-small,same weights repository,
+time,Chronos-3-tiny,chronos-3-tiny,same weights repository,
+time,Chronos-bolt,chronos-bolt-base,same weights repository,
+time,Eidos,eidos,only source with this model; source's own metadata,
+time,Fracast-0,fracast-0,same weights repository,
+time,Hart-36M,hart-36m,name states version and size,GIFT-Eval lists HART-36M without organization; TIME names Guangdong University of Technology et al.
+time,Kairos,kairos-23m,same weights repository,
+time,Moirai2,moirai-2.0-r-small,same weights repository,
+time,Moirai_base,moirai-1.1-r-base,same weights repository,
+time,OmniScient,omniscient,only source with this model; source's own metadata,
+time,PDM-Femto,pdm-femto,developer page link and name with size,
+time,PDM-Nano,pdm-nano,developer page link and name with size,
+time,PDM-Pico,pdm-pico,developer page link and name with size,
+time,PatchTST-FM-Extended,patchtst-fm-extended,only source with this model; source's own metadata,
+time,PatchTST-FM-R1,patchtst-fm-r1,same weights repository,
+time,QiYao-M,qiyao-m,same weights repository,
+time,Simons-178M,simons-178m,same weights repository,
+time,Simons-25M,simons-25m,same weights repository,
+time,Simons-297M,simons-297m,same weights repository,
+time,Simons-60M,simons-60m,same weights repository,
+time,TS-ICL,ts-icl,same weights repository,
+time,Tabby,tabby,same weights repository,
+time,Tabby-Pretrain,tabby-pretrain,same weights repository,
+time,TiRex,tirex-1.1-gifteval,same weights repository,
+time,TimeRSI,timersi,only source with this model; source's own metadata,
+time,TimeRSI-1.5,timersi-1.5,only source with this model; source's own metadata,
+time,Timer-S1,timer-s1,same weights repository,
+time,TimesFM-1.0,timesfm-1.0-200m,same model; TIME links the PyTorch release of the same weights,
+time,TimesFM-2.0,timesfm-2.0-500m,same weights repository,
+time,TimesFM-2.5,timesfm-2.5-200m,same weights repository,
+time,TimesFM-3,timesfm-3,same weights repository,
+time,Timestral-123M,timestral-123m,same weights repository,
+time,Timestral-209M,timestral-209m,same weights repository,
+time,Timestral-28M,timestral-28m,same weights repository,
+time,Timestral-5M,timestral-5m,same weights repository,
+time,Toto,toto-open-base-1.0,same weights repository,
+time,Toto-2.0-1B,toto-2.0-1b,same weights repository,
+time,Toto-2.0-2.5B,toto-2.0-2.5b,same weights repository,
+time,Toto-2.0-22m,toto-2.0-22m,same weights repository,
+time,Toto-2.0-313m,toto-2.0-313m,same weights repository,
+time,Toto-2.0-4m,toto-2.0-4m,same weights repository,
+time,Zitra-Core-3.5,zitra-core-3.5,same weights repository,
+time,Zitra-Titan-3.5,zitra-titan-3.5,same weights repository,
+time,ci-proto,ci-proto,same weights repository,
+time,litespecformer,litespecformer,same weights repository,
+time,seasonal_naive,,not a foundation model,Seasonal Naive baseline
+time,sundial_base,sundial-base-128m,same weights repository,
+time,t0_beta,t0-beta,same weights repository,
+time,t0_gamma,t0-gamma,same weights repository,
+time,visiontspp_base,visionts-pp-base,same weights repository,
+ts-arena,chakrats-os-10m,chakrats-os-10m,name states version and size,
+ts-arena,chronos-2,chronos-2,same weights repository,
+ts-arena,chronos-3-base,chronos-3-base,name states version and size,
+ts-arena,chronos-3-large,chronos-3-large,name states version and size,
+ts-arena,chronos-3-mini,chronos-3-mini,name states version and size,
+ts-arena,chronos-3-small,chronos-3-small,name states version and size,
+ts-arena,chronos-3-tiny,chronos-3-tiny,name states version and size,
+ts-arena,chronos-bolt-base,chronos-bolt-base,same weights repository,
+ts-arena,chronos-bolt-mini,chronos-bolt-mini,same weights repository,
+ts-arena,chronos-bolt-small,chronos-bolt-small,same weights repository,
+ts-arena,chronos-bolt-tiny,chronos-bolt-tiny,same weights repository,
+ts-arena,ci-proto,ci-proto,name states version and size,
+ts-arena,flowstate,flowstate,same weights repository,
+ts-arena,kairos-10m,kairos-10m,name states version and size,
+ts-arena,kairos-50m,kairos-50m,name states version and size,
+ts-arena,moirai-2-small,moirai-2.0-r-small,same weights repository,
+ts-arena,moirai-base-model,moirai-1.1-r-base,same weights repository,
+ts-arena,moirai-large,moirai-1.1-r-large,same weights repository,
+ts-arena,moirai-small,moirai-1.1-r-small,same weights repository,
+ts-arena,moment-base-model,moment-1-base,same weights repository,
+ts-arena,moment-large,moment-1-large,same weights repository,
+ts-arena,moment-small,moment-1-small,same weights repository,
+ts-arena,seasonal-average,,not a foundation model,statistical baseline
+ts-arena,seasonal-naive,,not a foundation model,statistical baseline
+ts-arena,simons-297m,simons-297m,name states version and size,
+ts-arena,simple-moving-average,,not a foundation model,statistical baseline
+ts-arena,sundial-128m,sundial-base-128m,same weights repository,
+ts-arena,t0-alpha,t0-alpha,same weights repository,
+ts-arena,t0-beta,t0-beta,same weights repository,
+ts-arena,t0-gamma,t0-gamma,same weights repository,
+ts-arena,tabby,tabby,name states version and size,
+ts-arena,tabby-pretrain,tabby-pretrain,name states version and size,
+ts-arena,tabpfn-ts,tabpfn-ts,same weights repository,
+ts-arena,time-moe-200m,time-moe-200m,same weights repository,
+ts-arena,time-moe-50m,time-moe-50m,same weights repository,
+ts-arena,timeh2o-v1,timeh2o-v1,name states version and size,
+ts-arena,timeh2o-v1-tiny,timeh2o-v1-tiny,name states version and size,
+ts-arena,timesfm-2.0-500m,timesfm-2.0-500m,same weights repository,
+ts-arena,timesfm-2.5-200m,timesfm-2.5-200m,same weights repository,
+ts-arena,timesfm-3.0,timesfm-3,same weights repository,
+ts-arena,timestral-123m,timestral-123m,name states version and size,
+ts-arena,timestral-209m,timestral-209m,name states version and size,
+ts-arena,timestral-28m,timestral-28m,name states version and size,
+ts-arena,timestral-5m,timestral-5m,name states version and size,
+ts-arena,tinytimemixer-r1-1024-96,ttm-r1,same weights repository,
+ts-arena,tinytimemixer-r2-1024-96,ttm-r2,same weights repository,
+ts-arena,tirex,tirex,same weights repository,
+ts-arena,tirex-2,tirex-2,same weights repository,
+ts-arena,toto,toto-open-base-1.0,same weights repository,
+ts-arena,toto-2.0-2.5b,toto-2.0-2.5b,same weights repository,
+ts-arena,toto-2.0-22m,toto-2.0-22m,same weights repository,
+ts-arena,toto-2.0-313m,toto-2.0-313m,same weights repository,
+ts-arena,toto-2.0-4m,toto-2.0-4m,same weights repository,
+ts-arena,visiontspp-base,,excluded,named VisionTS++ but its identifier is the original VisionTS repository (Keytoyze/VisionTS-*); TIME links VisionTS++ elsewhere
+ts-arena,visiontspp-large,,excluded,named VisionTS++ but its identifier is the original VisionTS repository (Keytoyze/VisionTS-*); TIME links VisionTS++ elsewhere
+tsb-ad,CHARM (kNN),charm,name and developer,CHARM embeddings scored with a kNN detector; CHARM through its hosted API (TSB-AD code)
+tsb-ad,Syntropic,,,ensemble: two statistical detectors and Time-RCD (TSB-AD code)
+tsb-ad,CHARM (ZS),charm,name and developer,CHARM zero-shot; CHARM through its hosted API (TSB-AD code)
+tsb-ad,VERITY-AD,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,Time-RCD+MAFT (FT),,,fine-tuned per dataset
+tsb-ad,TSPulse (FT),,,fine-tuned per dataset
+tsb-ad,Time-RCD,time-rcd,same weights repository,thu-sail-lab/Time-RCD in TSB-AD code
+tsb-ad,TSPulse (ZS),tspulse-r1,same weights repository,ibm-granite/granite-timeseries-tspulse-r1 in TSB-AD code
+tsb-ad,StreamVAE,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,MMPAD,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,AxonAD,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,PCA,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,xLSTMAD,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,KShapeAD,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,POLY,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,Series2Graph,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,MOMENT (FT),,,fine-tuned per dataset
+tsb-ad,MOMENT (ZS),moment-1-base,same weights repository,AutonLab/MOMENT-1-base in TSB-AD code
+tsb-ad,KMeansAD,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,USAD,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,MatrixProfile,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,KNN,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,SAND,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,CNN,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,LSTMAD,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,SR,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,TimesFM,timesfm-1.0-200m,same weights repository,"google/timesfm-1.0-200m-pytorch in TSB-AD code, the PyTorch release of the same weights"
+tsb-ad,IForest,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,OmniAnomaly,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,Lag-Llama,lag-llama,same weights repository,lag-llama.ckpt from the Lag-Llama repository (TSB-AD code)
+tsb-ad,Chronos,chronos-t5-base,same weights repository,"ChronosPipeline with model_size ""base"" by default; HP_list.py does not change it"
+tsb-ad,AutoEncoder,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,TimesNet,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,TranAD,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,FITS,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,LOF,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,OFA,,,"One Fits All: GPT-2 adapted per dataset, not a time series foundation model"
+tsb-ad,MCD,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,OCSVM,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,HBOS,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,Sub-IForest,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,Donut,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,AnomalyTransformer,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,RobustPCA,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,CBLOF,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,EIF,,,not a foundation model (the source does not mark it as pretrained)
+tsb-ad,COPOD,,,not a foundation model (the source does not mark it as pretrained)
+tsc-fm,ChorusTIC,chorustic,same weights repository,checkpoint: https://huggingface.co/JTF2000/ChorusTIC/blob/main/ChorusTIC.ckpt
+tsc-fm,Mantis+ScaledLR,mantis,same weights repository,checkpoint: https://huggingface.co/paris-noah/Mantis-8M; classifier on top: ScaledLR
+tsc-fm,Mantis+LR,mantis,same weights repository,checkpoint: https://huggingface.co/paris-noah/Mantis-8M; classifier on top: LR
+tsc-fm,MantisV2+ScaledLR,mantisv2,same weights repository,checkpoint: https://huggingface.co/paris-noah/MantisV2; classifier on top: ScaledLR
+tsc-fm,MantisV2+LR,mantisv2,same weights repository,checkpoint: https://huggingface.co/paris-noah/MantisV2; classifier on top: LR
+tsc-fm,UniShape+RF,unishape,same checkpoint file,checkpoint: https://github.com/qianlima-lab/UniShape/blob/main/pretrained_model_ckpt/unishape_checkpoint_zeroshot.pth; classifier on top: RF
+tsc-fm,MantisV2+RF,mantisv2,same weights repository,checkpoint: https://huggingface.co/paris-noah/MantisV2; classifier on top: RF
+tsc-fm,Mantis+RF,mantis,same weights repository,checkpoint: https://huggingface.co/paris-noah/Mantis-8M; classifier on top: RF
+tsc-fm,MOMENT+SVM,moment-1-base,same weights repository,checkpoint: https://huggingface.co/AutonLab/MOMENT-1-base; classifier on top: SVM
+tsc-fm,TabICLv2,tabicl-v2,same weights repository,checkpoint: https://huggingface.co/jingang/TabICL/blob/main/tabicl-classifier-v2-20260212.ckpt
+tsc-fm,MOMENT+RF,moment-1-base,same weights repository,checkpoint: https://huggingface.co/AutonLab/MOMENT-1-base; classifier on top: RF
+tsc-fm,Mantis+kNN,mantis,same weights repository,checkpoint: https://huggingface.co/paris-noah/Mantis-8M; classifier on top: kNN
+tsc-fm,TabICL,tabicl-v1.1,same weights repository,checkpoint: https://huggingface.co/jingang/TabICL/blob/main/tabicl-classifier-v1.1-20250506.ckpt
+tsc-fm,MOMENT+kNN,moment-1-base,same weights repository,checkpoint: https://huggingface.co/AutonLab/MOMENT-1-base; classifier on top: kNN
+tsc-fm,NuTime+RF,nutime,same checkpoint file,checkpoint: https://github.com/microsoft/NuTime/blob/main/ckpt/checkpoint_bias9.pth; classifier on top: RF
+tsc-fm,MOMENT+NC,moment-1-base,same weights repository,checkpoint: https://huggingface.co/AutonLab/MOMENT-1-base; classifier on top: NC
+tsc-fm,MOMENT+MLP,moment-1-base,same weights repository,checkpoint: https://huggingface.co/AutonLab/MOMENT-1-base; classifier on top: MLP
+tsb-ad,Anlu,anlu,same weights repository,thu-sail-lab/Anlu in TSB-AD code (TSB_AD/models/Anlu.py)
+tsb-ad,TiFAD (ZS),tifad,same weights repository,vilhess/patch-anomaly-detector in TSB-AD code (TSB_AD/models/TiFAD.py); zero-shot: the model's probabilities alone
+tsb-ad,VETime,vetime-tsb-ad,same weights repository,yyyang0/VETime_tsb-ad in TSB-AD code; these checkpoints differ from the VETime.pth release (other file sizes)
+tsb-ad,TiFAD,,excluded,"semi-supervised: the TiFAD model combined with statistical detectors calibrated on each series (maintainer decision, 2026-12-23)"
+tsb-ad,Syntropic-MP,,excluded,"ensemble: Syntropic (statistical detectors and Time-RCD) plus a matrix-profile score (maintainer decision, 2026-12-23)"
+tsb-ad,TopoVoid-0.2B-Acoustic,,excluded,"left out by the maintainer (2026-12-23); weights released only in encrypted form, no paper found"
+tsb-ad,SRSA,,excluded,"multivariate only: no TSB-AD-U value, the column that orders this source; no paper found (checked 2026-12-23); pending a maintainer decision"
+tsb-ad,DualRefKNN,,not a foundation model,the source labels it 'Statistical'
+tsb-ad,DR-kNN,,not a foundation model,the source labels it 'Statistical'
+tsb-ad,MSGeomAD,,not a foundation model,the source labels it 'Statistical'
+tsb-ad,NeuroPrism,,not a foundation model,"the source labels it 'Hybrid', not pretrained (statistical detector plus a small network trained per series)"
+tsb-ad,PrismAD,,not a foundation model,the source labels it 'Statistical'
+tsb-ad,HYDRA,,not a foundation model,the source labels it 'Statistical'
+tsb-ad,HYDRA (Exact),,not a foundation model,the source labels it 'Statistical'
+tsb-ad,KNN-MeanRef,,not a foundation model,the source labels it 'Statistical'
+tsb-ad,GravBits,,not a foundation model,the source labels it 'Statistical'
+fev-bench,Farda-1-224M,tsfm-1-224m,same weights repository,renamed from TSFM-1-224M; the old Hugging Face address redirects to the new one
+fev-bench,atlas-ts,,not a foundation model,the source labels it 'task-specific'
+gift-eval,Acto-Agent-1.1,,not a foundation model,the source labels it 'agentic'
+gift-eval,Bora-Agent-v1,,not a foundation model,the source labels it 'agentic'
+gift-eval,MADI-ST-v4,,not a foundation model,the source labels it 'agentic'
+gift-eval,Taichu-TimeSeries-Chongzhi,,not a foundation model,the source labels it 'agentic'
+gift-eval,Ternix-Forecast-Agent,,not a foundation model,the source labels it 'agentic'
+gift-eval,IJON-0.0,ijon-0.0,only source with this model; source's own metadata,
+gift-eval,NX-HEB-C3-DM-v4,nx-heb-c3-dm-v4,only source with this model; source's own metadata,"the source labels it 'pretrained'; no page, code or description published (counted by maintainer decision, 2026-12-29)"
+gift-eval,NiTSFM,nitsfm,only source with this model; source's own metadata,
+gift-eval,PatchFM-1,patchfm,same weights repository,renamed from PatchFM; the old Hugging Face address redirects to the new one
+gift-eval,PatchFM-2,patchfm-2,only source with this model; source's own metadata,
+gift-eval,Utopia-1.0-Base,utopia-1.0-base,only source with this model; source's own metadata,
+time,TimeSSM-2,timessm-2,only source with this model; source's own metadata,

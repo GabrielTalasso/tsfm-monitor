@@ -1,0 +1,184 @@
+model_id,name,family,organization,weights,url,open_weights,open_weights_checked
+anlu,Anlu,,Tsinghua University and Huawei,thu-sail-lab/Anlu,https://huggingface.co/thu-sail-lab/Anlu,yes,2026-12-23
+axiomorph-chronos2-99m-v1,Axiomorph-Chronos2-99M-v1,,Axiomorph Research,,https://huggingface.co/axiomorph-research/Axiomorph-Chronos2-99M-v1,,
+axiomorph-chronos2-v1,Axiomorph-Chronos2-v1,,Axiomorph Research,,https://huggingface.co/axiomorph-research/Axiomorph-Chronos2-v1,,
+axiomorph-timesfm2.5-v1,Axiomorph-TimesFM2.5-v1,,Axiomorph Research,,https://huggingface.co/axiomorph-research/Axiomorph-TimesFM2.5-v1,,
+axiomorph-tirex2-v1,Axiomorph-TiRex2-v1,,Axiomorph Research,,https://huggingface.co/axiomorph-research/Axiomorph-TiRex2-v1,,
+chakrats,ChakraTS,ChakraTS,YHat Labs,yhatlabs/ChakraTS,https://huggingface.co/yhatlabs/ChakraTS,no,2026-12-20
+chakrats-os-10m,ChakraTS-OS-10M,ChakraTS,YHat Labs,yhatlabs/ChakraTS-OS-10M,https://huggingface.co/yhatlabs/ChakraTS-OS-10M,yes,2026-12-20
+charm,CHARM,,C3 AI,,https://huggingface.co/c3aiia3c/CHARM,no,2026-12-20
+chorustic,ChorusTIC,,"GDUT, Huawei Noah's Ark Lab and others",JTF2000/ChorusTIC,https://huggingface.co/JTF2000/ChorusTIC,yes,2026-12-20
+chronos-2,Chronos-2,Chronos,Amazon,amazon/chronos-2,https://huggingface.co/amazon/chronos-2,yes,2026-12-20
+chronos-2-synth,Chronos-2-Synth,Chronos,Amazon,autogluon/chronos-2-synth,https://huggingface.co/autogluon/chronos-2-synth,,
+chronos-3-base,Chronos-3 Base,Chronos,Amazon,amazon/chronos-3-base,https://huggingface.co/amazon/chronos-3-base,yes,2026-12-20
+chronos-3-large,Chronos-3 Large,Chronos,Amazon,amazon/chronos-3-large,https://huggingface.co/amazon/chronos-3-large,yes,2026-12-20
+chronos-3-mini,Chronos-3 Mini,Chronos,Amazon,amazon/chronos-3-mini,https://huggingface.co/amazon/chronos-3-mini,yes,2026-12-20
+chronos-3-small,Chronos-3 Small,Chronos,Amazon,amazon/chronos-3-small,https://huggingface.co/amazon/chronos-3-small,yes,2026-12-20
+chronos-3-synth-base,Chronos-3-Synth Base,Chronos,Amazon,amazon/chronos-3-synth-base,https://huggingface.co/amazon/chronos-3-synth-base,yes,2026-12-23
+chronos-3-synth-large,Chronos-3-Synth Large,Chronos,Amazon,amazon/chronos-3-synth-large,https://huggingface.co/amazon/chronos-3-synth-large,yes,2026-12-23
+chronos-3-synth-mini,Chronos-3-Synth Mini,Chronos,Amazon,amazon/chronos-3-synth-mini,https://huggingface.co/amazon/chronos-3-synth-mini,yes,2026-12-23
+chronos-3-synth-small,Chronos-3-Synth Small,Chronos,Amazon,amazon/chronos-3-synth-small,https://huggingface.co/amazon/chronos-3-synth-small,yes,2026-12-23
+chronos-3-synth-tiny,Chronos-3-Synth Tiny,Chronos,Amazon,amazon/chronos-3-synth-tiny,https://huggingface.co/amazon/chronos-3-synth-tiny,yes,2026-12-23
+chronos-3-tiny,Chronos-3 Tiny,Chronos,Amazon,amazon/chronos-3-tiny,https://huggingface.co/amazon/chronos-3-tiny,yes,2026-12-20
+chronos-bolt-base,Chronos-Bolt Base,Chronos,Amazon,amazon/chronos-bolt-base,https://huggingface.co/amazon/chronos-bolt-base,yes,2026-12-20
+chronos-bolt-mini,Chronos-Bolt Mini,Chronos,Amazon,amazon/chronos-bolt-mini,https://huggingface.co/amazon/chronos-bolt-mini,,
+chronos-bolt-small,Chronos-Bolt Small,Chronos,Amazon,amazon/chronos-bolt-small,https://huggingface.co/amazon/chronos-bolt-small,yes,2026-12-20
+chronos-bolt-tiny,Chronos-Bolt Tiny,Chronos,Amazon,amazon/chronos-bolt-tiny,https://huggingface.co/amazon/chronos-bolt-tiny,,
+chronos-t5-base,Chronos-T5 Base,Chronos,Amazon,amazon/chronos-t5-base,https://huggingface.co/amazon/chronos-t5-base,yes,2026-12-20
+chronos-t5-large,Chronos-T5 Large,Chronos,Amazon,amazon/chronos-t5-large,https://huggingface.co/amazon/chronos-t5-large,,
+chronos-t5-small,Chronos-T5 Small,Chronos,Amazon,amazon/chronos-t5-small,https://huggingface.co/amazon/chronos-t5-small,,
+ci-proto,ci-proto,ci-proto,Continuous Intelligence,ContinuousIntelligence/ci-proto,https://huggingface.co/ContinuousIntelligence/ci-proto,yes,2026-12-20
+citras-fm,citras-fm,,Hitachi,,https://huggingface.co/hitachi-nlp/citras-fm,,
+cleants-65m,CleanTS-65M,,Shandong University,,https://huggingface.co/EINK/CleanTS-65M,,
+deosalphatimegptpredictor-2025,DeOSAlphaTimeGPTPredictor-2025,,vencortex,,https://huggingface.co/vencortexio/DeOSAlphaTimeGPTPredictor-2025,,
+efg-base,EFG-base,,LAIR,,,,
+eidos,Eidos,,Nankai University et al.,,https://arxiv.org/abs/2602.14024,,
+exaone-forecast,EXAONE-Forecast,,LG AI Research,,,,
+falcon-2.0,Falcon-2.0,,Ant International,,https://github.com/ant-intl/Falcon-TST,,
+falcon-x,Falcon-X,,Ant International,,https://github.com/ant-intl/Falcon-TST/tree/main/falconx,,
+flowstate,FlowState,FlowState,IBM Research,ibm-research/flowstate,https://huggingface.co/ibm-research/flowstate,yes,2026-12-20
+fracast-0,Fracast-0,,ztxtech,,https://huggingface.co/ztxtech/fracast-0,yes,2026-12-20
+goia-forecast-nano-v0,goia-forecast-nano-v0,,Gredio,,https://huggingface.co/gredio/goia-forecast-nano-v0,,
+goia-ts-anomalies-nano-v0,Goia TS Anomalies Nano,,gredio,gredio/goia-ts-anomalies-nano-v0,https://huggingface.co/gredio/goia-ts-anomalies-nano-v0,yes,2026-12-29
+granite-flowstate-r1,Granite FlowState r1,FlowState,IBM Research,ibm-granite/granite-timeseries-flowstate-r1,https://huggingface.co/ibm-granite/granite-timeseries-flowstate-r1,yes,2026-12-20
+granite-patchtst-fm-r1,Granite PatchTST-FM r1,PatchTST-FM,IBM Research / Rensselaer Polytechnic Institute,ibm-granite/granite-timeseries-patchtst-fm-r1,https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r1,,
+granite-patchtst-fm-r2,Granite PatchTST-FM r2,PatchTST-FM,IBM Research / Rensselaer Polytechnic Institute,ibm-granite/granite-timeseries-patchtst-fm-r2,https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r2,,
+hart-36m,HART-36M,,(not stated by the source),,https://www.modelscope.cn/models/q935499957/HART-36M,yes,2026-12-20
+iamtime,iAmTime,iAmTime,Walmart Labs,anishsaha/iamtime-base-forecast,https://huggingface.co/anishsaha/iamtime-base-forecast,yes,2026-12-20
+ijon-0.0,IJON-0.0,,Forecast Intelligence Labs,,https://huggingface.co/forecast-intelligence-labs/IJON-0.0,no,2026-12-29
+kabosu-0.6m,Kabosu-0.6M,,Gruzver Romario Phocco Cáceres,Gruzver/Kabosu-0.6M,https://huggingface.co/Gruzver/Kabosu-0.6M,yes,2026-12-20
+kairos-10m,Kairos 10M,Kairos,ShanghaiTech University,mldi-lab/kairos_10m,https://huggingface.co/mldi-lab/kairos_10m,yes,2026-12-20
+kairos-23m,Kairos 23M,Kairos,ShanghaiTech University,mldi-lab/kairos_23m,https://huggingface.co/mldi-lab/kairos_23m,yes,2026-12-20
+kairos-50m,Kairos 50M,Kairos,ShanghaiTech University,mldi-lab/kairos_50m,https://huggingface.co/mldi-lab/kairos_50m,yes,2026-12-20
+kumo-forecast,kumo-forecast,,NVIDIA,nvidia/Kumo-Forecast,https://huggingface.co/nvidia/Kumo-Forecast,yes,2026-12-20
+lag-llama,Lag-Llama,,Morgan Stanley & ServiceNow,,https://huggingface.co/time-series-foundation-models/Lag-Llama,yes,2026-12-20
+lingjiang,Lingjiang,,Alibaba Cloud,,,,
+lingjiang2.0,Lingjiang2.0,,Alibaba Cloud,,,,
+litespecformer,LiteSpecFormer,,FlowVortex (Xidian University),,https://huggingface.co/FlowVortex/LiteSpecFormer-1.0-36M,yes,2026-12-20
+longseer-v1.0,LongSeer-v1.0,,LongShine AI Research,,,,
+mantis,Mantis,Mantis,Huawei Noah's Ark Lab,paris-noah/Mantis-8M,https://huggingface.co/paris-noah/Mantis-8M,yes,2026-12-20
+mantisv2,MantisV2,Mantis,Huawei Noah's Ark Lab,paris-noah/MantisV2,https://huggingface.co/paris-noah/MantisV2,yes,2026-12-20
+metamorph1.0,Metamorph1.0,,SRI International,,,,
+metamorph1.0-4.5m,Metamorph1.0-4.5M,,SRI International,,,,
+migas-1.0,Migas-1.0,,Synthefy,,,,
+mims-mix-128m,MiMS-Mix-128M,,Shandong University and others,EINK/MiMS-Mix-128M,https://huggingface.co/EINK/MiMS-Mix-128M,yes,2026-12-23
+mira-1215,MIRA-1215,MIRA,Microsoft,MIRA-Mode/MIRA-1215,https://huggingface.co/MIRA-Mode/MIRA-1215,yes,2026-12-23
+mobius-0.5,Mobius-0.5,,Central South University,,,,
+moirai-1.0-r-large,Moirai-1.0-R Large,Moirai,Salesforce AI Research,Salesforce/moirai-1.0-R-large,https://huggingface.co/Salesforce/moirai-1.0-R-large,,
+moirai-1.1-r-base,Moirai-1.1-R Base,Moirai,Salesforce AI Research,Salesforce/moirai-1.1-R-base,https://huggingface.co/Salesforce/moirai-1.1-R-base,yes,2026-12-20
+moirai-1.1-r-large,Moirai-1.1-R Large,Moirai,Salesforce AI Research,Salesforce/moirai-1.1-R-large,https://huggingface.co/Salesforce/moirai-1.1-R-large,yes,2026-12-20
+moirai-1.1-r-small,Moirai-1.1-R Small,Moirai,Salesforce AI Research,Salesforce/moirai-1.1-R-small,https://huggingface.co/Salesforce/moirai-1.1-R-small,yes,2026-12-20
+moirai-2.0-r-small,Moirai-2.0-R Small,Moirai,Salesforce AI Research,Salesforce/moirai-2.0-R-small,https://huggingface.co/Salesforce/moirai-2.0-R-small,yes,2026-12-20
+moment-1-base,MOMENT-1 Base,MOMENT,Auton Lab (Carnegie Mellon University),AutonLab/MOMENT-1-base,https://huggingface.co/AutonLab/MOMENT-1-base,yes,2026-12-20
+moment-1-large,MOMENT-1 Large,MOMENT,Auton Lab (Carnegie Mellon University),AutonLab/MOMENT-1-large,https://huggingface.co/AutonLab/MOMENT-1-large,,
+moment-1-small,MOMENT-1 Small,MOMENT,Auton Lab (Carnegie Mellon University),AutonLab/MOMENT-1-small,https://huggingface.co/AutonLab/MOMENT-1-small,,
+morpheus-2.0,Morpheus-2.0,,JP Morgan Chase,,,,
+nitsfm,NiTSFM,,NIO (per its model card),,https://huggingface.co/ytuing/NiTSFM,no,2026-12-23
+nutime,NuTime,,Microsoft Research and Peking University,,https://github.com/microsoft/NuTime,yes,2026-12-20
+nx-heb-c3-dm-v4,NX-HEB-C3-DM-v4,,Stadelman,,,,
+omniscient,OmniScient,,360 Labs,,https://www.360labs.ai/product/omni-1,,
+patchfm,PatchFM-1,,LITIS,,https://huggingface.co/vilhess/PatchFM-1,yes,2026-12-29
+patchfm-2,PatchFM-2,,LITIS,vilhess/PatchFM-2,https://huggingface.co/vilhess/PatchFM-2,yes,2026-12-29
+patchtst-fm-extended,PatchTST-FM-Extended,,Rensselaer Polytechnic Institute & IBM Research,,https://arxiv.org/abs/2602.06909,,
+patchtst-fm-r1,PatchTST-FM r1,PatchTST-FM,IBM Research,ibm-research/patchtst-fm-r1,https://huggingface.co/ibm-research/patchtst-fm-r1,yes,2026-12-20
+pathfm-300m,PathFM-300M,PathFM,Caltech / AWS,autogluon/pathfm-300m,https://huggingface.co/autogluon/pathfm-300m,,
+pcfm,PCFM,,Software Competence Center Hagenberg,,https://huggingface.co/software-competence-center-hagenberg/PCFM,,
+pdm-femto,PDM-Femto,PDM,Flashmind UAE,,https://www.flashmind.com/en/models/pdm,no,2026-12-20
+pdm-nano,PDM-Nano,PDM,Flashmind UAE,,https://www.flashmind.com/en/models/pdm,no,2026-12-20
+pdm-pico,PDM-Pico,PDM,Flashmind UAE,,https://www.flashmind.com/en/models/pdm,no,2026-12-20
+qiyao-m,QiYao-M,,ECNU & Huawei,,https://huggingface.co/DecisionIntelligence/QiYao-M,no,2026-12-20
+recursive-moirai-2,Recursive Moirai-2,Moirai,Emilio Cantu,emiliocantuc/recursive-moirai-2,https://huggingface.co/emiliocantuc/recursive-moirai-2,,
+reverso,Reverso,,MIT,,,,
+reverso-nano,Reverso-Nano,,MIT,,,,
+reverso-small,Reverso-Small,,MIT,,https://huggingface.co/shinfxh/reverso/tree/main/checkpoints/reverso_small,,
+saturn-10m,Saturn-10M,Saturn,Forgis,Forgis/saturn-10m,https://huggingface.co/Forgis/saturn-10m,yes,2026-12-23
+saturn-1m,Saturn-1M,Saturn,Forgis,Forgis/saturn-1m,https://huggingface.co/Forgis/saturn-1m,yes,2026-12-23
+saturn-20m,Saturn-20M,Saturn,Forgis,Forgis/saturn-20m,https://huggingface.co/Forgis/saturn-20m,yes,2026-12-23
+simons-178m,Simons-178M,Simons,Abel AI Lab,abel-lab/simons-178m,https://huggingface.co/abel-lab/simons-178m,yes,2026-12-20
+simons-25m,Simons-25M,Simons,Abel AI Lab,abel-lab/simons-25m,https://huggingface.co/abel-lab/simons-25m,yes,2026-12-20
+simons-297m,Simons-297M,Simons,Abel AI Lab,abel-lab/simons-297m,https://huggingface.co/abel-lab/simons-297m,yes,2026-12-20
+simons-60m,Simons-60M,Simons,Abel AI Lab,abel-lab/simons-60m,https://huggingface.co/abel-lab/simons-60m,yes,2026-12-20
+stride-chronos-2,STRIDE (+Chronos-2),,Google Cloud AI Research,,https://arxiv.org/abs/2605.08625v1,,
+stride-timer-s1,STRIDE (+Timer-S1),,Google Cloud AI Research,,https://arxiv.org/abs/2605.08625v1,,
+sundial-base-128m,Sundial Base 128M,Sundial,Tsinghua University,thuml/sundial-base-128m,https://huggingface.co/thuml/sundial-base-128m,yes,2026-12-20
+super-linear,Super-Linear,,Ben-Gurion University of the Negev,,https://huggingface.co/SequentialLearning/SuperLinear,,
+t0-alpha,t0-alpha,t0,The Forecasting Company,theforecastingcompany/t0-alpha,https://huggingface.co/theforecastingcompany/t0-alpha,yes,2026-12-20
+t0-beta,t0-beta,t0,The Forecasting Company,theforecastingcompany/t0-beta,https://huggingface.co/theforecastingcompany/t0-beta,yes,2026-12-20
+t0-gamma,t0-gamma,t0,The Forecasting Company,theforecastingcompany/t0-gamma,https://huggingface.co/theforecastingcompany/t0-gamma,yes,2026-12-20
+tabby,Tabby,Tabby,Huawei Noah's Ark Lab,paris-noah/Tabby,https://huggingface.co/paris-noah/Tabby,yes,2026-12-20
+tabby-pretrain,Tabby-Pretrain,Tabby,Huawei Noah's Ark Lab,paris-noah/Tabby-Pretrain,https://huggingface.co/paris-noah/Tabby-Pretrain,yes,2026-12-20
+tabicl-v1.1,TabICL v1.1,TabICL,Inria and ENS-PSL,jingang/TabICL,https://huggingface.co/jingang/TabICL,yes,2026-12-20
+tabicl-v2,TabICLv2,TabICL,Inria and ENS-PSL,jingang/TabICL,https://huggingface.co/jingang/TabICL,yes,2026-12-20
+tabpfn-ts,TabPFN-TS,TabPFN,Prior Labs,,https://github.com/PriorLabs/tabpfn-time-series,,
+tabpfn-ts-3,TabPFN-TS-3,TabPFN,Prior Labs,Prior-Labs/tabpfn_3,https://huggingface.co/Prior-Labs/tabpfn_3,yes,2026-12-20
+tabsutra-39m-v1.0,tabSutra 39M v1.0,,tabSutra,,https://huggingface.co/tabsutra/tabSutra_39M_v1.0,,
+tafsut-fev,Tafsut-FEV,Tafsut,Tafsut-FM,Tafsut-FM/Tafsut-FEV,https://huggingface.co/Tafsut-FM/Tafsut-FEV,,
+tafsut-gift,Tafsut-GIFT,Tafsut,Tafsut-FM,Tafsut-FM/Tafsut-GIFT,https://huggingface.co/Tafsut-FM/Tafsut-GIFT,,
+tafsut-synth,Tafsut-Synth,Tafsut,Tafsut-FM,Tafsut-FM/Tafsut-Synth,https://huggingface.co/Tafsut-FM/Tafsut-Synth,yes,2026-12-20
+tafsut-univariate-base,Tafsut Univariate Base,Tafsut,Tafsut-FM,Tafsut-FM/Tafsut-univariate-base,https://huggingface.co/Tafsut-FM/Tafsut-univariate-base,,
+tempopfn,TempoPFN,,University of Freiburg,,https://github.com/automl/TempoPFN,,
+tifad,TiFAD,,"LITIS, INSA Rouen Normandie",vilhess/patch-anomaly-detector,https://huggingface.co/vilhess/patch-anomaly-detector,yes,2026-12-23
+time-moe-200m,Time-MoE 200M,Time-MoE,Maple728,Maple728/TimeMoE-200M,https://huggingface.co/Maple728/TimeMoE-200M,yes,2026-12-20
+time-moe-50m,Time-MoE 50M,Time-MoE,Maple728,Maple728/TimeMoE-50M,https://huggingface.co/Maple728/TimeMoE-50M,yes,2026-12-20
+time-rcd,Time-RCD,,Tsinghua University (SAIL),thu-sail-lab/Time-RCD,https://huggingface.co/thu-sail-lab/Time-RCD,yes,2026-12-20
+timeh2o-v1,TimeH2O-v1,TimeH2O,H2O.ai,h2oai/timeh2o-v1,https://huggingface.co/h2oai/timeh2o-v1,yes,2026-12-20
+timeh2o-v1-tiny,TimeH2O-v1 Tiny,TimeH2O,H2O.ai,h2oai/timeh2o-v1-tiny,https://huggingface.co/h2oai/timeh2o-v1-tiny,,
+timejepa-ebm,TimeJEPA-EBM,,Yvann Vincent,IUseAMouse/TimeJEPA-EBM,https://huggingface.co/IUseAMouse/TimeJEPA-EBM,yes,2026-12-20
+timer-s1,Timer-S1,Timer,Tsinghua University / ByteDance,bytedance-research/Timer-S1,https://huggingface.co/bytedance-research/Timer-S1,yes,2026-12-20
+timersi,TimeRSI,,"Georgia Tech, USC & Samay AI",,https://arxiv.org/abs/2610.19725,,
+timersi-1.5,TimeRSI-1.5,,"Georgia Tech, USC & Samay AI",,https://arxiv.org/abs/2610.19725,,
+timesfm-1.0-200m,TimesFM-1.0 200M,TimesFM,Google Research,google/timesfm-1.0-200m,https://huggingface.co/google/timesfm-1.0-200m,yes,2026-12-20
+timesfm-2.0-500m,TimesFM-2.0 500M,TimesFM,Google Research,google/timesfm-2.0-500m-pytorch,https://huggingface.co/google/timesfm-2.0-500m-pytorch,yes,2026-12-20
+timesfm-2.5-200m,TimesFM-2.5 200M,TimesFM,Google Research,google/timesfm-2.5-200m-pytorch,https://huggingface.co/google/timesfm-2.5-200m-pytorch,yes,2026-12-20
+timesfm-3,TimesFM-3,TimesFM,Google Research,google/timesfm-3.0-pytorch,https://huggingface.co/google/timesfm-3.0-pytorch,yes,2026-12-20
+timessm-10m,TimeSSM-10M,,Yvann Vincent,,https://huggingface.co/IUseAMouse/timessm-10m,,
+timessm-2,TimeSSM-2,,Yvann Vincent,IUseAMouse/TimeSSM-2,https://huggingface.co/IUseAMouse/TimeSSM-2,yes,2026-12-29
+timessm-2.5m,TimeSSM-2.5M,,Yvann Vincent,,https://huggingface.co/IUseAMouse/timessm-2.5m,,
+timestral-123m,Timestral-123M,Timestral,Mistral AI,mistralai/Timestral-123M,https://huggingface.co/mistralai/Timestral-123M,yes,2026-12-20
+timestral-209m,Timestral-209M,Timestral,Mistral AI,mistralai/Timestral-209M,https://huggingface.co/mistralai/Timestral-209M,yes,2026-12-20
+timestral-28m,Timestral-28M,Timestral,Mistral AI,mistralai/Timestral-28M,https://huggingface.co/mistralai/Timestral-28M,yes,2026-12-20
+timestral-5m,Timestral-5M,Timestral,Mistral AI,mistralai/Timestral-5M,https://huggingface.co/mistralai/Timestral-5M,yes,2026-12-20
+timetron-v2-33m,TimeTron-v2-33M,,Corteri Intelligence,,https://huggingface.co/CorteriIntelligence/TimeTron-v2-33M,,
+tinycast,TinyCast,,RAWS Labs,,https://huggingface.co/raws-labs/tinycast,,
+tirex,TiRex,TiRex,NX-AI,NX-AI/TiRex,https://huggingface.co/NX-AI/TiRex,yes,2026-12-20
+tirex-1.1-gifteval,TiRex-1.1 (GIFT-Eval checkpoint),TiRex,NX-AI,NX-AI/TiRex-1.1-gifteval,https://huggingface.co/NX-AI/TiRex-1.1-gifteval,yes,2026-12-20
+tirex-2,TiRex-2,TiRex,NX-AI,NX-AI/TiRex-2,https://huggingface.co/NX-AI/TiRex-2,yes,2026-12-20
+tirex-2-fevbench,TiRex-2 (fev-bench checkpoint),TiRex,NX-AI,NX-AI/TiRex-2-fevbench,https://huggingface.co/NX-AI/TiRex-2-fevbench,,
+tirex-2-gifteval-pretrain,TiRex-2 (GIFT-Eval pretrain checkpoint),TiRex,NX-AI,NX-AI/TiRex-2-gifteval-pretrain,https://huggingface.co/NX-AI/TiRex-2-gifteval-pretrain,,
+tirex-2-gifteval-zs,TiRex-2 (GIFT-Eval zero-shot checkpoint),TiRex,NX-AI,NX-AI/TiRex-2-gifteval-zs,https://huggingface.co/NX-AI/TiRex-2-gifteval-zs,,
+toto-2.0-1b,Toto-2.0 1B,Toto,Datadog,Datadog/Toto-2.0-1B,https://huggingface.co/Datadog/Toto-2.0-1B,yes,2026-12-20
+toto-2.0-2.5b,Toto-2.0 2.5B,Toto,Datadog,Datadog/Toto-2.0-2.5B,https://huggingface.co/Datadog/Toto-2.0-2.5B,yes,2026-12-20
+toto-2.0-22m,Toto-2.0 22M,Toto,Datadog,Datadog/Toto-2.0-22m,https://huggingface.co/Datadog/Toto-2.0-22m,yes,2026-12-20
+toto-2.0-313m,Toto-2.0 313M,Toto,Datadog,Datadog/Toto-2.0-313m,https://huggingface.co/Datadog/Toto-2.0-313m,yes,2026-12-20
+toto-2.0-4m,Toto-2.0 4M,Toto,Datadog,Datadog/Toto-2.0-4m,https://huggingface.co/Datadog/Toto-2.0-4m,yes,2026-12-20
+toto-open-base-1.0,Toto-Open-Base-1.0,Toto,Datadog,Datadog/Toto-Open-Base-1.0,https://huggingface.co/Datadog/Toto-Open-Base-1.0,yes,2026-12-20
+ts-icl,TS-ICL,TS-ICL,EDF Lab,taharnbl/ts-icl,https://huggingface.co/taharnbl/ts-icl,yes,2026-12-20
+ts-icl-v2,TS-ICL v2,TS-ICL,EDF Lab,taharnbl/TS-ICL,https://huggingface.co/taharnbl/TS-ICL,yes,2026-12-23
+tsfm-1-224m,Farda-1-224M,,Predict.ai (CelMind),,https://huggingface.co/CelMind/predict-ai-farda-1,yes,2026-12-29
+tspulse-r1,TSPulse r1,,IBM Research,ibm-granite/granite-timeseries-tspulse-r1,https://huggingface.co/ibm-granite/granite-timeseries-tspulse-r1,yes,2026-12-20
+ttm-r1,TTM-R1,TTM,IBM Research,ibm-granite/granite-timeseries-ttm-r1,https://huggingface.co/ibm-granite/granite-timeseries-ttm-r1,yes,2026-12-20
+ttm-r2,TTM-R2,TTM,IBM Research,ibm-granite/granite-timeseries-ttm-r2,https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2,yes,2026-12-20
+ttm-r3,TTM-R3,TTM,IBM Research,ibm-research/ttm-r3,https://huggingface.co/ibm-research/ttm-r3,,
+tydflow-1.0-base,TydFlow-1.0 Base,TydFlow,Guanqiao Chen,chenguanqiao55/TydFlow-1.0,https://huggingface.co/chenguanqiao55/TydFlow-1.0,yes,2026-12-29
+tydflow-1.0-mini,TydFlow-1.0 Mini,TydFlow,Guanqiao Chen,chenguanqiao55/TydFlow-1.0,https://huggingface.co/chenguanqiao55/TydFlow-1.0,yes,2026-12-29
+tydflow-1.0-small,TydFlow-1.0 Small,TydFlow,Guanqiao Chen,chenguanqiao55/TydFlow-1.0,https://huggingface.co/chenguanqiao55/TydFlow-1.0,yes,2026-12-29
+tydflow-1.0-tiny,TydFlow-1.0 Tiny,TydFlow,Guanqiao Chen,chenguanqiao55/TydFlow-1.0,https://huggingface.co/chenguanqiao55/TydFlow-1.0,yes,2026-12-29
+unishape,UniShape,,"SCUT, A*STAR and Khalifa University",,https://github.com/qianlima-lab/UniShape,yes,2026-12-20
+utopia-1.0-base,Utopia-1.0-Base,,Theylor Machado,,https://github.com/theylor999/Utopia,no,2026-12-29
+vetime-tsb-ad,VETime,VETime,"Tsinghua University, Huawei and Datadog",yyyang0/VETime_tsb-ad,https://huggingface.co/yyyang0/VETime_tsb-ad,yes,2026-12-23
+visionts-pp-base,VisionTS++ Base,VisionTS,Zhejiang University,Lefei/VisionTSpp,https://huggingface.co/Lefei/VisionTSpp,,
+visit-1.0,VISIT-1.0,,(not stated by the source),,,,
+visit-2.0,VISIT-2.0,,(not stated by the source),,,,
+xihe-max,Xihe-max,,Ant,,,,
+xihe-ultra,Xihe-ultra,,Ant,,,,
+yinglong-110m,YingLong 110m,,Alibaba,,https://huggingface.co/qcw2333/YingLong_110m,,
+yinglong-300m,YingLong 300m,,Alibaba,,https://huggingface.co/qcw2333/YingLong_300m,,
+yinglong-50m,YingLong 50m,,Alibaba,,https://huggingface.co/qcw2333/YingLong_50m,,
+yinglong-6m,YingLong 6m,,Alibaba,,https://huggingface.co/qcw2333/YingLong_6m,,
+yug,Yug,,Birla AI Labs,,https://huggingface.co/birlaailabs/yug,,
+zeus,Zeus,,GestaltCog Lab @ ICT,,https://huggingface.co/GestaltCog/zeus,,
+zitra-core-3.5,Zitra-Core-3.5,Zitra,Zitra,tomcupr/Zitra-Core-3.5,https://huggingface.co/tomcupr/Zitra-Core-3.5,yes,2026-12-20
+zitra-core-v3,Zitra-Core-v3,Zitra,Zitra,tomcupr/Zitra-Core-v3,https://huggingface.co/tomcupr/Zitra-Core-v3,,
+zitra-titan-3.5,Zitra-Titan-3.5,Zitra,Zitra,tomcupr/Zitra-Titan-3.5,https://huggingface.co/tomcupr/Zitra-Titan-3.5,yes,2026-12-20
+topovoid-0.2b-acoustic,TopoVoid-0.2B-Acoustic,,TopoVoid (per its TSB-AD submission),,https://github.com/thedatumorg/TSB-AD/commit/627337fdf9ab8471c5521dd741ba009ab2088926,no,2026-12-23
+totem,TOTEM,,California Institute of Technology,,https://github.com/SaberaTalukder/TOTEM,yes,2026-12-23

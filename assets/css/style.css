@@ -1,0 +1,887 @@
+/* Design settings: change fonts, colors and spacing here. */
+
+/* Two monospaced faces (maintainer decision, 2026-12-23): JetBrains Mono for
+   running text, tables and the timeline; Departure Mono, a pixel face, for
+   titles, the menu and tabs, and highlights such as names in lists. */
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../fonts/JetBrainsMono-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Departure Mono";
+  src: url("../fonts/DepartureMono-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+:root {
+  --font: "JetBrains Mono", "Courier New", Courier, monospace;
+  --font-display: "Departure Mono", "Courier New", Courier, monospace;
+
+  --size-text: 1rem; /* 16px */
+  /* Departure Mono is drawn on an 11px grid, so its sizes are multiples of 5.5px. */
+  --size-display: 1.03125rem; /* 16.5px: menu, tabs, names in lists */
+  --size-heading: 1.375rem; /* 22px */
+  --size-title: 2.75rem; /* 44px */
+  --line: 1.5;
+
+  /* Gray page, lighter gray boxes (maintainer request, 2026-12-29). */
+  --color-page: #e9e9e9;
+  --color-box: #f3f3f3;
+  /* Behind the timeline and in gray title bars: a shade off the box. */
+  --color-surface: #eaeaea;
+  --color-text: #333333;
+  --color-muted: #5c5c5c;
+  --color-rule: #c8c8c8;
+  /* Lines in the timeline. Gridlines are faint; boxes, axes
+     and ticks keep 3:1 contrast. */
+  --color-grid: #d8d8d8;
+  --color-line: #767676;
+  /* The only color: links, focus, and the selected or sorted item. */
+  --color-accent: #00005c; /* Darker than the CSS "darkblue". */
+  /* Title bars of the boxes (.panel): a very light tint of the accent color
+     (maintainer decision, 2026-12-29, chosen from four strengths). */
+  --color-bar: #e5e8f7;
+  --color-bar-text: #00005c; /* 15:1 on the bar */
+  --color-bar-line: #959dc9; /* The box around it. */
+
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+  --space-xl: 3.5rem;
+
+  --panel-pad: 1.5rem; /* Space inside a box. */
+
+  --width-page: 74rem;
+  /* Paragraphs and lists. About 90 characters of the site font, so text uses
+     most of a wide screen and lines stay readable (maintainer request, 2026-12-23). */
+  --width-text: 60rem;
+
+  color-scheme: light;
+}
+
+/* Dark theme, set by theme.js. Same roles as above: gray text on a near-black
+   page, and one light blue as the only color. All pairs meet WCAG AA. */
+:root[data-theme="dark"] {
+  --color-page: #161616;
+  --color-box: #161616;
+  --color-surface: #202020;
+  --color-text: #d6d6d6; /* 12.4:1 on the page */
+  --color-muted: #a3a3a3; /* 7.2:1 */
+  --color-rule: #4a4a4a;
+  --color-grid: #2e2e2e;
+  --color-line: #8a8a8a; /* 5.2:1 on the page */
+  --color-accent: #b3b9ff; /* 9.7:1, also as a fill behind page-colored text */
+  --color-bar: #20233a;
+  --color-bar-text: #b3b9ff; /* 8:1 on the bar */
+  --color-bar-line: #4d5486;
+
+  color-scheme: dark; /* Dark scrollbars and form controls. */
+}
+
+/* Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0 auto;
+  padding: 0 var(--space-m);
+  max-width: var(--width-page);
+  background: var(--color-page);
+  color: var(--color-text);
+  font-family: var(--font);
+  font-size: var(--size-text);
+  line-height: var(--line);
+  /* The font has one weight. Do not let the browser fake a bold or italic. */
+  font-synthesis: none;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: normal;
+  line-height: 1.25;
+}
+
+/* Departure Mono at text size: the site name, the menu, tabs and highlights. */
+.site-name,
+.site-nav,
+.theme-toggle,
+.view-switch button,
+.news-title {
+  font-family: var(--font-display);
+  font-size: var(--size-display);
+}
+
+h1 {
+  font-size: var(--size-title);
+}
+
+/* A line after the title, on the same line: text font and size (timeline page). */
+.title-tagline {
+  font-family: var(--font);
+  font-size: var(--size-text);
+}
+
+h2 {
+  margin-top: var(--space-xl);
+  font-size: var(--size-heading);
+}
+
+p {
+  margin: var(--space-m) 0;
+  max-width: var(--width-text);
+}
+
+main > ul {
+  margin: var(--space-m) 0;
+  padding-left: 1.5rem;
+  max-width: var(--width-text);
+}
+
+main > ul li + li {
+  margin-top: var(--space-s);
+}
+
+a {
+  color: var(--color-accent);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* Written into the HTML by pipeline/prerender.py for search engines and readers
+   without JavaScript. theme.js adds the "js" class before the page is drawn, so
+   other readers never see the full lists flash before the scripts run. */
+.js .static-only,
+.js .static-extra {
+  display: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.muted {
+  color: var(--color-muted);
+}
+
+/* Header and footer */
+.skip-link {
+  position: absolute;
+  left: -999rem;
+}
+
+.skip-link:focus {
+  left: var(--space-m);
+  top: var(--space-s);
+  background: var(--color-page);
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-s) var(--space-l);
+  padding: var(--space-m) 0;
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.site-name {
+  margin-right: auto; /* Keeps the menu and the theme button on the right. */
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s) var(--space-l);
+}
+
+.site-nav a:not(:hover, [aria-current]) {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Added by theme.js. "[x]" or "[ ]" shows the state without color. */
+.theme-toggle {
+  white-space: nowrap;
+}
+
+.theme-toggle:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+main {
+  padding: var(--space-l) 0 var(--space-xl);
+}
+
+.site-footer {
+  padding: var(--space-m) 0 var(--space-l);
+  border-top: 1px solid var(--color-rule);
+  color: var(--color-muted);
+}
+
+.site-footer p {
+  margin: 0;
+  max-width: none;
+}
+
+/* Boxes: one per subject, on every page, with a title bar (maintainer request,
+   2026-12-29). The quiet version, for supporting content, has a gray bar. */
+.panel {
+  border: 1px solid var(--color-bar-line);
+  background: var(--color-box);
+}
+
+main > .panel,
+.home-columns {
+  margin-top: var(--space-xl);
+}
+
+.panel > h2,
+.panel > figcaption {
+  margin: 0;
+  padding: 0.625rem var(--panel-pad);
+  border-bottom: 1px solid var(--color-bar-line);
+  background: var(--color-bar);
+  color: var(--color-bar-text);
+  font-family: var(--font-display);
+  font-size: var(--size-heading);
+  line-height: 1.25;
+}
+
+.panel > figcaption {
+  font-size: var(--size-display);
+}
+
+.panel.is-quiet {
+  border-color: var(--color-line);
+}
+
+.panel.is-quiet > h2 {
+  border-color: var(--color-line);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+/* Wider than the text column on large screens, like the timeline. */
+.panel.is-wide {
+  --panel-width: min(100vw - 2 * var(--space-m), 100rem);
+  width: var(--panel-width);
+  margin-left: calc((100% - var(--panel-width)) / 2);
+}
+
+.panel-body {
+  padding: var(--panel-pad);
+}
+
+.panel-body > :first-child {
+  margin-top: 0;
+}
+
+.panel-body > :last-child {
+  margin-bottom: 0;
+}
+
+/* Rows of a box: a line of text under the title bar, a link or a button, notes. */
+.panel > .section-note,
+.panel > .more {
+  margin: 0;
+  padding: var(--space-m) var(--panel-pad);
+  max-width: none;
+}
+
+.panel > h2 + .section-note {
+  border-bottom: 1px solid var(--color-line);
+}
+
+.panel > .more,
+.panel > .more + .section-note {
+  border-top: 1px solid var(--color-line);
+}
+
+/* The sentence under a page title. */
+.lead {
+  font-size: 1.125rem;
+}
+
+/* Leaderboard */
+.view-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+  margin-top: var(--space-l);
+}
+
+.view-switch button {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--color-text);
+}
+
+.view-switch button:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.view-switch button[aria-pressed="true"] {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-page);
+}
+
+/* Leaderboard: the button under the table that shows all rows or the first 15. */
+.show-all {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.show-all:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* Wide tables scroll here, not the whole page. */
+.table-scroll {
+  position: relative; /* Keeps visually hidden labels inside the container. */
+  overflow-x: auto;
+  margin: var(--space-m) 0;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+.table-scroll table {
+  min-width: min(100%, var(--width-text));
+}
+
+th,
+td {
+  padding: var(--space-s) 1.25rem var(--space-s) 0;
+  border-bottom: 1px solid var(--color-rule);
+  font-weight: normal;
+  text-align: left;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+
+th:last-child,
+td:last-child {
+  padding-right: 0.25rem;
+}
+
+thead th {
+  border-bottom-color: var(--color-text);
+  color: var(--color-muted);
+}
+
+thead th[aria-sort] {
+  color: var(--color-accent);
+}
+
+/* Long names use two lines, so the last columns stay in view. */
+.wrap {
+  min-width: 16rem;
+  white-space: normal;
+}
+
+.number {
+  text-align: right;
+}
+
+.center {
+  text-align: center;
+}
+
+thead button:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* The outline is drawn inside, because the scroll container would clip it. */
+thead button:focus-visible {
+  outline-offset: -2px;
+}
+
+/* On a wide screen the whole leaderboard fits its box: headers and long
+   organization names may use two lines. Below this width the table scrolls. */
+@media (min-width: 72rem) {
+  #leaderboard thead th {
+    vertical-align: bottom;
+    white-space: normal;
+  }
+
+  #leaderboard td:nth-child(3) {
+    min-width: 12rem;
+    white-space: normal;
+  }
+}
+
+/* Small screens. Keep this width in step with SMALL_SCREEN in leaderboard.js. */
+@media (max-width: 40rem) {
+  :root {
+    --size-title: 2.0625rem; /* 33px */
+    --panel-pad: 1rem;
+    --space-xl: 2.5rem;
+  }
+
+  th,
+  td {
+    padding-right: var(--space-m);
+  }
+
+  /* Let headers such as "Anomaly detection" use two lines. */
+  thead th {
+    vertical-align: bottom;
+    white-space: normal;
+  }
+
+  /* Keep the model name in view while the table scrolls sideways. */
+  .table-scroll {
+    scroll-padding-left: 7rem;
+  }
+
+  .sticky {
+    position: sticky;
+    left: 0;
+    background: var(--color-box);
+  }
+}
+
+/* Home page: a short presentation beside a small chart, then one box per
+   subject, each with a title bar (maintainer request, 2026-12-29). */
+.home-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 33rem);
+  gap: var(--space-l) var(--space-xl);
+  align-items: center;
+}
+
+.home-intro p {
+  margin: var(--space-m) 0 0;
+}
+
+/* Home headings that open another page. The arrow marks them as links; the
+   underline appears on hover, as in the menu. */
+.heading-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.heading-link:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.heading-link span {
+  color: var(--color-accent);
+}
+
+.panel > figcaption .heading-link span,
+.panel > h2 .heading-link span {
+  color: inherit;
+}
+
+.home-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-xl) var(--space-l);
+}
+
+@media (max-width: 60rem) {
+  .home-intro,
+  .home-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.section-note {
+  color: var(--color-muted);
+}
+
+.home-sources {
+  margin-top: var(--space-l);
+}
+
+/* Small chart on the home page. growth-chart.js draws the SVG. */
+.growth-chart {
+  position: relative; /* Keeps the visually hidden summary inside. */
+  margin: 0;
+}
+
+.chart-holder {
+  height: 210px; /* Keep in step with HEIGHT in growth-chart.js. */
+  margin: var(--space-m);
+}
+
+.chart-holder svg {
+  display: block;
+  overflow: visible;
+}
+
+.chart-grid,
+.chart-axis {
+  stroke: var(--color-grid);
+  stroke-width: 1;
+  shape-rendering: crispEdges;
+}
+
+.chart-axis {
+  stroke: var(--color-line);
+}
+
+.chart-tick,
+.chart-label,
+.chart-end {
+  font-family: var(--font-display);
+  font-size: 11px; /* Departure Mono's own grid. Keep in step with growth-chart.js. */
+  fill: var(--color-text);
+}
+
+.chart-tick {
+  fill: var(--color-muted);
+}
+
+.chart-end {
+  font-size: 16.5px;
+}
+
+.chart-curve {
+  fill: none;
+  stroke: var(--color-line);
+  stroke-width: 1;
+}
+
+.chart-dot {
+  fill: var(--color-accent);
+}
+
+/* A ring around the dot under the pointer. */
+.chart-marker {
+  fill: none;
+  stroke: var(--color-text);
+  stroke-width: 2;
+}
+
+.chart-label-box {
+  fill: var(--color-box);
+  stroke: var(--color-rule);
+  stroke-width: 1;
+  shape-rendering: crispEdges;
+}
+
+.chart-hit {
+  fill: transparent;
+  pointer-events: all;
+}
+
+/* Cells of a box, with a line between them. The right and bottom lines of the
+   last cells fall on the box's own border. */
+.release-list,
+.preview-tables {
+  display: grid;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.release-list {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.preview-tables {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.release-list li,
+.preview-tables .table-scroll {
+  margin: 0 -1px -1px 0;
+  padding: var(--panel-pad);
+  border: solid var(--color-line);
+  border-width: 0 1px 1px 0;
+}
+
+@media (max-width: 60rem) {
+  .release-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 52rem) {
+  .preview-tables {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 40rem) {
+  .release-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Leaderboard summary: one short table per task. */
+.preview-tables .table-scroll table {
+  min-width: 100%;
+}
+
+.preview-tables th,
+.preview-tables td {
+  padding-right: 0.75rem;
+}
+
+.preview-tables tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.preview-tables caption {
+  padding: 0 0 var(--space-s);
+  font-family: var(--font-display);
+  font-size: var(--size-heading);
+  line-height: 1.25;
+  text-align: left;
+}
+
+/* Home page, at the end: what TSFMs are, their tasks and applications. */
+.info-list {
+  margin: var(--space-m) 0;
+  padding-left: 1.5rem;
+}
+
+.info-list li + li {
+  margin-top: var(--space-s);
+}
+
+/* Latest releases. */
+.release-list p {
+  margin: 0;
+}
+
+.release-list p + p {
+  margin-top: var(--space-s);
+}
+
+.release-name {
+  font-family: var(--font-display);
+  font-size: var(--size-heading);
+  line-height: 1.25;
+}
+
+.release-list .release-meta {
+  margin-top: 0.25rem;
+  color: var(--color-muted);
+}
+
+/* News: one box per item, three columns on wide screens. */
+.news-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-l);
+  margin: 0;
+  padding: 0;
+  max-width: none; /* Wider than the text column, unlike other lists. */
+  list-style: none;
+}
+
+@media (max-width: 60rem) {
+  .news-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 40rem) {
+  .news-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.news-card {
+  position: relative; /* Holds the link that covers the box. */
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin: 0; /* Overrides the spacing of other lists: the grid sets it. */
+  padding: var(--space-m);
+  border: 1px solid var(--color-rule);
+}
+
+.news-card:hover {
+  border-color: var(--color-accent);
+}
+
+.news-card p {
+  margin: 0;
+}
+
+.news-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-s);
+}
+
+/* 11 x 11 pixels shown at 2x, so every pixel stays square and sharp. */
+.news-icon {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+  shape-rendering: crispEdges;
+}
+
+.news-meta time {
+  margin-left: auto;
+  white-space: nowrap;
+  color: var(--color-muted);
+}
+
+/* One line, cut with an ellipsis, so every box has the same height
+   (maintainer request, 2026-12-23). The link's title attribute holds the full text. */
+.news-title {
+  margin: 0;
+  overflow: hidden;
+  line-height: var(--line);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* The title link covers the whole box, so the box is one click target
+   and the link's name is just the title. */
+.news-title a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.news-title a:focus-visible {
+  outline: none;
+}
+
+.news-title a:focus-visible::after {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.news-card:hover .news-title a {
+  text-decoration-thickness: 2px;
+}
+
+/* At most two lines; the rest is cut with an ellipsis. */
+.news-description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  color: var(--color-muted);
+}
+
+/* Timeline page: one card per model, below the timeline. Same grid as News. */
+.model-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-l);
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  list-style: none;
+}
+
+@media (max-width: 60rem) {
+  .model-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 40rem) {
+  .model-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.model-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin: 0;
+  padding: var(--space-m);
+  border: 1px solid var(--color-rule);
+}
+
+/* Not on the leaderboard: dashed, as on the timeline. The card also says it in words. */
+.model-card.is-unlisted {
+  border-style: dashed;
+  border-color: var(--color-line);
+}
+
+.model-card p {
+  margin: 0;
+}
+
+.model-card-meta,
+.model-card-org {
+  color: var(--color-muted);
+}
+
+.model-card-name {
+  overflow: hidden;
+  font-size: var(--size-display);
+  line-height: var(--line);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.model-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-l);
+  margin: auto 0 0; /* At the bottom of the card. */
+  padding: var(--space-s) 0 0;
+  list-style: none;
+}
+
+.model-card-links li {
+  margin: 0; /* Overrides the spacing of lists in main. */
+}

@@ -1,0 +1,260 @@
+/* The timeline (assets/js/timeline.js) on timeline.html: a chart with one dot
+   per model, the details of one model and one column per month. */
+
+.timeline {
+  /* Wider than the text column on large screens, centered on the page, up to
+     100rem (maintainer request, 2026-12-23). */
+  --timeline-width: min(100vw - 2 * var(--space-m), 100rem);
+  position: relative; /* Keeps visually hidden text inside. */
+  width: var(--timeline-width);
+  margin-left: calc((100% - var(--timeline-width)) / 2);
+  margin-top: var(--space-xl);
+}
+
+.timeline > .panel + .panel {
+  margin-top: var(--space-xl);
+}
+
+.timeline-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-l);
+  margin: 0;
+  max-width: none;
+  color: var(--color-muted);
+}
+
+.timeline-legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 1ch;
+}
+
+/* The legend and the period buttons, above the chart. */
+.timeline-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-s) var(--space-l);
+  padding: var(--space-m) var(--panel-pad);
+}
+
+.timeline-head .view-switch {
+  margin: 0;
+}
+
+/* Chart. timeline.js sets every position in px. */
+.dots {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-surface);
+  cursor: pointer;
+}
+
+.dots-line {
+  position: absolute;
+  right: 0;
+  border-top: 1px solid var(--color-grid);
+}
+
+.dots-tick,
+.dots-date,
+.dots-note {
+  position: absolute;
+  font: 11px/1 var(--font-display); /* Departure Mono's own grid. */
+  white-space: nowrap;
+}
+
+.dots-tick {
+  transform: translateY(-50%);
+  text-align: right;
+  color: var(--color-muted);
+}
+
+.dots-date {
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: end;
+  padding: 0 0 6px 4px;
+  border-left: 1px solid var(--color-grid);
+  color: var(--color-muted);
+}
+
+.dots-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.dots-curve {
+  fill: none;
+  stroke: var(--color-line);
+  stroke-width: 1;
+}
+
+.dots-curve.is-forecast {
+  stroke-dasharray: 4 3;
+}
+
+/* Joins a name to its dot. */
+.dots-lead {
+  position: absolute;
+  border-left: 1px solid var(--color-rule);
+}
+
+/* One dot = one model. Filled: on the leaderboard. Hollow: not. The details
+   say it in words too. Keep the size in step with DOT in timeline.js. */
+.dot,
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--color-accent);
+  border-radius: 50%;
+  background: var(--color-surface);
+}
+
+.dot.is-listed,
+.legend-dot.is-listed {
+  background: var(--color-accent);
+}
+
+.dot {
+  position: absolute;
+  margin: -5px 0 0 -5px;
+  pointer-events: none; /* The chart picks the nearest dot, so small dots are easy to hit. */
+}
+
+.dot[aria-pressed="true"] {
+  z-index: 1;
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+.dot:focus-visible {
+  z-index: 1;
+  outline: 3px solid var(--color-accent);
+}
+
+.dot-label {
+  position: absolute;
+  padding: 0 2px;
+  font-size: 0.75rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* Chronos-3's forecast (data/forecast.js): dashed squares, so they read apart
+   from the dots of real models without color. */
+.dot-forecast {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border: 1px dashed var(--color-text);
+  background: var(--color-surface);
+}
+
+.dots-note {
+  top: 5px;
+}
+
+/* Details: a fixed place, so nothing covers the timeline. timeline.js sets the
+   minimum height, so the page stays still while the pointer moves. */
+.timeline-details {
+  padding: var(--panel-pad);
+}
+
+.timeline-details p {
+  margin: 0 0 0.25rem;
+}
+
+.details-name {
+  font-family: var(--font-display);
+  font-size: var(--size-heading);
+  line-height: 1.25;
+}
+
+.details-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-l);
+  margin: 0 0 0.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+/* Months: they scroll here, not the whole page. */
+.months-scroll {
+  overflow-x: auto;
+  background: var(--color-surface);
+  /* Keep the scrollbar in view, so it is clear that there is more. */
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
+}
+
+.months {
+  display: flex;
+  width: max-content;
+  min-width: 100%;
+  margin: 0;
+  padding: var(--space-m) var(--space-s);
+  list-style: none;
+}
+
+.month {
+  position: relative; /* Keeps visually hidden text inside the scroll container. */
+  flex: none;
+  width: 12.5rem;
+  padding: 0 var(--space-s);
+  border-left: 1px solid var(--color-rule);
+}
+
+.month.is-empty {
+  width: 4.25rem;
+  color: var(--color-muted);
+}
+
+.month-name {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 0.375rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--color-line);
+  font-family: var(--font-display);
+  font-size: var(--size-display);
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.month-name span {
+  color: var(--color-muted);
+}
+
+.month-model {
+  display: block;
+  width: 100%;
+  margin-bottom: 4px;
+  padding: 1px 0.75ch;
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  background: var(--color-box);
+  font-size: 0.875rem;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* Not on the leaderboard: dashed, as on the model cards. */
+.month-model.is-unlisted {
+  border-style: dashed;
+}
+
+.month-model[aria-pressed="true"] {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-page);
+}
