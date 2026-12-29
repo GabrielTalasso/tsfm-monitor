@@ -1,6 +1,7 @@
-// Visit counts with Google Analytics, only for readers who accept.
-// Nothing is requested from Google, and no cookie is set, before the reader
-// presses "Accept". The answer is saved in the browser, and the "Cookie
+// Visit counts with Google Analytics.
+// In Europe the site asks first: nothing is requested from Google, and no cookie
+// is set, before the reader presses "Accept". Elsewhere visits are counted unless
+// the reader declines. The answer is saved in the browser, and the "Cookie
 // settings" button in the footer changes it at any time.
 
 (function () {
@@ -8,6 +9,31 @@
   const PROPERTY = "G-G5S28E76NB"; // Google Analytics.
   const PUBLIC_HOST = "gabrieltalasso.github.io"; // Local previews are never counted.
   const KEY = "tsfm-analytics";
+
+  // European Union, EEA, United Kingdom and Switzerland, by the browser's time zone,
+  // so no location service is needed. All of "Europe/" is included, which also asks
+  // in a few countries where it is not required. The others are European islands and
+  // territories outside "Europe/", and old names of European zones.
+  const EUROPE = new Set([
+    "Atlantic/Azores", "Atlantic/Canary", "Atlantic/Faeroe", "Atlantic/Faroe", "Atlantic/Jan_Mayen",
+    "Atlantic/Madeira", "Atlantic/Reykjavik", "Arctic/Longyearbyen", "Africa/Ceuta", "Asia/Famagusta",
+    "Asia/Nicosia", "America/Cayenne", "America/Guadeloupe", "America/Marigot", "America/Martinique",
+    "Indian/Mayotte", "Indian/Reunion",
+    "CET", "EET", "MET", "WET", "Eire", "GB", "GB-Eire", "Iceland", "Poland", "Portugal",
+  ]);
+
+  // Also true when the time zone says nothing about the place (UTC, or none).
+  function mustAsk() {
+    let zone = "";
+    try {
+      zone = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+    } catch {
+      // Unknown: ask.
+    }
+    return !zone || /^(Europe\/|Etc\/|UTC|UCT|GMT|Zulu|Universal|Greenwich)/.test(zone) || EUROPE.has(zone);
+  }
+
+  const ask = mustAsk();
 
   // Not every page loads common.js.
   const t = (text) => (window.TRANSLATIONS || {})[text] || text;
@@ -75,17 +101,19 @@
     return button;
   }
 
-  if (answer === "accepted") load();
+  if (answer === "accepted" || (answer === null && !ask)) load();
 
   document.addEventListener("DOMContentLoaded", () => {
     const notice = document.createElement("section");
     notice.className = "cookie-notice";
     notice.setAttribute("aria-label", t("Cookie settings"));
     notice.tabIndex = -1;
-    notice.hidden = answer !== null;
+    notice.hidden = answer !== null || !ask;
 
     const text = document.createElement("p");
-    text.textContent = t("May this site count your visit with Google Analytics? It sets cookies only if you accept.");
+    text.textContent = ask
+      ? t("May this site count your visit with Google Analytics? It sets cookies only if you accept.")
+      : t("This site counts visits with Google Analytics, which sets cookies. You can decline.");
 
     const settings = makeButton(t("Cookie settings"), () => {
       notice.hidden = false;

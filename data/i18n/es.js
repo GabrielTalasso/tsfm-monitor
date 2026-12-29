@@ -14,6 +14,7 @@ window.TRANSLATIONS = {
   "Cookie settings": "Configuración de cookies",
   "Accept": "Aceptar",
   "Decline": "Rechazar",
+  "This site counts visits with Google Analytics, which sets cookies. You can decline.": "Este sitio cuenta las visitas con Google Analytics, que guarda cookies. Puedes rechazarlo.",
   "May this site count your visit with Google Analytics? It sets cookies only if you accept.": "¿Puede este sitio contar tu visita con Google Analytics? Solo guarda cookies si aceptas.",
   "{n} by the end of {year}": "{n} a finales de {year}",
   "{n} by {date}": "{n} al {date}",
