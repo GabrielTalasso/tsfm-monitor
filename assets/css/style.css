@@ -266,6 +266,7 @@ main {
 }
 
 .site-footer {
+  display: flow-root; /* Keeps the floated donation button inside. */
   padding: var(--space-m) 0 var(--space-l);
   border-top: 1px solid var(--color-rule);
   color: var(--color-muted);
@@ -274,6 +275,50 @@ main {
 .site-footer p {
   margin: 0;
   max-width: none;
+}
+
+/* The donation button, in the footer and on the About page: a filled button in a
+   thin frame, like old desktop systems (maintainer request, 2026-12-29). The
+   colors swap on hover. */
+.support-button {
+  display: inline-block;
+  padding: 3px;
+  border: 1px solid var(--color-accent);
+  font-family: var(--font-display);
+  font-size: var(--size-display);
+  text-decoration: none;
+}
+
+.support-button > span {
+  display: block;
+  padding: 0.5rem 1.25rem;
+  background: var(--color-accent);
+  color: var(--color-page);
+}
+
+.support-button:hover > span {
+  background: var(--color-page);
+  color: var(--color-accent);
+}
+
+.footer-support {
+  float: right;
+  max-width: 21rem;
+  margin: 0 0 var(--space-m) var(--space-l);
+  text-align: right;
+}
+
+.site-footer .footer-support p {
+  margin-top: var(--space-s);
+}
+
+@media (max-width: 60rem) {
+  .footer-support {
+    float: none;
+    max-width: none;
+    margin-left: 0;
+    text-align: left;
+  }
 }
 
 /* The Google Analytics question, added by analytics.js. It stays at the bottom of

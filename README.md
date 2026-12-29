@@ -4,4 +4,6 @@ TSFM Monitor is a website that follows time series foundation models (TSFMs): mo
 
 **Website:** <https://gabrieltalasso.github.io/tsfm-monitor/>
 
+**Support this site:** [Buy Me a Coffee](https://buymeacoffee.com/tsfmmonitor). Donations help keep the site running. They never affect the scores or which models are listed.
+
 Maintained by [Gabriel Talasso](https://gabrieltalasso.github.io/).
