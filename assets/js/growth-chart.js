@@ -26,9 +26,10 @@
   // Text equivalent, for screen readers only: the count at the end of each year.
   const parts = [];
   for (let year = firstYear; year < lastYear; year++) {
-    parts.push(`${models.filter((model) => model.date <= `${year}-12-31`).length} by the end of ${year}`);
+    const n = models.filter((model) => model.date <= `${year}-12-31`).length;
+    parts.push(t("{n} by the end of {year}", { n, year }));
   }
-  parts.push(`${total} by ${lastDate}`);
+  parts.push(t("{n} by {date}", { n: total, date: lastDate }));
   const summary = el("p", { id: "growth-summary", class: "visually-hidden" }, `${parts.join(", ")}.`);
 
   figure.querySelector("figcaption").id = "growth-caption";

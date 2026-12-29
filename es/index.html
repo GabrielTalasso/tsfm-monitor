@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Time Series Foundation Models: Models, Tasks and Results | TSFM Monitor</title>
+    <meta name="description" content="Which time series foundation models (TSFMs) exist, what each is for, and how they compare in forecasting, anomaly detection and classification.">
+    <!-- prerender:head -->
+<link rel="canonical" href="https://gabrieltalasso.github.io/tsfm-monitor/es/">
+<link rel="alternate" hreflang="en" href="https://gabrieltalasso.github.io/tsfm-monitor/">
+<link rel="alternate" hreflang="pt-BR" href="https://gabrieltalasso.github.io/tsfm-monitor/pt/">
+<link rel="alternate" hreflang="es" href="https://gabrieltalasso.github.io/tsfm-monitor/es/">
+<link rel="alternate" hreflang="x-default" href="https://gabrieltalasso.github.io/tsfm-monitor/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TSFM Monitor">
+<meta property="og:title" content="Time Series Foundation Models: Models, Tasks and Results | TSFM Monitor">
+<meta property="og:description" content="Which time series foundation models (TSFMs) exist, what each is for, and how they compare in forecasting, anomaly detection and classification.">
+<meta property="og:url" content="https://gabrieltalasso.github.io/tsfm-monitor/es/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "es", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://gabrieltalasso.github.io/tsfm-monitor/es/", "description": "Which time series foundation models (TSFMs) exist, what each is for, and how they compare in forecasting, anomaly detection and classification."}</script>
+<!-- /prerender:head -->
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="../assets/css/style.css?v=2026-12-29p">
+    <script src="../assets/js/theme.js?v=2026-12-29p"></script>
+    <script src="../data/i18n/es.js?v=2026-12-29p" defer></script>
+    <script src="../data/leaderboard.js?v=2026-12-29p" defer></script>
+    <script src="../data/timeline.js?v=2026-12-29p" defer></script>
+    <script src="../assets/js/common.js?v=2026-12-29p" defer></script>
+    <script src="../assets/js/growth-chart.js?v=2026-12-29p" defer></script>
+    <script src="../assets/js/home.js?v=2026-12-29p" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="site-name" href="index.html" aria-current="page">TSFM Monitor</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="timeline.html">Timeline</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="news.html">News</a>
+        <a href="about.html">About</a>
+      </nav>
+      <nav class="lang-nav" aria-label="Language"><!-- prerender:languages -->
+<a href="../index.html" lang="en" hreflang="en" title="English">EN</a>
+<a href="../pt/index.html" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a>
+<a href="index.html" lang="es" hreflang="es" title="Español" aria-current="true">ES</a>
+<!-- /prerender:languages --></nav>
+    </header>
+
+    <main id="main" class="home">
+      <div class="home-intro">
+        <div>
+          <h1>Time Series Foundation Models Monitor</h1>
+          <p class="lead">Follow new time series foundation models (TSFMs): releases, performance, weights and news.</p>
+        </div>
+        <figure id="growth-chart" class="growth-chart panel">
+          <figcaption><a class="heading-link" href="timeline.html">Models released, cumulative <span aria-hidden="true">→</span></a></figcaption>
+        </figure>
+      </div>
+      <noscript><p>Without JavaScript, this page shows the models as a list and leaves out the chart.</p></noscript>
+
+      <!-- prerender:timeline -->
+<ul class="static-only">
+<li><a href="https://huggingface.co/chenguanqiao55/TydFlow-1.0">TydFlow-1.0</a> (<time datetime="2026-12-27">2026-12-27</time> · Guanqiao Chen): A family of pretrained models in four sizes, from 18.9M to 315.7M parameters, for probabilistic forecasting of one or several series.</li>
+<li><a href="https://huggingface.co/IUseAMouse/TimeSSM-2">TimeSSM-2</a> (<time datetime="2026-12-26">2026-12-26</time> · Yvann Vincent): A 9.6M-parameter zero-shot forecasting model that reads a series together with related series and covariates.</li>
+<li><a href="https://huggingface.co/gredio/goia-ts-anomalies-nano-v0">Goia TS Anomalies Nano</a> (<time datetime="2026-12-22">2026-12-22</time> · gredio): A 1.2M-parameter model that finds anomalies in single series, trained on synthetic signals and real data.</li>
+<li><a href="https://huggingface.co/forecast-intelligence-labs/IJON-0.0">IJON-0.0</a> (<time datetime="2026-12-22">2026-12-22</time> · Forecast Intelligence Labs): A proprietary model that forecasts non-negative demand in retail and manufacturing, with a range of likely values.</li>
+<li><a href="https://github.com/theylor999/Utopia">Utopia-1.0-Base</a> (<time datetime="2026-12-19">2026-12-19</time> · Theylor Machado): A zero-shot forecasting model; its author says it was trained only on synthetic series and that weights will follow a technical report.</li>
+<li><a href="https://huggingface.co/amazon/chronos-3-synth-large">Chronos-3-Synth</a> (<time datetime="2026-12-18">2026-12-18</time> · Amazon): Versions of the five Chronos-3 sizes trained only on synthetic series, with no real-world data.</li>
+<li><a href="https://huggingface.co/EINK/MiMS-Mix-128M">MiMS-Mix-128M</a> (<time datetime="2026-12-18">2026-12-18</time> · Shandong University and others): A 128M-parameter forecasting model, pretrained with a masking method its authors propose (MiMS).</li>
+<li><a href="https://huggingface.co/ytuing/NiTSFM">NiTSFM</a> (<time datetime="2026-12-18">2026-12-18</time> · NIO (per its model card)): A forecasting model of about 300M parameters; its model card says NIO developed it and that weights are not yet available.</li>
+<li><a href="https://huggingface.co/Gruzver/Kabosu-0.6M">Kabosu-0.6M</a> (<time datetime="2026-12-17">2026-12-17</time> · Gruzver Romario Phocco Cáceres): A tiny encoder (0.6M parameters) for recordings of physical systems with any number of sensors.</li>
+<li><a href="https://huggingface.co/vilhess/PatchFM-2">PatchFM-2</a> (<time datetime="2026-12-17">2026-12-17</time> · LITIS): The second version of PatchFM, a zero-shot forecasting model.</li>
+<li><a href="https://huggingface.co/MIRA-Mode/MIRA-1215">MIRA-1215</a> (<time datetime="2026-12-15">2026-12-15</time> · Microsoft): An update of MIRA, a model first built for medical data, that forecasts series sampled at regular or irregular times.</li>
+<li><a href="https://huggingface.co/yyyang0/VETime_tsb-ad">VETime</a> (<time datetime="2026-12-13">2026-12-13</time> · Tsinghua University, Huawei and Datadog): Checkpoints of VETime, an anomaly detector that reads a series both as values and as an image, published for the TSB-AD benchmark.</li>
+<li><a href="https://github.com/thedatumorg/TSB-AD/commit/627337fdf9ab8471c5521dd741ba009ab2088926">TopoVoid-0.2B-Acoustic</a> (<time datetime="2026-12-10">2026-12-10</time> · TopoVoid (per its TSB-AD submission)): An anomaly detector submitted to the TSB-AD benchmark as a pretrained model; it is released only as compiled files with encrypted weights, and no paper was found.</li>
+<li><a href="https://huggingface.co/taharnbl/TS-ICL">TS-ICL v2</a> (<time datetime="2026-12-08">2026-12-08</time> · EDF Lab): The second version of TS-ICL, a 39M-parameter model for forecasting, filling in missing values and classification.</li>
+<li><a href="https://huggingface.co/Forgis/saturn-20m">Saturn</a> (<time datetime="2026-12-04">2026-12-04</time> · Forgis): Three small models (1M to 20M parameters) that turn a recording of a physical system, such as machine sensors, into a representation used for classification, anomaly detection and event prediction.</li>
+<li><a href="https://huggingface.co/Tafsut-FM/Tafsut-Synth">Tafsut-Synth</a> (<time datetime="2026-11-29">2026-11-29</time> · Tafsut-FM): A forecasting model from the Tafsut project, which studies synthetic data, universality and transfer in forecasting.</li>
+<li><a href="https://huggingface.co/tomcupr/Zitra-Titan-3.5">Zitra 3.5</a> (<time datetime="2026-11-28">2026-11-28</time> · Zitra): Zero-shot forecasting models (Titan and Core) that predict future values and a range of likely outcomes.</li>
+<li><a href="https://huggingface.co/amazon/chronos-3-large">Chronos-3</a> (<time datetime="2026-11-27">2026-11-27</time> · Amazon): A family of pretrained forecasting models in five sizes for univariate, multivariate and covariate-informed forecasting, with optional steering by text.</li>
+<li><a href="https://huggingface.co/vilhess/patch-anomaly-detector">TiFAD</a> (<time datetime="2026-11-24">2026-11-24</time> · LITIS, INSA Rouen Normandie): An 8M-parameter model, pretrained only on synthetic series, that gives the probability that each point of a series is anomalous.</li>
+<li><a href="https://huggingface.co/yhatlabs/ChakraTS-OS-10M">ChakraTS-OS-10M</a> (<time datetime="2026-11-20">2026-11-20</time> · YHat Labs): An open-weight forecasting model with 10.6M parameters that supports covariates and multivariate series.</li>
+<li><a href="https://huggingface.co/thu-sail-lab/Anlu">Anlu</a> (<time datetime="2026-11-19">2026-11-19</time> · Tsinghua University and Huawei): An anomaly detector that judges a series against a normal stretch of it given as a reference, without retraining.</li>
+<li><a href="https://huggingface.co/ContinuousIntelligence/ci-proto">ci-proto</a> (<time datetime="2026-11-11">2026-11-11</time> · Continuous Intelligence): A forecasting model for univariate and multivariate series; its authors report a context window of more than 2 million time steps.</li>
+<li><a href="https://huggingface.co/abel-lab/simons-297m">Simons</a> (<time datetime="2026-10-29">2026-10-29</time> · Abel AI Lab): A family of models for probabilistic forecasting of univariate and multivariate series with known-future covariates.</li>
+<li><a href="https://huggingface.co/h2oai/timeh2o-v1">TimeH2O-v1</a> (<time datetime="2026-10-22">2026-10-22</time> · H2O.ai): A pretrained foundation model for time series forecasting.</li>
+<li><a href="https://huggingface.co/mistralai/Timestral-209M">Timestral</a> (<time datetime="2026-10-14">2026-10-14</time> · Mistral AI): A family of models in four sizes for zero-shot univariate and multivariate forecasting, with covariates and probabilistic output.</li>
+<li><a href="https://www.modelscope.cn/models/q935499957/HART-36M">HART-36M</a> (<time datetime="2026-10-12">2026-10-12</time>): A forecasting foundation model that combines attention layers with RWKV recurrent layers.</li>
+<li><a href="https://huggingface.co/theforecastingcompany/t0-gamma">t0-gamma</a> (<time datetime="2026-10-12">2026-10-12</time> · The Forecasting Company): Third release of t0, a forecasting foundation model designed to use context alongside the series.</li>
+<li><a href="https://huggingface.co/IUseAMouse/TimeJEPA-EBM">TimeJEPA-EBM</a> (<time datetime="2026-10-12">2026-10-12</time> · Yvann Vincent): A model that scores how plausible a candidate future is for a given context, rather than generating forecasts.</li>
+<li><a href="https://huggingface.co/yhatlabs/ChakraTS">ChakraTS</a> (<time datetime="2026-10-02">2026-10-02</time> · YHat Labs): A probabilistic forecasting model served through an API; no weights are published.</li>
+<li><a href="https://huggingface.co/DecisionIntelligence/QiYao-M">QiYao-M</a> (<time datetime="2026-09-28">2026-09-28</time> · ECNU &amp; Huawei): A multimodal forecasting model that handles information that evolves with the series and external information in separate ways.</li>
+<li><a href="https://huggingface.co/anishsaha/iamtime-base-forecast">iAmTime</a> (<time datetime="2026-09-25">2026-09-25</time> · Walmart Labs): A model for time series tasks that are described by an instruction and examples given with the input.</li>
+<li><a href="https://huggingface.co/ztxtech/fracast-0">Fracast-0</a> (<time datetime="2026-09-21">2026-09-21</time> · ztxtech): An 85K-parameter forecasting model, small enough to load in a web page.</li>
+<li><a href="https://huggingface.co/theforecastingcompany/t0-beta">t0-beta</a> (<time datetime="2026-09-16">2026-09-16</time> · The Forecasting Company): Second release of t0, a forecasting foundation model designed to use context alongside the series.</li>
+<li><a href="https://huggingface.co/paris-noah/Tabby">Tabby</a> (<time datetime="2026-09-10">2026-09-10</time> · Huawei Noah&#x27;s Ark Lab): An open pretraining recipe for forecasting models; Tabby adds a trained prompt to the frozen Tabby-Pretrain model.</li>
+<li><a href="https://huggingface.co/JTF2000/ChorusTIC">ChorusTIC</a> (<time datetime="2026-08-28">2026-08-28</time> · GDUT, Huawei Noah&#x27;s Ark Lab and others): A foundation model that classifies univariate and multivariate series from labeled examples given with the input, without training a classifier.</li>
+<li><a href="https://huggingface.co/google/timesfm-3.0-pytorch">TimesFM-3</a> (<time datetime="2026-08-24">2026-08-24</time> · Google Research): The third version of Google Research&#x27;s pretrained forecasting model, released under a non-commercial license.</li>
+<li><a href="https://huggingface.co/c3aiia3c/CHARM">CHARM</a> (<time datetime="2026-06-30">2026-06-30</time> · C3 AI): A foundation model for multivariate time series from C3 AI, served through an API; it returns embeddings and zero-shot forecasts.</li>
+<li><a href="https://huggingface.co/NX-AI/TiRex-2">TiRex-2</a> (<time datetime="2026-06-16">2026-06-16</time> · NX-AI): Extends TiRex to multivariate series and streaming data.</li>
+<li><a href="https://huggingface.co/taharnbl/ts-icl">TS-ICL</a> (<time datetime="2026-06-14">2026-06-14</time> · EDF Lab): A time-indexed foundation model for time series that learns each task from examples given with the input (in-context learning).</li>
+<li><a href="https://huggingface.co/theforecastingcompany/t0-alpha">t0-alpha</a> (<time datetime="2026-06-09">2026-06-09</time> · The Forecasting Company): First release of t0, a forecasting foundation model designed to use context alongside the series.</li>
+<li><a href="https://huggingface.co/Prior-Labs/tabpfn_3">TabPFN-TS-3</a> (<time datetime="2026-05-05">2026-05-05</time> · Prior Labs): A TabPFN-3 checkpoint fine-tuned for time series forecasting.</li>
+<li><a href="https://huggingface.co/Datadog/Toto-2.0-2.5B">Toto-2.0</a> (<time datetime="2026-04-14">2026-04-14</time> · Datadog): A family of forecasting models in five sizes, from 4M to 2.5B parameters, built to study how accuracy changes with size.</li>
+<li><a href="https://huggingface.co/bytedance-research/Timer-S1">Timer-S1</a> (<time datetime="2026-04-09">2026-04-09</time> · Tsinghua University / ByteDance): A billion-scale forecasting model that scales through serial computation.</li>
+<li><a href="https://huggingface.co/nvidia/Kumo-Forecast">Kumo-Forecast</a> (<time datetime="2026-04-07">2026-04-07</time> · NVIDIA): A forecasting model that combines MOMENT encoders and a trained forecasting head with retrieval of similar patterns from past data.</li>
+<li><a href="https://huggingface.co/FlowVortex/LiteSpecFormer-1.0-36M">LiteSpecFormer</a> (<time datetime="2026-03-22">2026-03-22</time> · FlowVortex (Xidian University)): A small model for zero-shot prediction of wireless spectrum use.</li>
+<li><a href="https://huggingface.co/jingang/TabICL">TabICLv2</a> (<time datetime="2026-02-12">2026-02-12</time> · Inria and ENS-PSL): The second version of TabICL, a tabular foundation model that learns each task from labeled examples given with the input.</li>
+<li><a href="https://huggingface.co/ibm-research/patchtst-fm-r1">PatchTST-FM r1</a> (<time datetime="2026-02-02">2026-02-02</time> · IBM Research): A forecasting foundation model built on a generic patch-based transformer, studied as a strong baseline.</li>
+<li><a href="https://huggingface.co/paris-noah/MantisV2">MantisV2</a> (<time datetime="2025-11-27">2025-11-27</time> · Huawei Noah&#x27;s Ark Lab): The second version of Mantis; its authors use synthetic data and test-time strategies to improve classification without extra training.</li>
+<li><a href="https://github.com/qianlima-lab/UniShape">UniShape</a> (<time datetime="2025-11-12">2025-11-12</time> · SCUT, A*STAR and Khalifa University): A shape-aware foundation model for time series classification.</li>
+<li><a href="https://huggingface.co/amazon/chronos-2">Chronos-2</a> (<time datetime="2025-10-30">2025-10-30</time> · Amazon): Extends Chronos from single series to multivariate series and covariates.</li>
+<li><a href="https://huggingface.co/thu-sail-lab/Time-RCD">Time-RCD</a> (<time datetime="2025-10-18">2025-10-18</time> · Tsinghua University (SAIL)): A model for zero-shot anomaly detection, pretrained on synthetic data.</li>
+<li><a href="https://huggingface.co/NX-AI/TiRex-1.1-gifteval">TiRex-1.1 (GIFT-Eval checkpoint)</a> (<time datetime="2025-10-06">2025-10-06</time> · NX-AI): A TiRex 1.1 checkpoint whose pretraining data was cleaned of overlaps with the GIFT-Eval test set.</li>
+<li><a href="https://huggingface.co/mldi-lab/kairos_50m">Kairos</a> (<time datetime="2025-09-30">2025-09-30</time> · ShanghaiTech University): A family of small forecasting models (10M to 50M parameters) designed to adapt to series with different characteristics.</li>
+<li><a href="https://huggingface.co/ibm-granite/granite-timeseries-flowstate-r1">FlowState</a> (<time datetime="2025-09-10">2025-09-10</time> · IBM Research): A forecasting model that adapts to any sampling rate, combining a state space model encoder with a functional basis decoder.</li>
+<li><a href="https://huggingface.co/google/timesfm-2.5-200m-pytorch">TimesFM-2.5 200M</a> (<time datetime="2025-09-02">2025-09-02</time> · Google Research): A 200M-parameter version of Google Research&#x27;s pretrained forecasting model.</li>
+<li><a href="https://huggingface.co/Salesforce/moirai-2.0-R-small">Moirai-2.0-R Small</a> (<time datetime="2025-08-06">2025-08-06</time> · Salesforce AI Research): The second version of Salesforce&#x27;s Moirai forecasting model; its authors report that a simpler design works better.</li>
+<li><a href="https://huggingface.co/ibm-granite/granite-timeseries-tspulse-r1">TSPulse r1</a> (<time datetime="2025-06-03">2025-06-03</time> · IBM Research): Tiny pretrained models for fast time series analysis, including anomaly detection.</li>
+<li><a href="https://huggingface.co/NX-AI/TiRex">TiRex</a> (<time datetime="2025-05-26">2025-05-26</time> · NX-AI): A zero-shot forecasting model for short and long horizons, built on in-context learning.</li>
+<li><a href="https://huggingface.co/thuml/sundial-base-128m">Sundial Base 128M</a> (<time datetime="2025-05-13">2025-05-13</time> · Tsinghua University): The 128M-parameter base model of Sundial, a family of pretrained forecasting models.</li>
+<li><a href="https://huggingface.co/jingang/TabICL">TabICL v1.1</a> (<time datetime="2025-05-06">2025-05-06</time> · Inria and ENS-PSL): A tabular foundation model that learns each task from labeled examples given with the input; TSC-FM applies it to time series.</li>
+<li><a href="https://huggingface.co/Datadog/Toto-Open-Base-1.0">Toto-Open-Base-1.0</a> (<time datetime="2025-04-30">2025-04-30</time> · Datadog): A forecasting model built for observability data, such as metrics from computer systems.</li>
+<li><a href="https://github.com/PriorLabs/tabpfn-time-series">TabPFN-TS</a> (<time datetime="2025-01-05">2025-01-05</time> · Prior Labs): Applies the tabular foundation model TabPFN-v2 to forecasting through lightweight feature engineering.</li>
+<li><a href="https://huggingface.co/google/timesfm-2.0-500m-pytorch">TimesFM-2.0 500M</a> (<time datetime="2024-12-24">2024-12-24</time> · Google Research): A 500M-parameter version of Google Research&#x27;s pretrained forecasting model.</li>
+<li><a href="https://huggingface.co/amazon/chronos-bolt-base">Chronos-Bolt</a> (<time datetime="2024-11-25">2024-11-25</time> · Amazon): Pretrained models for zero-shot forecasting based on the T5 encoder-decoder architecture.</li>
+<li><a href="https://github.com/microsoft/NuTime">NuTime</a> (<time datetime="2024-11-12">2024-11-12</time> · Microsoft Research and Peking University): A model pretrained with self-supervised learning on a large set of series, which embeds values at several numeric scales.</li>
+<li><a href="https://huggingface.co/AutonLab/MOMENT-1-base">MOMENT-1 Base</a> (<time datetime="2024-10-12">2024-10-12</time> · Auton Lab (Carnegie Mellon University)): The base size of MOMENT, a family of open time series foundation models for several tasks.</li>
+<li><a href="https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2">TTM-R2</a> (<time datetime="2024-10-08">2024-10-08</time> · IBM Research): Second release of Tiny Time Mixers, small pretrained models for zero-shot and few-shot forecasting.</li>
+<li><a href="https://huggingface.co/paris-noah/Mantis-8M">Mantis</a> (<time datetime="2024-10-04">2024-10-04</time> · Huawei Noah&#x27;s Ark Lab): A lightweight foundation model for time series classification.</li>
+<li><a href="https://huggingface.co/Maple728/TimeMoE-200M">Time-MoE</a> (<time datetime="2024-09-21">2024-09-21</time> · Maple728): Forecasting models with a mixture-of-experts design, which runs only part of the model for each input.</li>
+<li><a href="https://huggingface.co/Salesforce/moirai-1.1-R-large">Moirai-1.1-R</a> (<time datetime="2024-06-14">2024-06-14</time> · Salesforce AI Research): An update of Moirai-1.0-R, a universal forecasting transformer; its authors report better accuracy on yearly and quarterly data.</li>
+<li><a href="https://huggingface.co/google/timesfm-1.0-200m">TimesFM-1.0 200M</a> (<time datetime="2024-05-03">2024-05-03</time> · Google Research): A decoder-only pretrained model for time series forecasting.</li>
+<li><a href="https://huggingface.co/ibm-granite/granite-timeseries-ttm-r1">TTM-R1</a> (<time datetime="2024-04-05">2024-04-05</time> · IBM Research): Tiny Time Mixers: small pretrained models for zero-shot and few-shot forecasting of multivariate series.</li>
+<li><a href="https://github.com/SaberaTalukder/TOTEM">TOTEM</a> (<time datetime="2024-02-27">2024-02-27</time> · California Institute of Technology): A generalist model that turns time series from many domains into discrete tokens learned by self-supervision, then uses these fixed tokens for several tasks.</li>
+<li><a href="https://huggingface.co/amazon/chronos-t5-base">Chronos-T5 Base</a> (<time datetime="2024-02-21">2024-02-21</time> · Amazon): The base size of the first Chronos models, which learn time series with a language model architecture (T5).</li>
+<li><a href="https://huggingface.co/time-series-foundation-models/Lag-Llama">Lag-Llama</a> (<time datetime="2024-02-07">2024-02-07</time> · Morgan Stanley &amp; ServiceNow): An early foundation model for probabilistic time series forecasting.</li>
+</ul>
+<!-- /prerender:timeline -->
+
+      <section class="panel" aria-labelledby="releases-heading">
+        <h2 id="releases-heading"><a class="heading-link" href="timeline.html">Latest releases <span aria-hidden="true">→</span></a></h2>
+        <ol id="timeline-preview" class="release-list" aria-label="Latest releases, newest first"><!-- prerender:releases -->
+<li><p class="release-name"><a href="https://huggingface.co/chenguanqiao55/TydFlow-1.0">TydFlow-1.0</a></p><p class="release-meta"><time datetime="2026-12-27">2026-12-27</time> · Guanqiao Chen · not on the leaderboard</p><p>A family of pretrained models in four sizes, from 18.9M to 315.7M parameters, for probabilistic forecasting of one or several series.</p></li>
+<li><p class="release-name"><a href="https://huggingface.co/IUseAMouse/TimeSSM-2">TimeSSM-2</a></p><p class="release-meta"><time datetime="2026-12-26">2026-12-26</time> · Yvann Vincent · not on the leaderboard</p><p>A 9.6M-parameter zero-shot forecasting model that reads a series together with related series and covariates.</p></li>
+<li><p class="release-name"><a href="https://huggingface.co/gredio/goia-ts-anomalies-nano-v0">Goia TS Anomalies Nano</a></p><p class="release-meta"><time datetime="2026-12-22">2026-12-22</time> · gredio · not on the leaderboard</p><p>A 1.2M-parameter model that finds anomalies in single series, trained on synthetic signals and real data.</p></li>
+<li><p class="release-name"><a href="https://huggingface.co/forecast-intelligence-labs/IJON-0.0">IJON-0.0</a></p><p class="release-meta"><time datetime="2026-12-22">2026-12-22</time> · Forecast Intelligence Labs · not on the leaderboard</p><p>A proprietary model that forecasts non-negative demand in retail and manufacturing, with a range of likely values.</p></li>
+<li><p class="release-name"><a href="https://github.com/theylor999/Utopia">Utopia-1.0-Base</a></p><p class="release-meta"><time datetime="2026-12-19">2026-12-19</time> · Theylor Machado · not on the leaderboard</p><p>A zero-shot forecasting model; its author says it was trained only on synthetic series and that weights will follow a technical report.</p></li>
+<li><p class="release-name"><a href="https://huggingface.co/amazon/chronos-3-synth-large">Chronos-3-Synth</a></p><p class="release-meta"><time datetime="2026-12-18">2026-12-18</time> · Amazon · not on the leaderboard</p><p>Versions of the five Chronos-3 sizes trained only on synthetic series, with no real-world data.</p></li>
+<!-- /prerender:releases --></ol>
+        <p class="more"><a href="timeline.html">Full timeline &rarr;</a></p>
+      </section>
+
+      <section class="panel" aria-labelledby="leaderboard-heading">
+        <h2 id="leaderboard-heading"><a class="heading-link" href="leaderboard.html">Leaderboard <span aria-hidden="true">→</span></a></h2>
+        <p class="section-note">Top five overall and per task. Scores from 0 to 100, higher is better.</p>
+        <div id="leaderboard-preview" class="preview-tables"><!-- prerender:leaderboard -->
+<div class="table-scroll"><table><caption><a class="heading-link" href="leaderboard.html#overall">Overall <span aria-hidden="true">→</span></a></caption><thead><tr><th scope="col" class="number">Rank</th><th scope="col">Model</th><th scope="col" class="number">Score</th><th scope="col" class="number">Sources</th></tr></thead>
+<tbody><tr><td class="number">1</td><th scope="row"><a href="https://huggingface.co/ContinuousIntelligence/ci-proto">ci-proto</a></th><td class="number">95,8</td><td class="number">4</td></tr>
+<tr><td class="number">2</td><th scope="row"><a href="https://huggingface.co/amazon/chronos-2">Chronos-2</a></th><td class="number">64,7</td><td class="number">8</td></tr>
+<tr><td class="number">3</td><th scope="row"><a href="https://huggingface.co/mistralai/Timestral-209M">Timestral-209M</a></th><td class="number">59,3</td><td class="number">5</td></tr>
+<tr><td class="number">4</td><th scope="row"><a href="https://huggingface.co/NX-AI/TiRex-2">TiRex-2</a></th><td class="number">57,0</td><td class="number">3</td></tr>
+<tr><td class="number">5</td><th scope="row"><a href="https://huggingface.co/mistralai/Timestral-123M">Timestral-123M</a></th><td class="number">52,7</td><td class="number">4</td></tr></tbody></table></div>
+<div class="table-scroll"><table><caption><a class="heading-link" href="leaderboard.html#forecasting">Forecasting <span aria-hidden="true">→</span></a></caption><thead><tr><th scope="col" class="number">Rank</th><th scope="col">Model</th><th scope="col" class="number">Score</th><th scope="col" class="number">Sources</th></tr></thead>
+<tbody><tr><td class="number">1</td><th scope="row"><a href="https://huggingface.co/amazon/chronos-3-large">Chronos-3 Large</a></th><td class="number">99,1</td><td class="number">3</td></tr>
+<tr><td class="number">2</td><th scope="row"><a href="https://huggingface.co/amazon/chronos-3-base">Chronos-3 Base</a></th><td class="number">97,1</td><td class="number">3</td></tr>
+<tr><td class="number">3</td><th scope="row"><a href="https://huggingface.co/amazon/chronos-3-small">Chronos-3 Small</a></th><td class="number">95,6</td><td class="number">2</td></tr>
+<tr><td class="number">4</td><th scope="row"><a href="https://huggingface.co/yhatlabs/ChakraTS">ChakraTS</a></th><td class="number">95,1</td><td class="number">2</td></tr>
+<tr><td class="number">5</td><th scope="row"><a href="https://www.flashmind.com/en/models/pdm">PDM-Nano</a></th><td class="number">93,4</td><td class="number">2</td></tr></tbody></table></div>
+<div class="table-scroll"><table><caption><a class="heading-link" href="leaderboard.html#anomaly_detection">Anomaly detection <span aria-hidden="true">→</span></a></caption><thead><tr><th scope="col" class="number">Rank</th><th scope="col">Model</th><th scope="col" class="number">Score</th><th scope="col" class="number">Sources</th></tr></thead>
+<tbody><tr><td class="number">1</td><th scope="row"><a href="https://huggingface.co/c3aiia3c/CHARM">CHARM</a></th><td class="number">100,0</td><td class="number">1</td></tr>
+<tr><td class="number">1</td><th scope="row"><a href="https://huggingface.co/Gruzver/Kabosu-0.6M">Kabosu-0.6M</a></th><td class="number">100,0</td><td class="number">1</td></tr>
+<tr><td class="number">3</td><th scope="row"><a href="https://huggingface.co/ContinuousIntelligence/ci-proto">ci-proto</a></th><td class="number">94,7</td><td class="number">1</td></tr>
+<tr><td class="number">4</td><th scope="row"><a href="https://huggingface.co/Forgis/saturn-10m">Saturn-10M</a></th><td class="number">89,5</td><td class="number">1</td></tr>
+<tr><td class="number">5</td><th scope="row"><a href="https://huggingface.co/thu-sail-lab/Anlu">Anlu</a></th><td class="number">88,9</td><td class="number">1</td></tr></tbody></table></div>
+<div class="table-scroll"><table><caption><a class="heading-link" href="leaderboard.html#classification">Classification <span aria-hidden="true">→</span></a></caption><thead><tr><th scope="col" class="number">Rank</th><th scope="col">Model</th><th scope="col" class="number">Score</th><th scope="col" class="number">Sources</th></tr></thead>
+<tbody><tr><td class="number">1</td><th scope="row"><a href="https://huggingface.co/JTF2000/ChorusTIC">ChorusTIC</a></th><td class="number">100,0</td><td class="number">1</td></tr>
+<tr><td class="number">1</td><th scope="row"><a href="https://huggingface.co/ContinuousIntelligence/ci-proto">ci-proto</a></th><td class="number">100,0</td><td class="number">1</td></tr>
+<tr><td class="number">3</td><th scope="row"><a href="https://huggingface.co/Forgis/saturn-20m">Saturn-20M</a></th><td class="number">94,7</td><td class="number">1</td></tr>
+<tr><td class="number">4</td><th scope="row"><a href="https://huggingface.co/Gruzver/Kabosu-0.6M">Kabosu-0.6M</a></th><td class="number">89,5</td><td class="number">1</td></tr>
+<tr><td class="number">5</td><th scope="row"><a href="https://huggingface.co/Forgis/saturn-10m">Saturn-10M</a></th><td class="number">84,2</td><td class="number">1</td></tr></tbody></table></div>
+<!-- /prerender:leaderboard --></div>
+        <p class="more"><a href="leaderboard.html">Full leaderboard &rarr;</a></p>
+      </section>
+
+      <section class="panel is-quiet" aria-labelledby="what-heading">
+        <h2 id="what-heading">What is a time series foundation model?</h2>
+          <div class="panel-body">
+        <p>
+          A time series is a sequence of values recorded over time, such as hourly electricity use or
+          daily sales. A time series foundation model (TSFM) is trained once on a large collection of
+          time series from many fields, and then applied to series it has not seen before.
+        </p>
+        <p>
+          The idea follows large language models. Some TSFMs work on new data without any extra
+          training, which is called zero-shot use. They can also be adapted to one task with some data
+          from it, which is called fine-tuning. How well this works depends on the model and on the
+          data, so public leaderboards test them.
+        </p>
+          </div>
+      </section>
+
+      <div class="home-columns">
+        <section class="panel is-quiet" aria-labelledby="tasks-heading">
+          <h2 id="tasks-heading">What they do</h2>
+          <div class="panel-body">
+          <ul class="info-list">
+            <li><a href="leaderboard.html#forecasting">Forecasting</a>: predicting future values of a series from its past, such as tomorrow's temperature.</li>
+            <li><a href="leaderboard.html#anomaly_detection">Anomaly detection</a>: finding points or periods that do not fit the usual pattern, such as an irregular heartbeat.</li>
+            <li><a href="leaderboard.html#classification">Classification</a>: assigning a whole series to one of a set of categories, such as types of heart recording.</li>
+          </ul>
+          <p>Some models also do other tasks, such as imputation: filling in missing values.</p>
+          </div>
+        </section>
+
+        <section class="panel is-quiet" aria-labelledby="applications-heading">
+          <h2 id="applications-heading">Where they apply</h2>
+          <div class="panel-body">
+          <p>The data used to train and test these models comes from fields such as:</p>
+          <ul class="info-list">
+            <li>Energy: electricity use.</li>
+            <li>Sales: demand for products.</li>
+            <li>Weather and nature: temperature, rain, wind, river flow.</li>
+            <li>Transport: road traffic.</li>
+            <li>Healthcare: heart and brain recordings (ECG, EEG).</li>
+            <li>Economics and finance: exchange rates.</li>
+            <li>Web and cloud systems: web traffic, server metrics.</li>
+          </ul>
+          </div>
+        </section>
+      </div>
+      <p class="section-note home-sources">
+        Sources: <a href="https://arxiv.org/abs/2310.10688">TimesFM</a>,
+        <a href="https://arxiv.org/abs/2403.07815">Chronos</a>,
+        <a href="https://arxiv.org/abs/2402.03885">MOMENT</a>,
+        <a href="https://arxiv.org/abs/2410.10393">GIFT-Eval</a> and
+        <a href="https://arxiv.org/abs/2505.14766">BOOM</a> papers. For more, see this
+        <a href="https://arxiv.org/abs/2403.14735">survey of foundation models for time series</a>.
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <p><!-- prerender:updated -->Last updated <time datetime="2026-12-29">2026-12-29</time>.<!-- /prerender:updated --> Maintained by <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
+      <p>Scores come from public leaderboards, credited on the <a href="leaderboard.html#sources-heading">leaderboard page</a>.</p>
+    </footer>
+  </body>
+</html>

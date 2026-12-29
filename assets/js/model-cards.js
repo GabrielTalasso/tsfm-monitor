@@ -20,12 +20,12 @@
     const name = model.url ? el("a", { href: model.url }, model.name) : model.name;
     const footer = [
       model.links && model.links.paper
-        ? el("li", {}, el("a", { href: model.links.paper, "aria-label": `Paper for ${model.name}` }, "Paper"))
+        ? el("li", {}, el("a", { href: model.links.paper, "aria-label": t("Paper for {name}", { name: model.name }) }, t("Paper")))
         : "",
       el(
         "li",
         { class: onLeaderboard ? "" : "muted" },
-        onLeaderboard ? el("a", { href: "leaderboard.html" }, "On the leaderboard") : "Not on the leaderboard"
+        onLeaderboard ? el("a", { href: "leaderboard.html" }, t("On the leaderboard")) : t("Not on the leaderboard")
       ),
     ];
     return el(
@@ -33,8 +33,8 @@
       { class: onLeaderboard ? "model-card" : "model-card is-unlisted" },
       el("p", { class: "model-card-meta" }, el("time", { datetime: model.date }, model.date)),
       el("h3", { class: "model-card-name", title: model.name }, name),
-      el("p", { class: "model-card-org" }, model.organization || "Organization not stated"),
-      el("p", { class: "model-card-purpose" }, model.purpose),
+      el("p", { class: "model-card-org" }, model.organization || t("Organization not stated")),
+      el("p", { class: "model-card-purpose" }, t(model.purpose)),
       el("ul", { class: "model-card-links" }, ...footer)
     );
   });
@@ -48,7 +48,7 @@
     cards.forEach((card, index) => (card.hidden = !expanded && index >= LIMIT));
     more.hidden = cards.length <= LIMIT;
     more.setAttribute("aria-expanded", String(expanded));
-    more.textContent = expanded ? `Show the first ${LIMIT}` : `Show all ${cards.length} models`;
+    more.textContent = expanded ? t("Show the first {n}", { n: LIMIT }) : t("Show all {n} models", { n: cards.length });
   }
   more.addEventListener("click", () => {
     expanded = !expanded;

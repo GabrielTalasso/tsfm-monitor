@@ -1,5 +1,19 @@
 // Helpers shared by the pages.
 
+// The text in the page's language. The English text is the key; the pages in
+// other languages load data/i18n/<language>.js first. A text without a
+// translation stays in English. "{name}" is replaced by values.name.
+// Call it with a literal, so that pipeline/prerender.py finds the text.
+function t(text, values = {}) {
+  const translated = (window.TRANSLATIONS || {})[text] || text;
+  return translated.replace(/\{(\w+)\}/g, (mark, name) => (name in values ? values[name] : mark));
+}
+
+// A score with one decimal place: a point in English, a comma in the other languages.
+function formatScore(value) {
+  return value.toFixed(1).replace(".", document.documentElement.lang === "en" ? "." : ",");
+}
+
 // Creates an element. Children can be nodes or strings; strings are never
 // parsed as HTML.
 function el(tag, attributes, ...children) {

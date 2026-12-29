@@ -52,7 +52,8 @@
     button.type = "button";
     button.id = "theme-toggle";
     button.className = "theme-toggle";
-    button.append(mark, " Dark mode");
+    // Pages in other languages load data/i18n/<language>.js; not every page loads common.js.
+    button.append(mark, ` ${(window.TRANSLATIONS || {})["Dark mode"] || "Dark mode"}`);
     button.addEventListener("click", () => {
       choice = current() === "dark" ? "light" : "dark";
       try {

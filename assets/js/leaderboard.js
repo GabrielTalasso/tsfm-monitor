@@ -14,10 +14,11 @@
 
   const OVERALL = {
     id: "overall",
-    name: "Overall",
+    name: t("Overall"),
     description: "", // The task views define their task; Overall needs no line.
   };
-  const views = [OVERALL, ...data.tasks];
+  const tasks = data.tasks.map((task) => ({ ...task, name: t(task.name), description: t(task.description) }));
+  const views = [OVERALL, ...tasks];
 
   let view = OVERALL;
   let columns = [];
@@ -58,24 +59,24 @@
       name,
       number: true,
       highestFirst: true,
-      format: (value) => value.toFixed(1),
-      missing: "No result",
+      format: formatScore,
+      missing: t("No result"),
     }));
-    const rank = { id: "rank", name: "Rank", number: true, missing: "Not ranked" };
-    const model = { id: "model", name: "Model" };
-    const organization = { id: "organization", name: "Organization" };
-    const sources = { id: "sources", name: "Sources", number: true, highestFirst: true, missing: "No result" };
+    const rank = { id: "rank", name: t("Rank"), number: true, missing: t("Not ranked") };
+    const model = { id: "model", name: t("Model") };
+    const organization = { id: "organization", name: t("Organization") };
+    const sources = { id: "sources", name: t("Sources"), number: true, highestFirst: true, missing: t("No result") };
     const openWeights = {
       id: "openWeights",
-      name: "Open weights",
+      name: t("Open weights"),
       center: true,
       highestFirst: true,
       // √ is the check mark of old computer fonts; the site font has no ✓.
       format: (value) =>
         value === 1
-          ? el("span", {}, el("span", { "aria-hidden": "true" }, "√"), el("span", { class: "visually-hidden" }, "Yes"))
-          : el("span", { class: "visually-hidden" }, "No"),
-      missing: "Not verified",
+          ? el("span", {}, el("span", { "aria-hidden": "true" }, "√"), el("span", { class: "visually-hidden" }, t("Yes")))
+          : el("span", { class: "visually-hidden" }, t("No")),
+      missing: t("Not verified"),
       missingMark: "?",
     };
     // On a small screen the organization goes last, so that scores show first.
@@ -156,7 +157,7 @@
     table.tBodies[0].replaceChildren(...(limited ? sortedRows.slice(0, ROW_LIMIT) : sortedRows));
     moreButton.hidden = sortedRows.length <= ROW_LIMIT;
     moreButton.setAttribute("aria-expanded", String(!limited));
-    moreButton.textContent = limited ? `Show all ${sortedRows.length} models` : `Show the first ${ROW_LIMIT}`;
+    moreButton.textContent = limited ? t("Show all {n} models", { n: sortedRows.length }) : t("Show the first {n}", { n: ROW_LIMIT });
   }
 
   moreButton.addEventListener("click", () => {
@@ -179,7 +180,7 @@
   }
 
   function renderSources() {
-    const taskNames = new Map(data.tasks.map((task) => [task.id, task.name]));
+    const taskNames = new Map(tasks.map((task) => [task.id, task.name]));
     const sourceRows = data.sources.map((source) =>
       el(
         "tr",
@@ -187,7 +188,7 @@
         el("th", { scope: "row" }, el("a", { href: source.url }, source.name)),
         el("td", { class: "wrap" }, source.maintainer),
         el("td", {}, source.tasks.map((id) => taskNames.get(id)).join(", ")),
-        el("td", {}, source.retrieved === null ? missing("Unknown") : source.retrieved)
+        el("td", {}, source.retrieved === null ? missing(t("Unknown")) : source.retrieved)
       )
     );
     document.getElementById("sources").tBodies[0].replaceChildren(...sourceRows);

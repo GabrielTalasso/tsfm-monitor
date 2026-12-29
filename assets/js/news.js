@@ -6,7 +6,7 @@
 // words, so the icon is never the only way to tell types apart.
 const NEWS_TYPES = {
   model: {
-    label: "Model",
+    label: t("Model"),
     // A chip with pins.
     pixels: [
       "...#.#.#...",
@@ -23,7 +23,7 @@ const NEWS_TYPES = {
     ],
   },
   paper: {
-    label: "Paper",
+    label: t("Paper"),
     // A page with a folded corner and lines of text.
     pixels: [
       ".######....",
@@ -40,7 +40,7 @@ const NEWS_TYPES = {
     ],
   },
   benchmark: {
-    label: "Benchmark",
+    label: t("Benchmark"),
     // Bars of different heights on a baseline.
     pixels: [
       "...........",
@@ -57,7 +57,7 @@ const NEWS_TYPES = {
     ],
   },
   dataset: {
-    label: "Dataset",
+    label: t("Dataset"),
     // Stacked disks, the usual sign for stored data.
     pixels: [
       "..#######..",
@@ -74,7 +74,7 @@ const NEWS_TYPES = {
     ],
   },
   leaderboard: {
-    label: "Leaderboard",
+    label: t("Leaderboard"),
     // A trophy.
     pixels: [
       ".#########.",
@@ -137,12 +137,12 @@ function pixelIcon(pixels) {
       ),
       // The link covers the whole box (see .news-card a::after in style.css).
       // The title fits one line; the full title shows on hover.
-      el("h3", { class: "news-title" }, el("a", { href: item.url, title: item.title }, item.title)),
-      el("p", { class: "news-description" }, item.description)
+      el("h3", { class: "news-title" }, el("a", { href: item.url, title: t(item.title) }, t(item.title))),
+      el("p", { class: "news-description" }, t(item.description))
     );
   });
 
   const list = document.getElementById("news-list");
   list.replaceChildren(...cards);
-  if (!cards.length) list.replaceWith(el("p", {}, "No news yet."));
+  if (!cards.length) list.replaceWith(el("p", {}, t("No news yet.")));
 })();

@@ -12,7 +12,7 @@
   const data = window.TIMELINE_DATA;
   if (!root || !data) return;
   if (data.models.length === 0) {
-    root.replaceChildren(el("p", {}, "No models yet."));
+    root.replaceChildren(el("p", {}, t("No models yet.")));
     return;
   }
 
@@ -24,13 +24,13 @@
   const DOT = 10; // Keep in step with .dot in timeline.css.
   const PICK_PX = 28; // The pointer picks the nearest dot within this distance.
   const NARROW = 700; // Below this width, months are single letters.
-  const PERIODS = [["All", 0], ["Last 12 months", 12], ["Last 3 months", 3]]; // Months shown; 0 is all.
+  const PERIODS = [[t("All"), 0], [t("Last 12 months"), 12], [t("Last 3 months"), 3]]; // Months shown; 0 is all.
   // Names: a name may be up to NAME_STEPS x NAME_STEP px away from its dot.
   const NAME_STEP = 7;
   const NAME_STEPS = 24;
 
   const DAY = 86400000;
-  const MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const MONTH_NAMES = t("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec").split(" ");
   const time = (iso) => Date.parse(iso + "T00:00:00Z");
   const monthLabel = (key) => `${MONTH_NAMES[Number(key.slice(5, 7)) - 1]} ${key.slice(0, 4)}`;
   const listed = (model) => model.on_leaderboard !== false;
@@ -48,7 +48,7 @@
   const forecast =
     window.FORECAST_DATA && window.FORECAST_DATA.history_end === lastMonth ? window.FORECAST_DATA.months : [];
   const forecastText = (month) =>
-    `${monthLabel(month.month)}, Chronos-3 forecast: ${month.median} (${month.low}-${month.high})`;
+    t("{month}, Chronos-3 forecast: {median} ({low}-{high})", { ...month, month: monthLabel(month.month) });
 
   // The selection, shared by the dots and the months. Pointing at a model shows
   // it; a click keeps it, so the pointer can reach the links; a second click or
@@ -92,26 +92,26 @@
         "p",
         { class: "muted" },
         el("time", { datetime: model.date }, model.date),
-        ` · ${model.organization || "Organization not stated"}`
+        ` · ${model.organization || t("Organization not stated")}`
       ),
-      el("p", {}, model.purpose),
+      el("p", {}, t(model.purpose)),
       el(
         "ul",
         { class: "details-links" },
         model.url
-          ? el("li", {}, el("a", { href: model.url, "aria-label": `Official page for ${model.name}` }, "Official page"))
-          : el("li", {}, "Official page: ", missing("Not available")),
+          ? el("li", {}, el("a", { href: model.url, "aria-label": t("Official page for {name}", { name: model.name }) }, t("Official page")))
+          : el("li", {}, `${t("Official page")}: `, missing(t("Not available"))),
         paper
-          ? el("li", {}, el("a", { href: paper, "aria-label": `Paper for ${model.name}` }, "Paper"))
-          : el("li", {}, "Paper: ", missing("Not available")),
+          ? el("li", {}, el("a", { href: paper, "aria-label": t("Paper for {name}", { name: model.name }) }, t("Paper")))
+          : el("li", {}, `${t("Paper")}: `, missing(t("Not available"))),
         listed(model)
-          ? el("li", {}, el("a", { href: "leaderboard.html" }, "On the leaderboard"))
-          : el("li", { class: "muted" }, "Not on the leaderboard")
+          ? el("li", {}, el("a", { href: "leaderboard.html" }, t("On the leaderboard")))
+          : el("li", { class: "muted" }, t("Not on the leaderboard"))
       ),
       el(
         "p",
         { class: "muted" },
-        kept ? "[x] Kept here. Choose it again to release it." : "[ ] Click a model to keep it here."
+        kept ? `[x] ${t("Kept here. Choose it again to release it.")}` : `[ ] ${t("Click a model to keep it here.")}`
       )
     );
   }
@@ -165,12 +165,12 @@
   // The chart.
   function dotChart() {
     const back = el("div", { "aria-hidden": "true" }); // Lines, dates and the curve.
-    const plot = el("div", { class: "dots", role: "group", "aria-label": "Models by release date, oldest first", style: `height:${HEIGHT}px` }, back);
+    const plot = el("div", { class: "dots", role: "group", "aria-label": t("Models by release date, oldest first"), style: `height:${HEIGHT}px` }, back);
     const items = models.map((model, index) => {
       const button = el("button", {
         type: "button",
         class: listed(model) ? "dot is-listed" : "dot",
-        "aria-label": `${model.name}, released ${model.date}, model number ${index + 1}${listed(model) ? "" : ", not on the leaderboard"}`,
+        "aria-label": t("{name}, released {date}, model number {n}", { name: model.name, date: model.date, n: index + 1 }) + (listed(model) ? "" : `, ${t("not on the leaderboard")}`),
       });
       const label = el("span", { class: "dot-label", "aria-hidden": "true" }, model.name);
       plot.append(wire(button, model, 0), label);
@@ -259,7 +259,7 @@
           back.append(el("span", { class: "dot-forecast", style: `left:${left}px;top:${top}px`, title: forecastText(ahead[i]) }));
           taken.push(around(left, top));
         });
-        const note = el("span", { class: "dots-note", style: `right:${RIGHT}px` }, "The Prediction of Chronos-3!");
+        const note = el("span", { class: "dots-note", style: `right:${RIGHT}px` }, t("The Prediction of Chronos-3!"));
         back.append(note);
         taken.push([width - RIGHT - note.offsetWidth - 4, 0, width, 18]);
       }
@@ -354,7 +354,7 @@
       if (sets[0].get(model).hidden) setPeriod(0);
     });
 
-    const periods = el("div", { class: "view-switch", role: "group", "aria-label": "Period" }, ...periodButtons);
+    const periods = el("div", { class: "view-switch", role: "group", "aria-label": t("Period") }, ...periodButtons);
     if (forecast.length) plot.append(el("p", { class: "visually-hidden" }, forecast.map(forecastText).join("; ") + "."));
     return { periods, plot, layout };
   }
@@ -385,7 +385,7 @@
               "button",
               { type: "button", title: model.name, class: listed(model) ? "month-model" : "month-model is-unlisted" },
               model.name,
-              listed(model) ? "" : el("span", { class: "visually-hidden" }, ", not on the leaderboard")
+              listed(model) ? "" : el("span", { class: "visually-hidden" }, `, ${t("not on the leaderboard")}`)
             ),
             model,
             1
@@ -393,7 +393,7 @@
         )
       )
     );
-    const scroller = el("div", { class: "months-scroll" }, el("ol", { class: "months", "aria-label": "Models by month" }, ...columns));
+    const scroller = el("div", { class: "months-scroll" }, el("ol", { class: "months", "aria-label": t("Models by month") }, ...columns));
     // Bring the month of a dot into view. Not for the months' own buttons:
     // the columns must not move under the pointer.
     onSelect.push((model, from) => {
@@ -411,15 +411,15 @@
   const legend = el(
     "p",
     { class: "timeline-legend" },
-    el("span", {}, el("span", { class: "legend-dot is-listed", "aria-hidden": "true" }), "on the leaderboard"),
-    el("span", {}, el("span", { class: "legend-dot", "aria-hidden": "true" }), "not on the leaderboard"),
-    el("span", {}, "One dot = one model.")
+    el("span", {}, el("span", { class: "legend-dot is-listed", "aria-hidden": "true" }), t("on the leaderboard")),
+    el("span", {}, el("span", { class: "legend-dot", "aria-hidden": "true" }), t("not on the leaderboard")),
+    el("span", {}, t("One dot = one model."))
   );
   const box = (id, title, ...content) =>
     el("section", { class: "panel", "aria-labelledby": id }, el("h2", { id }, title), ...content);
   root.replaceChildren(
-    box("curve-heading", "Models released, cumulative", el("div", { class: "timeline-head" }, legend, chart.periods), chart.plot, details),
-    box("months-heading", "Models by month", months.scroller)
+    box("curve-heading", t("Models released, cumulative"), el("div", { class: "timeline-head" }, legend, chart.periods), chart.plot, details),
+    box("months-heading", t("Models by month"), months.scroller)
   );
   select(newest);
 

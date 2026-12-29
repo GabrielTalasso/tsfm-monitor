@@ -18,7 +18,8 @@ python3 -m pipeline.prerender    # data/*.js -> the HTML pages, robots.txt, site
 - Downloads are cached in `cache/<date>/` and are not part of the repository. `--refresh` downloads again. `--only gift-eval,time` runs some sources and keeps the rows of the others; `--task classification` runs one task.
 - TIME downloads about 5,500 small files. When Hugging Face rate-limits the requests, the run waits and resumes from the cache.
 
-- `prerender` writes the lists and tables into the HTML pages, because most AI crawlers do not run JavaScript. Run it last, after every change to `data/leaderboard.js`, `data/timeline.js` or `data/news.js`, and after changing the version tags. It replaces only the text between the `prerender` markers. Its markup repeats what the page scripts draw: when one changes, change the other.
+- `prerender` writes the lists and tables into the HTML pages, because most AI crawlers do not run JavaScript. Run it last, after every change to `data/leaderboard.js`, `data/timeline.js`, `data/news.js` or `data/i18n/*.js`, and after changing the version tags. It replaces only the text between the `prerender` markers. Its markup repeats what the page scripts draw: when one changes, change the other.
+- Languages: the English pages are in the repository root, Portuguese in `pt/` and Spanish in `es/`. The text of each page is written by hand in each folder. Texts from the data and the page scripts are translated in `data/i18n/<language>.js`, keyed by the English text. `prerender` lists the texts that have no translation; they show in English until one is added. `python3 -m pipeline.prerender pt` writes one language only.
 - `SITE_URL` in `pipeline/prerender.py` is the public address. If it is empty, the pages have no canonical address and `sitemap.xml` is not written.
 
 ## Files

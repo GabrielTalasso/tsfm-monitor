@@ -118,6 +118,7 @@ h3 {
 /* Departure Mono at text size: the site name, the menu, tabs and highlights. */
 .site-name,
 .site-nav,
+.lang-nav,
 .theme-toggle,
 .view-switch button,
 .news-title {
@@ -239,7 +240,13 @@ button {
   gap: var(--space-s) var(--space-l);
 }
 
-.site-nav a:not(:hover, [aria-current]) {
+.lang-nav {
+  display: flex;
+  gap: var(--space-s);
+}
+
+.site-nav a:not(:hover, [aria-current]),
+.lang-nav a:not(:hover, [aria-current]) {
   color: inherit;
   text-decoration: none;
 }

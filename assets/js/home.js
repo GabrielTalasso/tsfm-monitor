@@ -30,7 +30,7 @@
   }
 
   // Overall first, as on the leaderboard page (maintainer request, 2026-12-23).
-  const views = [{ id: "overall", name: "Overall" }, ...leaderboard.tasks];
+  const views = [{ id: "overall", name: t("Overall") }, ...leaderboard.tasks];
   const tables = views.map((task) => {
     const rows = topModels(task.id).map((row) =>
       el(
@@ -38,17 +38,17 @@
         {},
         el("td", { class: "number" }, String(row.rank)),
         el("th", { scope: "row" }, modelName(row.model)),
-        el("td", { class: "number" }, row.score.toFixed(1)),
+        el("td", { class: "number" }, formatScore(row.score)),
         el("td", { class: "number" }, String(row.sources))
       )
     );
     const head = el(
       "tr",
       {},
-      el("th", { scope: "col", class: "number" }, "Rank"),
-      el("th", { scope: "col" }, "Model"),
-      el("th", { scope: "col", class: "number" }, "Score"),
-      el("th", { scope: "col", class: "number" }, "Sources")
+      el("th", { scope: "col", class: "number" }, t("Rank")),
+      el("th", { scope: "col" }, t("Model")),
+      el("th", { scope: "col", class: "number" }, t("Score")),
+      el("th", { scope: "col", class: "number" }, t("Sources"))
     );
     return el(
       "div",
@@ -60,10 +60,10 @@
         el(
           "caption",
           {},
-          el("a", { class: "heading-link", href: `leaderboard.html#${task.id}` }, task.name, " ", el("span", { "aria-hidden": "true" }, "→"))
+          el("a", { class: "heading-link", href: `leaderboard.html#${task.id}` }, t(task.name), " ", el("span", { "aria-hidden": "true" }, "→"))
         ),
         el("thead", {}, head),
-        rows.length ? el("tbody", {}, ...rows) : el("tbody", {}, el("tr", {}, el("td", { colspan: "4" }, "No ranked models yet.")))
+        rows.length ? el("tbody", {}, ...rows) : el("tbody", {}, el("tr", {}, el("td", { colspan: "4" }, t("No ranked models yet."))))
       )
     );
   });
@@ -82,9 +82,9 @@
         { class: "release-meta" },
         el("time", { datetime: model.date }, model.date),
         model.organization ? ` · ${model.organization}` : "",
-        model.on_leaderboard === false ? " · not on the leaderboard" : ""
+        model.on_leaderboard === false ? ` · ${t("not on the leaderboard")}` : ""
       ),
-      el("p", {}, model.purpose)
+      el("p", {}, t(model.purpose))
     )
   );
   document.getElementById("timeline-preview").replaceChildren(...items);

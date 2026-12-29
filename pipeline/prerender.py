@@ -1,7 +1,9 @@
 """Write the site's data into the HTML pages, so that it can be read without JavaScript.
 
 Run from the repository root:  python3 -m pipeline.prerender
-Run it after every change to data/leaderboard.js, data/timeline.js or data/news.js.
+Run it after every change to data/leaderboard.js, data/timeline.js, data/news.js or
+data/i18n/*.js. With a language code (python3 -m pipeline.prerender pt), it writes only
+the pages of that language, and not robots.txt or sitemap.xml.
 
 Most AI crawlers (ChatGPT, Claude, Perplexity) do not run JavaScript, so they only see
 what is in the HTML file. This script fills the parts of each page between
@@ -9,16 +11,25 @@ what is in the HTML file. This script fills the parts of each page between
 page's JavaScript draws. In a browser, the JavaScript then replaces it. Keep the markup
 here in step with assets/js/home.js, leaderboard.js, model-cards.js and news.js.
 
-It also writes the search and sharing tags in each <head>, robots.txt and, once
+The English pages are in the repository root and the others in one folder per language
+(pt/, es/). Texts that come from the data or the scripts are translated by
+data/i18n/<language>.js, whose keys are the English texts. A text without a translation
+stays in English, and this script lists it.
+
+It also writes the language links in each header, the search and sharing tags in each <head>, robots.txt and, once
 SITE_URL is set, sitemap.xml. Do not edit the text between the markers by hand.
 """
 from __future__ import annotations
 
 import json
 import re
+import sys
 from html import escape, unescape
 
 from .common import DATA, ROOT
+
+# Folder of each language's pages -> language tag and name. English is in the root.
+LANGUAGES = {"en": ("en", "English"), "pt": ("pt-BR", "Português"), "es": ("es", "Español")}
 
 # The public address of the site (GitHub Pages, set on 2026-12-29).
 # If it is empty, the pages get no canonical address and there is no sitemap.
@@ -40,6 +51,33 @@ LEADERBOARD_ROWS = 15
 TIMELINE_CARDS = 10
 NEWS_LABELS = {"model": "Model", "paper": "Paper", "benchmark": "Benchmark", "dataset": "Dataset",
                "leaderboard": "Leaderboard"}
+
+# The language being written, its translations and the texts that have none. Set by main().
+language = "en"
+translations: dict[str, str] = {}
+untranslated: dict[str, None] = {}
+
+
+def t(text: str, **values: object) -> str:
+    """The text in the language being written, as t() in assets/js/common.js."""
+    if language != "en" and not translations.get(text):
+        untranslated[text] = None
+    text = translations.get(text) or text
+    for name, value in values.items():
+        text = text.replace(f"{{{name}}}", str(value))
+    return text
+
+
+def script_texts() -> list[str]:
+    """Every literal text that the page scripts pass to t(), and the theme button."""
+    texts = ["Dark mode"]
+    for path in sorted((ROOT / "assets" / "js").glob("*.js")):
+        texts += [json.loads(s) for s in re.findall(r'\bt\(("(?:[^"\\]|\\.)*")', path.read_text())]
+    return texts
+
+
+def format_score(value: float) -> str:
+    return f"{value:.1f}".replace(".", "." if language == "en" else ",")
 
 
 def load(name: str) -> dict:
@@ -103,7 +141,7 @@ def home_timeline(timeline: dict) -> str:
     for m in newest_first(timeline["models"]):
         organization = f' · {escape(m["organization"])}' if m["organization"] else ""
         items.append(f'<li>{link(m["url"], m["name"])} ({time_tag(m["date"])}{organization}): '
-                     f'{escape(m["purpose"])}</li>')
+                     f'{escape(t(m["purpose"]))}</li>')
     return '<ul class="static-only">\n' + "\n".join(items) + "\n</ul>"
 
 
@@ -111,10 +149,10 @@ def home_releases(timeline: dict) -> str:
     items = []
     for m in newest_first(timeline["models"])[:HOME_RELEASES]:
         organization = f' · {escape(m["organization"])}' if m["organization"] else ""
-        unlisted = " · not on the leaderboard" if m["on_leaderboard"] is False else ""
+        unlisted = f" · {escape(t('not on the leaderboard'))}" if m["on_leaderboard"] is False else ""
         items.append(f'<li><p class="release-name">{link(m["url"], m["name"])}</p>'
                      f'<p class="release-meta">{time_tag(m["date"])}{organization}{unlisted}</p>'
-                     f'<p>{escape(m["purpose"])}</p></li>')
+                     f'<p>{escape(t(m["purpose"]))}</p></li>')
     return "\n".join(items)
 
 
@@ -125,14 +163,14 @@ def home_leaderboard(board: dict) -> str:
         top = sorted(((r, m) for r, m in ranked if r is not None and r <= HOME_PER_TASK),
                      key=lambda x: (x[0], name_key(x[1]["name"])))
         rows = [f'<tr><td class="number">{r}</td><th scope="row">{link(m["url"], m["name"])}</th>'
-                f'<td class="number">{m["scores"][view["id"]]:.1f}</td>'
+                f'<td class="number">{format_score(m["scores"][view["id"]])}</td>'
                 f'<td class="number">{source_count(m, view["id"])}</td></tr>' for r, m in top]
         tables.append(
             f'<div class="table-scroll"><table><caption><a class="heading-link" href="leaderboard.html#{view["id"]}">'
-            f'{view["name"]} <span aria-hidden="true">→</span></a></caption>'
-            '<thead><tr><th scope="col" class="number">Rank</th><th scope="col">Model</th>'
-            '<th scope="col" class="number">Score</th><th scope="col" class="number">Sources</th></tr></thead>\n<tbody>'
-            + ("\n".join(rows) or '<tr><td colspan="4">No ranked models yet.</td></tr>')
+            f'{escape(t(view["name"]))} <span aria-hidden="true">→</span></a></caption>'
+            f'<thead><tr><th scope="col" class="number">{t("Rank")}</th><th scope="col">{t("Model")}</th>'
+            f'<th scope="col" class="number">{t("Score")}</th><th scope="col" class="number">{t("Sources")}</th></tr></thead>\n<tbody>'
+            + ("\n".join(rows) or f'<tr><td colspan="4">{t("No ranked models yet.")}</td></tr>')
             + "</tbody></table></div>")
     return "\n".join(tables)
 
@@ -146,15 +184,16 @@ def timeline_cards(timeline: dict) -> str:
         listed = m["on_leaderboard"] is not False
         classes = "model-card" + ("" if listed else " is-unlisted") + (" static-extra" if i >= TIMELINE_CARDS else "")
         name = escape(m["name"])
-        paper = (f'<li>{link(m["links"]["paper"], "Paper", f""" aria-label="Paper for {name}" """.rstrip())}</li>'
+        label = escape(t("Paper for {name}", name=m["name"]))
+        paper = (f'<li>{link(m["links"]["paper"], t("Paper"), f""" aria-label="{label}" """.rstrip())}</li>'
                  if m["links"].get("paper") else "")
-        where = ('<li class=""><a href="leaderboard.html">On the leaderboard</a></li>' if listed
-                 else '<li class="muted">Not on the leaderboard</li>')
+        where = (f'<li class=""><a href="leaderboard.html">{t("On the leaderboard")}</a></li>' if listed
+                 else f'<li class="muted">{t("Not on the leaderboard")}</li>')
         cards.append(
             f'<li class="{classes}"><p class="model-card-meta">{time_tag(m["date"])}</p>'
             f'<h3 class="model-card-name" title="{name}">{link(m["url"], m["name"])}</h3>'
-            f'<p class="model-card-org">{escape(m["organization"] or "Organization not stated")}</p>'
-            f'<p class="model-card-purpose">{escape(m["purpose"])}</p>'
+            f'<p class="model-card-org">{escape(m["organization"] or t("Organization not stated"))}</p>'
+            f'<p class="model-card-purpose">{escape(t(m["purpose"]))}</p>'
             f'<ul class="model-card-links">{paper}{where}</ul></li>')
     return "\n".join(cards)
 
@@ -162,17 +201,21 @@ def timeline_cards(timeline: dict) -> str:
 # Leaderboard page: the Overall view, which also holds every task score, then the full
 # ranking of each task. Browsers with JavaScript show the task views instead of the latter.
 
-WEIGHTS = {True: '<span><span aria-hidden="true">√</span><span class="visually-hidden">Yes</span></span>',
-           False: '<span class="visually-hidden">No</span>', None: missing("Not verified", "?")}
+def weights(value: bool | None) -> str:
+    if value is None:
+        return missing(t("Not verified"), "?")
+    if value:
+        return f'<span><span aria-hidden="true">√</span><span class="visually-hidden">{t("Yes")}</span></span>'
+    return f'<span class="visually-hidden">{t("No")}</span>'
 
 
 def leaderboard_table(board: dict) -> str:
-    views = [("overall", "Overall"), *((t["id"], t["name"]) for t in board["tasks"])]
-    head = ('<th scope="col" class="number" aria-sort="ascending"><span aria-hidden="true">▲&nbsp;</span>Rank</th>'
-            '<th scope="col" class="sticky">Model<span aria-hidden="true">&nbsp;&nbsp;</span></th>'
-            '<th scope="col">Organization<span aria-hidden="true">&nbsp;&nbsp;</span></th>'
-            '<th scope="col" class="center">Open weights<span aria-hidden="true">&nbsp;&nbsp;</span></th>')
-    for name in [*(name for _, name in views), "Sources"]:
+    views = [("overall", t("Overall")), *((task["id"], t(task["name"])) for task in board["tasks"])]
+    head = (f'<th scope="col" class="number" aria-sort="ascending"><span aria-hidden="true">▲&nbsp;</span>{t("Rank")}</th>'
+            f'<th scope="col" class="sticky">{t("Model")}<span aria-hidden="true">&nbsp;&nbsp;</span></th>'
+            f'<th scope="col">{t("Organization")}<span aria-hidden="true">&nbsp;&nbsp;</span></th>'
+            f'<th scope="col" class="center">{t("Open weights")}<span aria-hidden="true">&nbsp;&nbsp;</span></th>')
+    for name in [*(name for _, name in views), t("Sources")]:
         head += f'<th scope="col" class="number"><span aria-hidden="true">&nbsp;&nbsp;</span>{name}</th>'
 
     ranked = [(rank_of(m, board["models"], "overall"), m) for m in board["models"]]
@@ -180,13 +223,13 @@ def leaderboard_table(board: dict) -> str:
     rows = []
     for i, (rank, m) in enumerate(ranked):
         scores = "".join(
-            f'<td class="number">{missing("No result") if m["scores"][v] is None else format(m["scores"][v], ".1f")}</td>'
+            f'<td class="number">{missing(t("No result")) if m["scores"][v] is None else format_score(m["scores"][v])}</td>'
             for v, _ in views)
         rows.append(
             f'<tr{" class=" + chr(34) + "static-extra" + chr(34) if i >= LEADERBOARD_ROWS else ""}>'
-            f'<td class="number">{rank or missing("Not ranked")}</td>'
+            f'<td class="number">{rank or missing(t("Not ranked"))}</td>'
             f'<th scope="row" class="sticky">{link(m["url"], m["name"])}</th><td>{escape(m["organization"])}</td>'
-            f'<td class="center">{WEIGHTS[m["open_weights"]]}</td>{scores}'
+            f'<td class="center">{weights(m["open_weights"])}</td>{scores}'
             f'<td class="number">{source_count(m, "overall")}</td></tr>')
     return f"<thead><tr>{head}</tr></thead>\n<tbody>\n" + "\n".join(rows) + "\n</tbody>"
 
@@ -200,24 +243,24 @@ def leaderboard_tasks(board: dict) -> str:
         ranked.sort(key=lambda x: (x[0], name_key(x[1]["name"])))
         rows = "\n".join(
             f'<tr><td class="number">{rank}</td><th scope="row">{link(m["url"], m["name"])}</th>'
-            f'<td>{escape(m["organization"])}</td><td class="center">{WEIGHTS[m["open_weights"]]}</td>'
-            f'<td class="number">{m["scores"][view]:.1f}</td><td class="number">{source_count(m, view)}</td></tr>'
+            f'<td>{escape(m["organization"])}</td><td class="center">{weights(m["open_weights"])}</td>'
+            f'<td class="number">{format_score(m["scores"][view])}</td><td class="number">{source_count(m, view)}</td></tr>'
             for rank, m in ranked)
         sections.append(
             f'<section id="{view}" class="panel is-wide static-only" aria-labelledby="{view}-heading">\n'
-            f'<h2 id="{view}-heading">{escape(task["name"])} ranking</h2>\n<div class="panel-body">\n'
-            f'<p>{escape(task["description"])}</p>\n<div class="table-scroll"><table aria-labelledby="{view}-heading">'
-            '<thead><tr><th scope="col" class="number">Rank</th><th scope="col">Model</th><th scope="col">Organization</th>'
-            f'<th scope="col" class="center">Open weights</th><th scope="col" class="number">{escape(task["name"])}</th>'
-            f'<th scope="col" class="number">Sources</th></tr></thead>\n<tbody>\n{rows}\n</tbody></table></div>\n</div>\n</section>')
+            f'<h2 id="{view}-heading">{escape(t("{task} ranking", task=t(task["name"])))}</h2>\n<div class="panel-body">\n'
+            f'<p>{escape(t(task["description"]))}</p>\n<div class="table-scroll"><table aria-labelledby="{view}-heading">'
+            f'<thead><tr><th scope="col" class="number">{t("Rank")}</th><th scope="col">{t("Model")}</th><th scope="col">{t("Organization")}</th>'
+            f'<th scope="col" class="center">{t("Open weights")}</th><th scope="col" class="number">{escape(t(task["name"]))}</th>'
+            f'<th scope="col" class="number">{t("Sources")}</th></tr></thead>\n<tbody>\n{rows}\n</tbody></table></div>\n</div>\n</section>')
     return "\n".join(sections)
 
 
 def leaderboard_sources(board: dict) -> str:
-    names = {t["id"]: t["name"] for t in board["tasks"]}
+    names = {task["id"]: t(task["name"]) for task in board["tasks"]}
     return "\n".join(
-        f'<tr><th scope="row">{link(s["url"], s["name"])}</th><td class="wrap">{escape(s["maintainer"])}</td><td>{", ".join(names[t] for t in s["tasks"])}</td>'
-        f'<td>{s["retrieved"] or missing("Unknown")}</td></tr>' for s in board["sources"])
+        f'<tr><th scope="row">{link(s["url"], s["name"])}</th><td class="wrap">{escape(s["maintainer"])}</td><td>{", ".join(names[task] for task in s["tasks"])}</td>'
+        f'<td>{s["retrieved"] or missing(t("Unknown"))}</td></tr>' for s in board["sources"])
 
 
 # News page
@@ -230,16 +273,30 @@ def news_cards(news: dict) -> str:
     return "\n".join(
         '<li class="news-card"><p class="news-meta">'
         '<svg class="news-icon" viewBox="0 0 11 11" aria-hidden="true" focusable="false"></svg>'
-        f'<span class="news-type">{NEWS_LABELS[i["type"]]}</span>{time_tag(i["date"])}</p>'
-        f'<h3 class="news-title">{link(i["url"], i["title"], f""" title="{escape(i["title"])}" """.rstrip())}</h3>'
-        f'<p class="news-description">{escape(i["description"])}</p></li>' for i in items)
+        f'<span class="news-type">{t(NEWS_LABELS[i["type"]])}</span>{time_tag(i["date"])}</p>'
+        f'<h3 class="news-title">{link(i["url"], t(i["title"]), f""" title="{escape(t(i["title"]))}" """.rstrip())}</h3>'
+        f'<p class="news-description">{escape(t(i["description"]))}</p></li>' for i in items)
 
 
 # Head tags, robots.txt and the sitemap
 
 
-def page_url(page: str) -> str:
-    return f"{SITE_URL.rstrip('/')}/{'' if page == 'index' else page + '.html'}"
+def page_file(page: str, code: str) -> str:
+    """The page's file, from the repository root."""
+    return f"{'' if code == 'en' else code + '/'}{page}.html"
+
+
+def page_url(page: str, code: str) -> str:
+    return f"{SITE_URL.rstrip('/')}/{page_file(page, code).removesuffix('index.html')}"
+
+
+def language_links(page: str) -> str:
+    """The same page in each language. Relative links, so they also work from disk."""
+    up = "" if language == "en" else "../"
+    return "\n".join(
+        f'<a href="{page + ".html" if code == language else up + page_file(page, code)}" lang="{tag}" hreflang="{tag}" '
+        f'title="{name}"{" aria-current=" + chr(34) + "true" + chr(34) if code == language else ""}>{code.upper()}</a>'
+        for code, (tag, name) in LANGUAGES.items())
 
 
 def last_change(html: str) -> str:
@@ -250,25 +307,31 @@ def last_change(html: str) -> str:
 def head_tags(page: str, html: str) -> str:
     title = unescape(re.search(r"<title>(.*?)</title>", html, re.S)[1])
     description = unescape(re.search(r'<meta name="description" content="(.*?)">', html, re.S)[1])
-    tags = [f'<link rel="canonical" href="{escape(page_url(page))}">'] if SITE_URL else []
+    tag = LANGUAGES[language][0]
+    tags = []
+    if SITE_URL:
+        tags.append(f'<link rel="canonical" href="{escape(page_url(page, language))}">')
+        tags += [f'<link rel="alternate" hreflang="{other}" href="{escape(page_url(page, code))}">'
+                 for code, (other, _) in LANGUAGES.items()]
+        tags.append(f'<link rel="alternate" hreflang="x-default" href="{escape(page_url(page, "en"))}">')
     properties = {"og:type": "website", "og:site_name": SITE_NAME, "og:title": title, "og:description": description}
     if SITE_URL:
-        properties["og:url"] = page_url(page)
+        properties["og:url"] = page_url(page, language)
     tags += [f'<meta property="{k}" content="{escape(v)}">' for k, v in properties.items()]
     tags.append('<meta name="twitter:card" content="summary">')
 
     site = {"@type": "WebSite", "name": SITE_NAME, "alternateName": "Time Series Foundation Models Monitor",
-            "inLanguage": "en", "author": MAINTAINER}
+            "inLanguage": tag, "author": MAINTAINER}
     if SITE_URL:
-        site["url"] = page_url("index")
+        site["url"] = page_url("index", language)
     if page == "index":
         data = {"@context": "https://schema.org", **site, "description": description}
     else:
         kind = {"about": "AboutPage", "news": "CollectionPage", "timeline": "CollectionPage"}.get(page, "WebPage")
         data = {"@context": "https://schema.org", "@type": kind, "name": title, "description": description,
-                "inLanguage": "en", "dateModified": last_change(html), "isPartOf": site}
+                "inLanguage": tag, "dateModified": last_change(html), "isPartOf": site}
         if SITE_URL:
-            data["url"] = page_url(page)
+            data["url"] = page_url(page, language)
     text = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     tags.append(f'<script type="application/ld+json">{text}</script>')
     return "\n".join(tags)
@@ -282,8 +345,12 @@ def fill(html: str, name: str, content: str) -> str:
     return pattern.sub(lambda m: f"{m[1]}{edge}{content}{edge}{m[2]}", html)
 
 
-def main() -> None:
-    board, timeline, news = load("leaderboard.js"), load("timeline.js"), load("news.js")
+def write_pages(code: str, board: dict, timeline: dict, news: dict, updated: str) -> dict[str, str]:
+    """Fill the pages of one language. Returns the date of the last change of each page."""
+    global language, translations
+    language = code
+    translations = {} if code == "en" else load(f"i18n/{code}.js")
+    untranslated.clear()
     blocks = {
         "index": {"timeline": home_timeline(timeline), "releases": home_releases(timeline),
                   "leaderboard": home_leaderboard(board)},
@@ -293,31 +360,48 @@ def main() -> None:
         "news": {"news": news_cards(news)},
         "about": {},
     }
-    # One date for the whole site, shown in every footer: the latest change of any page.
-    updated = max(last_change((ROOT / f"{page}.html").read_text()) for page in PAGES)
     changes = {}
     for page in PAGES:
-        path = ROOT / f"{page}.html"
+        path = ROOT / page_file(page, code)
         html = path.read_text()
-        for name, content in {"head": head_tags(page, html), "updated": f"Last updated {time_tag(updated)}.",
-                              **blocks[page]}.items():
+        for name, content in {"head": head_tags(page, html), "languages": language_links(page),
+                              "updated": f"{t('Last updated')} {time_tag(updated)}.", **blocks[page]}.items():
             html = fill(html, name, content)
         path.write_text(html)
         changes[page] = last_change(html)
+    for text in script_texts():
+        t(text)
+    if untranslated:
+        print(f"{code}: {len(untranslated)} texts without a translation in data/i18n/{code}.js:")
+        for text in untranslated:
+            print(f"  {text}")
+    return changes
+
+
+def main() -> None:
+    codes = sys.argv[1:] or list(LANGUAGES)
+    if unknown := set(codes) - set(LANGUAGES):
+        raise SystemExit(f"Unknown language: {', '.join(sorted(unknown))}. Use {', '.join(LANGUAGES)}.")
+    board, timeline, news = load("leaderboard.js"), load("timeline.js"), load("news.js")
+    # One date for the whole site, shown in every footer: the latest change of any page.
+    updated = max(last_change((ROOT / page_file(page, code)).read_text()) for code in LANGUAGES for page in PAGES)
+    changes = {code: write_pages(code, board, timeline, news, updated) for code in codes}
+    print(f"{len(timeline['models'])} timeline models, {len(board['models'])} leaderboard models, "
+          f"{len(news['items'])} news items -> {len(PAGES)} pages in {', '.join(codes)}")
+    if sys.argv[1:]:
+        return
 
     robots = "# Every crawler is welcome, including those of AI search and AI training.\nUser-agent: *\nAllow: /\n"
     sitemap = ROOT / "sitemap.xml"
     if SITE_URL:
-        robots += f"\nSitemap: {page_url('index')}sitemap.xml\n"
-        urls = "".join(f"  <url><loc>{escape(page_url(p))}</loc><lastmod>{d}</lastmod></url>\n"
-                       for p, d in changes.items())
+        robots += f"\nSitemap: {page_url('index', 'en')}sitemap.xml\n"
+        urls = "".join(f"  <url><loc>{escape(page_url(p, code))}</loc><lastmod>{d}</lastmod></url>\n"
+                       for code, dates in changes.items() for p, d in dates.items())
         sitemap.write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                            f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
     else:
         print("SITE_URL is empty: no canonical addresses and no sitemap.xml.")
     (ROOT / "robots.txt").write_text(robots)
-    print(f"{len(timeline['models'])} timeline models, {len(board['models'])} leaderboard models, "
-          f"{len(news['items'])} news items -> {len(PAGES)} pages, robots.txt")
 
 
 if __name__ == "__main__":
