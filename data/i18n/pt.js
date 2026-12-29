@@ -11,6 +11,10 @@
 window.TRANSLATIONS = {
   "Last updated": "Última atualização:",
   "Dark mode": "Modo escuro",
+  "Cookie settings": "Configurações de cookies",
+  "Accept": "Aceitar",
+  "Decline": "Recusar",
+  "May this site count your visit with Google Analytics? It sets cookies only if you accept.": "Este site pode contar sua visita com o Google Analytics? Ele só grava cookies se você aceitar.",
   "{n} by the end of {year}": "{n} até o fim de {year}",
   "{n} by {date}": "{n} até {date}",
   "Overall": "Geral",

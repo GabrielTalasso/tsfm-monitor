@@ -276,6 +276,54 @@ main {
   max-width: none;
 }
 
+/* The Google Analytics question, added by analytics.js. It stays at the bottom of
+   the window and takes its own place at the end of the page, so it never hides
+   the footer. "Accept" and "Decline" look the same on purpose. */
+.cookie-notice {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-s) var(--space-l);
+  padding: var(--space-m);
+  border: 1px solid var(--color-bar-line);
+  background: var(--color-box);
+}
+
+.cookie-notice p {
+  margin: 0;
+}
+
+.cookie-buttons {
+  display: flex;
+  gap: var(--space-s);
+}
+
+.cookie-buttons button {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--color-text);
+  font-family: var(--font-display);
+  font-size: var(--size-display);
+}
+
+.cookie-buttons button:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.cookie-settings {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.cookie-settings:hover {
+  text-decoration-thickness: 2px;
+}
+
 /* Boxes: one per subject, on every page, with a title bar (maintainer request,
    2026-12-29). The quiet version, for supporting content, has a gray bar. */
 .panel {
