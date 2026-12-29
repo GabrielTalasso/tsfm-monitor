@@ -33,7 +33,7 @@
       { class: onLeaderboard ? "model-card" : "model-card is-unlisted" },
       el("p", { class: "model-card-meta" }, el("time", { datetime: model.date }, model.date)),
       el("h3", { class: "model-card-name", title: model.name }, name),
-      el("p", { class: "model-card-org" }, model.organization || t("Organization not stated")),
+      el("p", { class: "model-card-org" }, t(model.organization || "Organization not stated")),
       el("p", { class: "model-card-purpose" }, t(model.purpose)),
       el("ul", { class: "model-card-links" }, ...footer)
     );

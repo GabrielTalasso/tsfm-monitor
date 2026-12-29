@@ -81,7 +81,7 @@
         "p",
         { class: "release-meta" },
         el("time", { datetime: model.date }, model.date),
-        model.organization ? ` · ${model.organization}` : "",
+        model.organization ? ` · ${t(model.organization)}` : "",
         model.on_leaderboard === false ? ` · ${t("not on the leaderboard")}` : ""
       ),
       el("p", {}, t(model.purpose))

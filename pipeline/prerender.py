@@ -68,9 +68,14 @@ def t(text: str, **values: object) -> str:
     return text
 
 
+def t_name(name: str) -> str:
+    """An organization. Most are plain names, so one without a translation is not listed."""
+    return translations.get(name) or name
+
+
 def script_texts() -> list[str]:
     """Every literal text that the page scripts pass to t(), and the theme button."""
-    texts = ["Dark mode"]
+    texts = ["Dark mode", "Organization not stated"]
     for path in sorted((ROOT / "assets" / "js").glob("*.js")):
         texts += [json.loads(s) for s in re.findall(r'\bt\(("(?:[^"\\]|\\.)*")', path.read_text())]
     return texts
@@ -139,7 +144,7 @@ def home_timeline(timeline: dict) -> str:
     """Every model as a plain list. Browsers with JavaScript show the chart instead."""
     items = []
     for m in newest_first(timeline["models"]):
-        organization = f' · {escape(m["organization"])}' if m["organization"] else ""
+        organization = f' · {escape(t_name(m["organization"]))}' if m["organization"] else ""
         items.append(f'<li>{link(m["url"], m["name"])} ({time_tag(m["date"])}{organization}): '
                      f'{escape(t(m["purpose"]))}</li>')
     return '<ul class="static-only">\n' + "\n".join(items) + "\n</ul>"
@@ -148,7 +153,7 @@ def home_timeline(timeline: dict) -> str:
 def home_releases(timeline: dict) -> str:
     items = []
     for m in newest_first(timeline["models"])[:HOME_RELEASES]:
-        organization = f' · {escape(m["organization"])}' if m["organization"] else ""
+        organization = f' · {escape(t_name(m["organization"]))}' if m["organization"] else ""
         unlisted = f" · {escape(t('not on the leaderboard'))}" if m["on_leaderboard"] is False else ""
         items.append(f'<li><p class="release-name">{link(m["url"], m["name"])}</p>'
                      f'<p class="release-meta">{time_tag(m["date"])}{organization}{unlisted}</p>'
@@ -192,7 +197,7 @@ def timeline_cards(timeline: dict) -> str:
         cards.append(
             f'<li class="{classes}"><p class="model-card-meta">{time_tag(m["date"])}</p>'
             f'<h3 class="model-card-name" title="{name}">{link(m["url"], m["name"])}</h3>'
-            f'<p class="model-card-org">{escape(m["organization"] or t("Organization not stated"))}</p>'
+            f'<p class="model-card-org">{escape(t_name(m["organization"]) if m["organization"] else t("Organization not stated"))}</p>'
             f'<p class="model-card-purpose">{escape(t(m["purpose"]))}</p>'
             f'<ul class="model-card-links">{paper}{where}</ul></li>')
     return "\n".join(cards)
@@ -228,7 +233,7 @@ def leaderboard_table(board: dict) -> str:
         rows.append(
             f'<tr{" class=" + chr(34) + "static-extra" + chr(34) if i >= LEADERBOARD_ROWS else ""}>'
             f'<td class="number">{rank or missing(t("Not ranked"))}</td>'
-            f'<th scope="row" class="sticky">{link(m["url"], m["name"])}</th><td>{escape(m["organization"])}</td>'
+            f'<th scope="row" class="sticky">{link(m["url"], m["name"])}</th><td>{escape(t_name(m["organization"]))}</td>'
             f'<td class="center">{weights(m["open_weights"])}</td>{scores}'
             f'<td class="number">{source_count(m, "overall")}</td></tr>')
     return f"<thead><tr>{head}</tr></thead>\n<tbody>\n" + "\n".join(rows) + "\n</tbody>"
@@ -243,7 +248,7 @@ def leaderboard_tasks(board: dict) -> str:
         ranked.sort(key=lambda x: (x[0], name_key(x[1]["name"])))
         rows = "\n".join(
             f'<tr><td class="number">{rank}</td><th scope="row">{link(m["url"], m["name"])}</th>'
-            f'<td>{escape(m["organization"])}</td><td class="center">{weights(m["open_weights"])}</td>'
+            f'<td>{escape(t_name(m["organization"]))}</td><td class="center">{weights(m["open_weights"])}</td>'
             f'<td class="number">{format_score(m["scores"][view])}</td><td class="number">{source_count(m, view)}</td></tr>'
             for rank, m in ranked)
         sections.append(
@@ -259,7 +264,7 @@ def leaderboard_tasks(board: dict) -> str:
 def leaderboard_sources(board: dict) -> str:
     names = {task["id"]: t(task["name"]) for task in board["tasks"]}
     return "\n".join(
-        f'<tr><th scope="row">{link(s["url"], s["name"])}</th><td class="wrap">{escape(s["maintainer"])}</td><td>{", ".join(names[task] for task in s["tasks"])}</td>'
+        f'<tr><th scope="row">{link(s["url"], s["name"])}</th><td class="wrap">{escape(t_name(s["maintainer"]))}</td><td>{", ".join(names[task] for task in s["tasks"])}</td>'
         f'<td>{s["retrieved"] or missing(t("Unknown"))}</td></tr>' for s in board["sources"])
 
 

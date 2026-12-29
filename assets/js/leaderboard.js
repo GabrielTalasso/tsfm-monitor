@@ -40,7 +40,7 @@
         ...model.scores,
         model: model.name,
         url: model.url,
-        organization: model.organization,
+        organization: t(model.organization),
         // Sorts as a number: open weights first, then not open, then not verified.
         openWeights: model.open_weights === null ? null : Number(model.open_weights),
         sources: sources.size === 0 ? null : sources.size,
@@ -186,7 +186,7 @@
         "tr",
         {},
         el("th", { scope: "row" }, el("a", { href: source.url }, source.name)),
-        el("td", { class: "wrap" }, source.maintainer),
+        el("td", { class: "wrap" }, t(source.maintainer)),
         el("td", {}, source.tasks.map((id) => taskNames.get(id)).join(", ")),
         el("td", {}, source.retrieved === null ? missing(t("Unknown")) : source.retrieved)
       )

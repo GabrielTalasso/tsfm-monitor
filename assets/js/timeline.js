@@ -92,7 +92,7 @@
         "p",
         { class: "muted" },
         el("time", { datetime: model.date }, model.date),
-        ` · ${model.organization || t("Organization not stated")}`
+        ` · ${t(model.organization || "Organization not stated")}`
       ),
       el("p", {}, t(model.purpose)),
       el(
