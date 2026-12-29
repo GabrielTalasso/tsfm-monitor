@@ -20,9 +20,9 @@ from html import escape, unescape
 
 from .common import DATA, ROOT
 
-# The public address of the site, for example "https://example.org". Not decided yet.
-# While it is empty, the pages get no canonical address and there is no sitemap.
-SITE_URL = ""
+# The public address of the site (GitHub Pages, set on 2026-12-29).
+# If it is empty, the pages get no canonical address and there is no sitemap.
+SITE_URL = "https://gabrieltalasso.github.io/tsfm-monitor"
 
 SITE_NAME = "TSFM Monitor"
 MAINTAINER = {

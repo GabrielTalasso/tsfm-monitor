@@ -19,7 +19,7 @@ python3 -m pipeline.prerender    # data/*.js -> the HTML pages, robots.txt, site
 - TIME downloads about 5,500 small files. When Hugging Face rate-limits the requests, the run waits and resumes from the cache.
 
 - `prerender` writes the lists and tables into the HTML pages, because most AI crawlers do not run JavaScript. Run it last, after every change to `data/leaderboard.js`, `data/timeline.js` or `data/news.js`, and after changing the version tags. It replaces only the text between the `prerender` markers. Its markup repeats what the page scripts draw: when one changes, change the other.
-- `SITE_URL` in `pipeline/prerender.py` is the public address. While it is empty, the pages have no canonical address and `sitemap.xml` is not written.
+- `SITE_URL` in `pipeline/prerender.py` is the public address. If it is empty, the pages have no canonical address and `sitemap.xml` is not written.
 
 ## Files
 
