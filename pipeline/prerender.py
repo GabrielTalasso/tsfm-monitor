@@ -37,6 +37,10 @@ LANGUAGES = {"en": ("en", "English"), "pt": ("pt-BR", "Português"), "es": ("es"
 SITE_URL = "https://tsfm-monitor.com"
 
 SITE_NAME = "TSFM Monitor"
+# Shown next to a shared link on social networks; the same picture, in English, for every page.
+SHARE_IMAGE = "assets/icons/share.png"
+SHARE_IMAGE_SIZE = (1200, 630)
+SHARE_IMAGE_TEXT = "Time Series Foundation Models Monitor: releases, performance, weights and news"
 MAINTAINER = {
     "@type": "Person",
     "name": "Gabriel Talasso",
@@ -369,8 +373,11 @@ def head_tags(page: str, html: str) -> str:
     properties = {"og:type": "website", "og:site_name": SITE_NAME, "og:title": title, "og:description": description}
     if SITE_URL:
         properties["og:url"] = page_url(page, language)
+        properties["og:image"] = f"{SITE_URL.rstrip('/')}/{SHARE_IMAGE}"
+        properties["og:image:width"], properties["og:image:height"] = map(str, SHARE_IMAGE_SIZE)
+        properties["og:image:alt"] = SHARE_IMAGE_TEXT
     tags += [f'<meta property="{k}" content="{escape(v)}">' for k, v in properties.items()]
-    tags.append('<meta name="twitter:card" content="summary">')
+    tags.append(f'<meta name="twitter:card" content="{"summary_large_image" if SITE_URL else "summary"}">')
 
     site = {"@type": "WebSite", "name": SITE_NAME, "alternateName": "Time Series Foundation Models Monitor",
             "inLanguage": tag, "author": MAINTAINER}
