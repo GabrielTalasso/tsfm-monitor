@@ -841,7 +841,8 @@ thead button:focus-visible {
 }
 
 /* Main models on the home page: five boxes in a row, and a button for the other five. */
-.main-models {
+.main-models,
+.main-domains {
   grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
@@ -851,14 +852,37 @@ thead button:focus-visible {
 }
 
 @media (max-width: 60rem) {
-  .main-models {
+  .main-models,
+  .main-domains {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 40rem) {
-  .main-models {
+  .main-models,
+  .main-domains {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Main domains: one pixel icon each, in whole pixels of its 11 x 11 grid. */
+.domain-icon {
+  display: block;
+  width: 33px;
+  height: 33px;
+  margin-bottom: var(--space-s);
+  fill: currentColor;
+  shape-rendering: crispEdges;
+}
+
+h1 .domain-icon {
+  display: inline-block;
+  margin: 0 0.25rem 0 0;
+}
+
+@media (min-width: 60.01rem) {
+  .main-domains.is-others {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
@@ -897,6 +921,11 @@ thead button:focus-visible {
 /* Latest releases. */
 .release-list p {
   margin: 0;
+}
+
+/* A long model name breaks instead of leaving its box. */
+.release-list .release-name {
+  overflow-wrap: anywhere;
 }
 
 .release-list time {

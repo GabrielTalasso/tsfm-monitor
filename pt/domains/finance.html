@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!-- Written by pipeline/prerender.py. Do not edit by hand. -->
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Finanças e economia: modelos fundacionais de séries temporais | TSFM Monitor</title>
+    <meta name="description" content="Finanças e economia: como os modelos fundacionais de séries temporais são usados nesta área, por que são importantes e quais modelos foram feitos para ela.">
+    <!-- prerender:head -->
+<link rel="canonical" href="https://tsfm-monitor.com/pt/domains/finance.html">
+<link rel="alternate" hreflang="en" href="https://tsfm-monitor.com/domains/finance.html">
+<link rel="alternate" hreflang="pt-BR" href="https://tsfm-monitor.com/pt/domains/finance.html">
+<link rel="alternate" hreflang="es" href="https://tsfm-monitor.com/es/domains/finance.html">
+<link rel="alternate" hreflang="x-default" href="https://tsfm-monitor.com/domains/finance.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TSFM Monitor">
+<meta property="og:title" content="Finanças e economia: modelos fundacionais de séries temporais | TSFM Monitor">
+<meta property="og:description" content="Finanças e economia: como os modelos fundacionais de séries temporais são usados nesta área, por que são importantes e quais modelos foram feitos para ela.">
+<meta property="og:url" content="https://tsfm-monitor.com/pt/domains/finance.html">
+<meta property="og:image" content="https://tsfm-monitor.com/assets/icons/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Time Series Foundation Models Monitor: releases, performance, weights and news">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Finanças e economia: modelos fundacionais de séries temporais | TSFM Monitor", "description": "Finanças e economia: como os modelos fundacionais de séries temporais são usados nesta área, por que são importantes e quais modelos foram feitos para ela.", "inLanguage": "pt-BR", "dateModified": "2026-12-30", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "pt-BR", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://tsfm-monitor.com/pt/"}, "url": "https://tsfm-monitor.com/pt/domains/finance.html"}</script>
+<!-- /prerender:head -->
+    <link rel="icon" href="../../favicon.ico" sizes="48x48">
+    <link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+    <link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-30l">
+    <script src="../../assets/js/theme.js?v=2026-12-30l"></script>
+    <script src="../../data/i18n/pt.js?v=2026-12-30l" defer></script>
+    <script src="../../assets/js/links.js?v=2026-12-30l" defer></script>
+    <script src="../../assets/js/analytics.js?v=2026-12-30l" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <a class="site-name" href="../">TSFM Monitor</a>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="../timeline.html">Linha do tempo</a>
+        <a href="../leaderboard.html">Leaderboard</a>
+        <a href="../models.html">Modelos</a>
+        <a href="../news.html">Notícias</a>
+        <a href="../about.html">Sobre</a>
+      </nav>
+      <nav class="lang-nav" aria-label="Idioma"><!-- prerender:languages -->
+<a href="../../domains/finance.html" lang="en" hreflang="en" title="English">EN</a>
+<a href="../domains/finance.html" lang="pt-BR" hreflang="pt-BR" title="Português" aria-current="true">PT</a>
+<a href="../../es/domains/finance.html" lang="es" hreflang="es" title="Español">ES</a>
+<!-- /prerender:languages --></nav>
+    </header>
+
+    <main id="main">
+      <h1><svg class="domain-icon" viewBox="0 0 11 11" aria-hidden="true" focusable="false"><rect x="9" y="0" width="1" height="1"/><rect x="5" y="1" width="1" height="1"/><rect x="9" y="1" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="8" y="2" width="3" height="1"/><rect x="4" y="3" width="3" height="1"/><rect x="8" y="3" width="3" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="8" y="4" width="3" height="1"/><rect x="1" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="3" height="1"/><rect x="0" y="6" width="3" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="3" height="1"/><rect x="0" y="7" width="3" height="1"/><rect x="4" y="7" width="3" height="1"/><rect x="9" y="7" width="1" height="1"/><rect x="0" y="8" width="3" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="9" y="8" width="1" height="1"/><rect x="0" y="9" width="3" height="1"/><rect x="5" y="9" width="1" height="1"/><rect x="1" y="10" width="1" height="1"/></svg> Finanças e economia <span class="title-tagline">– Modelos por domínio</span></h1>
+<p>Estes modelos preveem preços, volume de negociação e o quanto os preços oscilam, além de indicadores econômicos, como a inflação. As previsões apoiam decisões sobre em que investir, quanto risco assumir e quando negociar.</p>
+<p>Dados de mercado são difíceis de prever: têm muito ruído, saltos repentinos e diferenças de um mercado para outro. Alguns autores destes modelos dizem que os modelos gerais veem poucas séries desse tipo no treino. Outros dizem que um único valor previsto não basta, porque o risco depende de todo o conjunto de resultados possíveis.</p>
+<p class="section-note">Fontes: <a href="https://arxiv.org/abs/2609.34507">KiT</a>, <a href="https://arxiv.org/abs/2508.02739">Kronos</a>, <a href="https://arxiv.org/abs/2609.04239">EXAONE Forecast for Finance</a>, <a href="https://arxiv.org/abs/2606.28670">MacroCast</a>.</p>
+
+      <section class="panel" aria-labelledby="releases-heading">
+      <h2 id="releases-heading">Modelos feitos para este domínio</h2>
+      <ol class="release-list">
+<li><h3 class="release-name"><a href="https://github.com/jjchat/taildart">TailDART</a></h3><p class="release-meta"><time datetime="2026-10-12">2026-10-12</time></p><p>Modelo pequeno que prevê retornos de ativos financeiros, como ações, com respostas rápidas.</p><p><a href="https://arxiv.org/abs/2611.09176" aria-label="Artigo do TailDART">Artigo</a></p></li>
+<li><h3 class="release-name"><a href="https://huggingface.co/Lucifer744/KiT_model">KiT</a></h3><p class="release-meta"><time datetime="2026-10-02">2026-10-02</time></p><p>Família de modelos que prevê séries financeiras de candlestick, com preços e volume negociado, gerando trajetórias futuras possíveis.</p><p><a href="https://arxiv.org/abs/2609.34507" aria-label="Artigo do KiT">Artigo</a></p></li>
+<li><h3 class="release-name"><a href="https://huggingface.co/LG-AI-Research/EXAONE-Forecast-for-Finance-1.0">EXAONE Forecast for Finance 1.0</a></h3><p class="release-meta"><time datetime="2026-09-03">2026-09-03</time></p><p>Modelo de previsão probabilística zero-shot feito para séries financeiras, inclusive com valores ausentes.</p><p><a href="https://arxiv.org/abs/2609.04239" aria-label="Artigo do EXAONE Forecast for Finance 1.0">Artigo</a></p></li>
+<li><h3 class="release-name"><a href="https://huggingface.co/shubhranshu/MacroCast">MacroCast</a></h3><p class="release-meta"><time datetime="2026-06-25">2026-06-25</time></p><p>Modelo pequeno para previsão em tempo real de indicadores macroeconômicos mensais, com uma versão para cada ano de dados disponíveis.</p><p><a href="https://arxiv.org/abs/2606.28670" aria-label="Artigo do MacroCast">Artigo</a></p></li>
+<li><h3 class="release-name"><a href="https://huggingface.co/Synthefy/migas-1.5">Migas 1.5</a></h3><p class="release-meta"><time datetime="2026-03-07">2026-03-07</time></p><p>Modelo de previsão que também lê textos, como notícias, feito principalmente para séries financeiras e econômicas.</p></li>
+<li><h3 class="release-name"><a href="https://huggingface.co/vencortexio/DeOSAlphaTimeGPTPredictor-2025">DeOSAlphaTimeGPTPredictor-2025</a></h3><p class="release-meta"><time datetime="2025-10-13">2025-10-13</time></p><p>Modelo de previsão probabilística para séries multivariadas com covariáveis opcionais, treinado com dados financeiros e usado com uma chave de API.</p></li>
+<li><h3 class="release-name"><a href="https://huggingface.co/NeoQuasar/Kronos-base">Kronos</a></h3><p class="release-meta"><time datetime="2025-06-30">2025-06-30</time></p><p>Família de modelos para dados financeiros de candlestick que prevê preços e volatilidade e gera séries de mercado sintéticas.</p><p><a href="https://arxiv.org/abs/2508.02739" aria-label="Artigo do Kronos">Artigo</a></p></li>
+<li><h3 class="release-name"><a href="https://huggingface.co/pfnet/timesfm-1.0-200m-fin">TimesFM-Fin</a></h3><p class="release-meta"><time datetime="2024-08-02">2024-08-02</time></p><p>TimesFM 1.0 com treino adicional em preços de mercado, para prever preços de ações, moedas e criptomoedas.</p><p><a href="https://arxiv.org/abs/2412.09880" aria-label="Artigo do TimesFM-Fin">Artigo</a></p></li>
+      </ol>
+      <p class="more"><a href="../models.html">Todos os modelos <span aria-hidden="true">→</span></a></p>
+      </section>
+
+      <section class="panel is-quiet" aria-labelledby="others-heading">
+      <h2 id="others-heading">Outros domínios principais</h2>
+      <ul class="release-list main-domains is-others">
+<li><svg class="domain-icon" viewBox="0 0 11 11" aria-hidden="true" focusable="false"><rect x="4" y="0" width="3" height="1"/><rect x="1" y="1" width="2" height="1"/><rect x="4" y="1" width="3" height="1"/><rect x="8" y="1" width="2" height="1"/><rect x="1" y="2" width="9" height="1"/><rect x="2" y="3" width="2" height="1"/><rect x="7" y="3" width="2" height="1"/><rect x="0" y="4" width="3" height="1"/><rect x="8" y="4" width="3" height="1"/><rect x="0" y="5" width="3" height="1"/><rect x="8" y="5" width="3" height="1"/><rect x="0" y="6" width="3" height="1"/><rect x="8" y="6" width="3" height="1"/><rect x="2" y="7" width="2" height="1"/><rect x="7" y="7" width="2" height="1"/><rect x="1" y="8" width="9" height="1"/><rect x="1" y="9" width="2" height="1"/><rect x="4" y="9" width="3" height="1"/><rect x="8" y="9" width="2" height="1"/><rect x="4" y="10" width="3" height="1"/></svg><p class="release-name"><a href="../domains/industry.html">Indústria e sistemas físicos</a></p><p>Máquinas, sensores e plantas industriais.</p><p class="release-meta">5 modelos</p></li>
+<li><svg class="domain-icon" viewBox="0 0 11 11" aria-hidden="true" focusable="false"><rect x="2" y="0" width="2" height="1"/><rect x="7" y="0" width="2" height="1"/><rect x="1" y="1" width="4" height="1"/><rect x="6" y="1" width="4" height="1"/><rect x="0" y="2" width="11" height="1"/><rect x="0" y="3" width="5" height="1"/><rect x="6" y="3" width="5" height="1"/><rect x="0" y="4" width="4" height="1"/><rect x="7" y="4" width="4" height="1"/><rect x="0" y="5" width="5" height="1"/><rect x="6" y="5" width="5" height="1"/><rect x="1" y="6" width="9" height="1"/><rect x="2" y="7" width="7" height="1"/><rect x="3" y="8" width="5" height="1"/><rect x="4" y="9" width="3" height="1"/><rect x="5" y="10" width="1" height="1"/></svg><p class="release-name"><a href="../domains/health.html">Saúde</a></p><p>Sinais do coração, do cérebro e de outras partes do corpo.</p><p class="release-meta">3 modelos</p></li>
+<li><svg class="domain-icon" viewBox="0 0 11 11" aria-hidden="true" focusable="false"><rect x="6" y="0" width="3" height="1"/><rect x="5" y="1" width="3" height="1"/><rect x="4" y="2" width="3" height="1"/><rect x="3" y="3" width="3" height="1"/><rect x="2" y="4" width="8" height="1"/><rect x="6" y="5" width="3" height="1"/><rect x="5" y="6" width="3" height="1"/><rect x="4" y="7" width="3" height="1"/><rect x="4" y="8" width="2" height="1"/><rect x="3" y="9" width="2" height="1"/><rect x="3" y="10" width="1" height="1"/></svg><p class="release-name"><a href="../domains/energy.html">Energia</a></p><p>Energia eólica e quedas de energia.</p><p class="release-meta">2 modelos</p></li>
+<li><svg class="domain-icon" viewBox="0 0 11 11" aria-hidden="true" focusable="false"><rect x="0" y="0" width="2" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="1" y="2" width="10" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="5" y="3" width="1" height="1"/><rect x="7" y="3" width="1" height="1"/><rect x="9" y="3" width="2" height="1"/><rect x="1" y="4" width="10" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="2" y="6" width="9" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="2" y="8" width="8" height="1"/><rect x="3" y="9" width="2" height="1"/><rect x="7" y="9" width="2" height="1"/><rect x="3" y="10" width="2" height="1"/><rect x="7" y="10" width="2" height="1"/></svg><p class="release-name"><a href="../domains/retail.html">Demanda e varejo</a></p><p>Vendas, estoque e pedidos.</p><p class="release-meta">2 modelos</p></li>
+      </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-support">
+        <a class="support-button" href="https://buymeacoffee.com/tsfmmonitor"><span>Me pague um café <span aria-hidden="true">→</span></span></a>
+        <p>Apoie este site: as doações ajudam a mantê-lo no ar e gratuito.</p>
+      </div>
+      <p><!-- prerender:updated -->Última atualização: <time datetime="2026-12-30">2026-12-30</time>.<!-- /prerender:updated --> Mantido por <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
+      <p>As pontuações vêm de leaderboards públicos, creditados na <a href="../leaderboard.html#sources-heading">página do leaderboard</a>.</p>
+    </footer>
+  </body>
+</html>

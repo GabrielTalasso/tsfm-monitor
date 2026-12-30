@@ -19,7 +19,8 @@ stays in English, and this script lists it.
 It also writes the language links in each header, the search and sharing tags in each <head>, robots.txt and, once
 SITE_URL is set, sitemap.xml. Do not edit the text between the markers by hand.
 
-The pages of the main model families, models/<id>.html, are written whole by this script.
+The pages of the main model families, models/<id>.html, and of the main domains,
+domains/<id>.html, are written whole by this script.
 """
 from __future__ import annotations
 
@@ -31,6 +32,7 @@ import sys
 from html import escape, unescape
 
 from .common import DATA, ROOT
+from .domains import DOMAIN_PAGES
 
 # Folder of each language's pages -> language tag and name. English is in the root.
 LANGUAGES = {"en": ("en", "English"), "pt": ("pt-BR", "Português"), "es": ("es", "Español")}
@@ -219,6 +221,21 @@ def main_models(families: list[dict], leave_out: str = "") -> str:
             f'<p class="release-meta">{escape(t_name(f["organization"]))}</p>'
             f'<p>{escape(t("Latest release:"))} {escape(latest["name"])}, {time_tag(latest["date"])}</p></li>')
     return "\n".join(items)
+
+
+def pixel_icon(pixels: list[str]) -> str:
+    """An 11 x 11 icon in the text color, as pixelIcon() in assets/js/news.js."""
+    rects = "".join(f'<rect x="{run.start()}" y="{y}" width="{len(run[0])}" height="1"/>'
+                    for y, row in enumerate(pixels) for run in re.finditer("#+", row))
+    return f'<svg class="domain-icon" viewBox="0 0 11 11" aria-hidden="true" focusable="false">{rects}</svg>'
+
+
+def main_domains(domains: list[dict], leave_out: str = "") -> str:
+    """The boxes that open the domain pages, on the home page and at the end of each domain page."""
+    return "\n".join(
+        f'<li>{pixel_icon(d["pixels"])}<p class="release-name"><a href="domains/{d["id"]}.html">{escape(t(d["name"]))}</a></p>'
+        f'<p>{escape(t(d["short"]))}</p><p class="release-meta">{escape(t("{count} models", count=len(d["releases"])))}</p></li>'
+        for d in domains if d["id"] != leave_out)
 
 
 # Timeline page
@@ -504,6 +521,11 @@ def family_page(family: dict, families: list[dict], board: dict, updated: str) -
     </main>"""
     title = text("{name} Time Series Models: Versions, Sizes and Results") + f" | {SITE_NAME}"
     description = text("{name}, time series foundation models by {organization}: releases, sizes, architecture, open weights and results on public leaderboards.")
+    return whole_page(page, title, description, main, updated)
+
+
+def whole_page(page: str, title: str, description: str, main: str, updated: str) -> str:
+    """A page of a subfolder. The header and the footer come from the About page of the same language."""
     html = (ROOT / page_file("about", language)).read_text()
     for pattern, new in [(r"<!DOCTYPE html>", "<!DOCTYPE html>\n<!-- Written by pipeline/prerender.py. Do not edit by hand. -->"),
                          (r"<title>.*?</title>", f"<title>{title}</title>"),
@@ -517,6 +539,48 @@ def family_page(family: dict, families: list[dict], board: dict, updated: str) -
     html = fill(html, "head", head_tags(page, html))
     # The page is one folder below the others, so its relative links go one level up.
     return re.sub(r'\b(href|src)="(?![a-z]+:|#)(?:\./)?', r'\1="../', html)
+
+
+# Domain pages: domains/<id>.html
+
+
+def load_domains(timeline: dict, features: dict) -> list[dict]:
+    """DOMAIN_PAGES, each with the releases built for it, newest first."""
+    domain_of = {f["name"]: f["domain"] for f in features["releases"]}
+    domains = [{**d, "releases": newest_first([m for m in timeline["models"] if domain_of.get(m["name"]) in d["domains"]])}
+               for d in DOMAIN_PAGES]
+    if few := [d["name"] for d in domains if len(d["releases"]) < 2]:
+        raise SystemExit(f"Domain pages with fewer than two models: {', '.join(few)}.")
+    return domains
+
+
+def domain_page(domain: dict, domains: list[dict], updated: str) -> str:
+    text = lambda template, **more: escape(t(template, name=t(domain["name"]), **more))
+    paragraphs = "\n".join(f"<p>{text(p)}</p>" for p in domain["text"])
+    sources = ", ".join(link(url, name) for name, url in domain["sources"])
+    main = f"""<main id="main">
+      <h1>{pixel_icon(domain["pixels"])} {text(domain["name"])} <span class="title-tagline">– {text("Models by domain")}</span></h1>
+{paragraphs}
+<p class="section-note">{text("Sources:")} {sources}.</p>
+
+      <section class="panel" aria-labelledby="releases-heading">
+      <h2 id="releases-heading">{text("Models built for this domain")}</h2>
+      <ol class="release-list">
+{family_releases(domain)}
+      </ol>
+      <p class="more"><a href="models.html">{text("All models")} <span aria-hidden="true">→</span></a></p>
+      </section>
+
+      <section class="panel is-quiet" aria-labelledby="others-heading">
+      <h2 id="others-heading">{text("Other main domains")}</h2>
+      <ul class="release-list main-domains is-others">
+{main_domains(domains, leave_out=domain["id"])}
+      </ul>
+      </section>
+    </main>"""
+    title = text("{name}: Time Series Foundation Models") + f" | {SITE_NAME}"
+    description = text("{name}: how time series foundation models are used in this field, why they matter there, and the models built for it.")
+    return whole_page(f"domains/{domain['id']}", title, description, main, updated)
 
 
 # News page
@@ -610,7 +674,7 @@ def fill(html: str, name: str, content: str) -> str:
 
 
 def write_pages(code: str, board: dict, timeline: dict, features: dict, news: dict, families: list[dict],
-                updated: str) -> dict[str, str]:
+                domains: list[dict], updated: str) -> dict[str, str]:
     """Fill the pages of one language. Returns the date of the last change of each page."""
     global language, translations
     language = code
@@ -618,7 +682,8 @@ def write_pages(code: str, board: dict, timeline: dict, features: dict, news: di
     untranslated.clear()
     blocks = {
         "index": {"timeline": home_timeline(timeline), "releases": home_releases(timeline),
-                  "leaderboard": home_leaderboard(board), "main-models": main_models(families)},
+                  "leaderboard": home_leaderboard(board), "main-models": main_models(families),
+                  "main-domains": main_domains(domains)},
         "timeline": {"cards": timeline_cards(timeline), "count": str(len(timeline["models"]))},
         "leaderboard": {"summary": leaderboard_summary(board), "table": leaderboard_table(board), "tasks": leaderboard_tasks(board),
                         "sources": leaderboard_sources(board)},
@@ -635,11 +700,11 @@ def write_pages(code: str, board: dict, timeline: dict, features: dict, news: di
             html = fill(html, name, content)
         path.write_text(html)
         changes[page] = last_change(html)
-    for family in families:
-        page = f"models/{family['id']}"
+    whole = {f"models/{f['id']}": family_page(f, families, board, updated) for f in families}
+    whole |= {f"domains/{d['id']}": domain_page(d, domains, updated) for d in domains}
+    for page, html in whole.items():
         path = ROOT / page_file(page, code)
         path.parent.mkdir(exist_ok=True)
-        html = family_page(family, families, board, updated)
         path.write_text(html)
         changes[page] = last_change(html)
     for text in script_texts():
@@ -658,11 +723,12 @@ def main() -> None:
     board, timeline, news = load("leaderboard.js"), load("timeline.js"), load("news.js")
     features = load("features.js")
     families = load_families(board, timeline, features)
+    domains = load_domains(timeline, features)
     # One date for the whole site, shown in every footer: the latest change of any page.
     updated = max(last_change((ROOT / page_file(page, code)).read_text()) for code in LANGUAGES for page in PAGES)
-    changes = {code: write_pages(code, board, timeline, features, news, families, updated) for code in codes}
+    changes = {code: write_pages(code, board, timeline, features, news, families, domains, updated) for code in codes}
     print(f"{len(timeline['models'])} timeline models, {len(board['models'])} leaderboard models, "
-          f"{len(news['items'])} news items -> {len(PAGES) + len(families)} pages in {', '.join(codes)}")
+          f"{len(news['items'])} news items -> {len(PAGES) + len(families) + len(domains)} pages in {', '.join(codes)}")
     if sys.argv[1:]:
         return
 
