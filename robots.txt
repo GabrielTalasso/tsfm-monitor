@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gabrieltalasso.github.io/tsfm-monitor/sitemap.xml
+Sitemap: https://tsfm-monitor.com/sitemap.xml

@@ -32,9 +32,9 @@ from .common import DATA, ROOT
 # Folder of each language's pages -> language tag and name. English is in the root.
 LANGUAGES = {"en": ("en", "English"), "pt": ("pt-BR", "Português"), "es": ("es", "Español")}
 
-# The public address of the site (GitHub Pages, set on 2026-12-29).
+# The public address of the site (own domain on GitHub Pages, set on 2026-12-30).
 # If it is empty, the pages get no canonical address and there is no sitemap.
-SITE_URL = "https://gabrieltalasso.github.io/tsfm-monitor"
+SITE_URL = "https://tsfm-monitor.com"
 
 SITE_NAME = "TSFM Monitor"
 MAINTAINER = {

@@ -6,7 +6,7 @@
 (function () {
   const CONTAINER = "GTM-M4BWD5ZM"; // Google Tag Manager; it loads the property below.
   const PROPERTY = "G-G5S28E76NB"; // Google Analytics.
-  const PUBLIC_HOST = "gabrieltalasso.github.io"; // Local previews are never counted.
+  const PUBLIC_HOST = "tsfm-monitor.com"; // Local previews are never counted.
   const KEY = "tsfm-analytics";
 
   // Not every page loads common.js.
