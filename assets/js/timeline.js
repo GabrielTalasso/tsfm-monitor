@@ -201,7 +201,7 @@
 
       visible = items.filter((item) => time(item.model.date) >= start);
       const before = visible[0].total - 1; // Models released before the period.
-      const peak = Math.max(models.length, ...ahead.map((month) => month.median));
+      const peak = Math.max(models.length, ...ahead.map((month) => month.high));
       const step = [5, 10, 25, 50, 100, 250].find((size) => (peak - before) / size <= 7) || 500;
       const floor = Math.floor(before / step) * step;
       const y = (n) => HEIGHT - BOTTOM - ((n - floor) / (peak - floor)) * (HEIGHT - BOTTOM - TOP);
@@ -254,7 +254,15 @@
 
       if (ahead.length) {
         const points = ahead.map((month, i) => [x(monthFrom(i + 1)), y(month.median)]);
-        back.append(svgLine([curve[curve.length - 1], ...points], "dots-curve is-forecast"));
+        const last = curve[curve.length - 1];
+        const high = [last, ...ahead.map((month, i) => [points[i][0], y(month.high)])];
+        const low = [last, ...ahead.map((month, i) => [points[i][0], y(month.low)])];
+        back.append(svgLine([...high, ...low.reverse()], "dots-range"));
+        back.append(svgLine([last, ...points], "dots-curve is-forecast"));
+        // Names keep clear of the band.
+        for (let i = 1; i < high.length; i++) {
+          taken.push([high[i - 1][0], high[i][1], high[i][0], low[low.length - 1 - i][1]]);
+        }
         points.forEach(([left, top], i) => {
           back.append(el("span", { class: "dot-forecast", style: `left:${left}px;top:${top}px`, title: forecastText(ahead[i]) }));
           taken.push(around(left, top));

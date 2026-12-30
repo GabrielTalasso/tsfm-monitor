@@ -1653,6 +1653,391 @@ window.TIMELINE_DATA = {
       "links": {
         "paper": "https://arxiv.org/abs/2510.15821"
       }
+    },
+    {
+      "name": "HORAI",
+      "organization": "East China Normal University and Huawei",
+      "date": "2026-12-01",
+      "purpose": "A model that reads a series together with images and text about it, for zero-shot forecasting and anomaly detection.",
+      "url": "https://huggingface.co/DecisionIntelligence/HORAI",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.05646"
+      }
+    },
+    {
+      "name": "Kumo-Anomaly",
+      "organization": "NVIDIA",
+      "date": "2026-04-21",
+      "purpose": "A diffusion model that finds anomalies in multivariate series by rebuilding hidden parts of them and measuring the error.",
+      "url": "https://huggingface.co/nvidia/Kumo-Anomaly",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.12754"
+      }
+    },
+    {
+      "name": "FLAME",
+      "organization": "East China Normal University",
+      "date": "2025-07-21",
+      "purpose": "A family of small forecasting models in three sizes, from 2M to 10M parameters, for point and probabilistic forecasts.",
+      "url": "https://huggingface.co/DecisionIntelligence/FLAME/tree/FLAME_Large",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2512.14253"
+      }
+    },
+    {
+      "name": "SymTime",
+      "organization": "Xidian University",
+      "date": "2025-03-26",
+      "purpose": "A small pretrained encoder that turns series into representations, to be fine-tuned for forecasting, classification, imputation and anomaly detection.",
+      "url": "https://huggingface.co/FlowVortex/SymTime",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2502.15466"
+      }
+    },
+    {
+      "name": "TabPFN-3.5",
+      "organization": "Prior Labs",
+      "date": "2026-09-09",
+      "purpose": "A general tabular foundation model that Prior Labs' forecasting package applies to time series by turning each series into a table.",
+      "url": "https://huggingface.co/Prior-Labs/tabpfn_3_5",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.17895"
+      }
+    },
+    {
+      "name": "VisionTS",
+      "organization": "Zhejiang University",
+      "date": "2024-08-26",
+      "purpose": "A zero-shot forecasting model that draws a series as an image and lets a vision model, trained only on photographs, fill in the future.",
+      "url": "https://github.com/Keytoyze/VisionTS",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2408.17253"
+      }
+    },
+    {
+      "name": "Aurora-X",
+      "organization": "East China Normal University",
+      "date": "2026-09-25",
+      "purpose": "A forecasting model with about one billion parameters, for single and related series, with covariates and probabilistic output.",
+      "url": "https://arxiv.org/abs/2609.31038",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.31038"
+      }
+    },
+    {
+      "name": "Olivia",
+      "organization": "Beijing Institute of Technology and others",
+      "date": "2026-05-17",
+      "purpose": "A family of small forecasting models in three sizes, from 5.1M to 9.6M parameters, for zero-shot use or fine-tuning.",
+      "url": "https://github.com/TSTS13/Olivia",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.17340"
+      }
+    },
+    {
+      "name": "FlowTSFM",
+      "organization": "Huawei Noah's Ark Lab and others",
+      "date": "2026-09-12",
+      "purpose": "A forecasting model that applies the same transformer block many times, which keeps it at 38.8M parameters.",
+      "url": "https://arxiv.org/abs/2609.13640",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.13640"
+      }
+    },
+    {
+      "name": "WaveMoE",
+      "organization": "Sun Yat-sen University, Xiaomi and National University of Singapore",
+      "date": "2026-04-12",
+      "purpose": "A forecasting model with a mixture-of-experts design that reads a series both as values and as wavelets, which describe its frequencies over time.",
+      "url": "https://arxiv.org/abs/2604.10544",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2604.10544"
+      }
+    },
+    {
+      "name": "KAIROS (non-autoregressive)",
+      "organization": "Chinese Academy of Sciences and Durham University",
+      "date": "2025-09-22",
+      "purpose": "A forecasting model that predicts all future segments at once instead of one after the other, for fast responses.",
+      "url": "https://github.com/Day333/Kairos",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.02084"
+      }
+    },
+    {
+      "name": "Baguan-TS",
+      "organization": "Alibaba",
+      "date": "2026-03-18",
+      "purpose": "A forecasting model for series with covariates that adapts to new data from examples given with the input, without retraining.",
+      "url": "https://arxiv.org/abs/2603.17439",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2603.17439"
+      }
+    },
+    {
+      "name": "TimesBERT",
+      "organization": "Tsinghua University",
+      "date": "2025-02-28",
+      "purpose": "A pretrained encoder for understanding series, fine-tuned for classification, imputation, anomaly detection and short-term forecasting.",
+      "url": "https://arxiv.org/abs/2502.21245",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2502.21245"
+      }
+    },
+    {
+      "name": "Kronos",
+      "organization": "Tsinghua University",
+      "date": "2025-06-30",
+      "purpose": "A family of models for financial candlestick data that forecasts prices and volatility and generates synthetic market series.",
+      "url": "https://huggingface.co/NeoQuasar/Kronos-base",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2508.02739"
+      }
+    },
+    {
+      "name": "EXAONE Forecast for Finance 1.0",
+      "organization": "LG AI Research",
+      "date": "2026-09-03",
+      "purpose": "A zero-shot probabilistic forecasting model built for financial series, including series with missing values.",
+      "url": "https://huggingface.co/LG-AI-Research/EXAONE-Forecast-for-Finance-1.0",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.04239"
+      }
+    },
+    {
+      "name": "EXAONE Forecast for Demand 1.0",
+      "organization": "LG AI Research",
+      "date": "2026-10-02",
+      "purpose": "A zero-shot probabilistic forecasting model built for demand series, such as retail sales and spare-part orders.",
+      "url": "https://huggingface.co/LG-AI-Research/EXAONE-Forecast-for-Demand-1.0",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.30880"
+      }
+    },
+    {
+      "name": "KiT",
+      "organization": "University of California, Los Angeles and Southeast University",
+      "date": "2026-10-02",
+      "purpose": "A family of models that forecasts financial candlestick series, prices and trading volume, by generating possible future paths.",
+      "url": "https://huggingface.co/Lucifer744/KiT_model",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.34507"
+      }
+    },
+    {
+      "name": "MacroCast",
+      "organization": "Queen Mary University of London and Brandeis University",
+      "date": "2026-06-25",
+      "purpose": "A small model for real-time forecasting of monthly macroeconomic indicators, with a version for each year of available data.",
+      "url": "https://huggingface.co/shubhranshu/MacroCast",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.28670"
+      }
+    },
+    {
+      "name": "WindFM",
+      "organization": "North China Electric Power University and Tsinghua University",
+      "date": "2025-09-05",
+      "purpose": "A small model for zero-shot probabilistic forecasting of wind power, using weather variables.",
+      "url": "https://huggingface.co/NeoQuasar/WindFM",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2509.06311"
+      }
+    },
+    {
+      "name": "OutageDiT",
+      "organization": "Georgia Institute of Technology and Argonne National Laboratory",
+      "date": "2026-09-01",
+      "purpose": "A model that forecasts power outages by county for the next seven days and generates possible scenarios.",
+      "url": "https://arxiv.org/abs/2609.01896",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.01896"
+      }
+    },
+    {
+      "name": "SOTER",
+      "organization": "Zhejiang University, Shanghai Innovation Institute, Fudan University and others",
+      "date": "2026-09-09",
+      "purpose": "A model for signals from wearable sensors, such as heart and sleep recordings: forecasting, classification and filling in missing values.",
+      "url": "https://huggingface.co/SII-fkchen/SOTER",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.16804"
+      }
+    },
+    {
+      "name": "TSPFN",
+      "organization": "Sorbonne Université, Inria, INSA-Lyon and others",
+      "date": "2026-08-31",
+      "purpose": "A model that classifies physiological series, such as heart and brain signals, from a small set of labeled examples.",
+      "url": "https://github.com/Jeremstym/TSPFN",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.31013"
+      }
+    },
+    {
+      "name": "Chronicle",
+      "organization": "InertialAI and Queen's University",
+      "date": "2026-07-08",
+      "purpose": "A model for text and time series together: forecasting, classification and language understanding.",
+      "url": "https://huggingface.co/InertialAI/Chronicle",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.20268"
+      }
+    },
+    {
+      "name": "TimeBraid",
+      "organization": "University of California San Diego, University of Southern California and Aether AI",
+      "date": "2026-09-25",
+      "purpose": "A family of models that answers questions about time series in words and forecasts them, with or without text context.",
+      "url": "https://huggingface.co/XinyueWangg/TimeBraid-2.5B",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.29792"
+      }
+    },
+    {
+      "name": "ChatTime",
+      "organization": "Beijing University of Posts and Telecommunications, Pengcheng Laboratory and China Unicom",
+      "date": "2024-07-08",
+      "purpose": "A language model adapted to time series: zero-shot forecasting, forecasting guided by text, and answers to questions about series.",
+      "url": "https://huggingface.co/ChengsenWang/ChatTime-1-7B-Chat",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2412.11376"
+      }
+    },
+    {
+      "name": "FlowState r1.1",
+      "organization": "IBM Research",
+      "date": "2026-03-16",
+      "purpose": "Second version of FlowState, a forecasting model that adapts to any sampling rate.",
+      "url": "https://huggingface.co/ibm-granite/granite-timeseries-flowstate-r1/tree/r1.1",
+      "on_leaderboard": true,
+      "links": {
+        "paper": "https://arxiv.org/abs/2508.05287"
+      }
+    },
+    {
+      "name": "TTM-R2.1",
+      "organization": "IBM Research",
+      "date": "2025-01-31",
+      "purpose": "Update of TTM-R2, small pretrained forecasting models, that adds support for daily and weekly series.",
+      "url": "https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2/tree/512-96-ft-r2.1",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2401.03955"
+      }
+    },
+    {
+      "name": "TimesFM-ICF",
+      "organization": "Google Research",
+      "date": "2024-10-31",
+      "purpose": "A version of TimesFM that also reads related series, given as examples, when it forecasts.",
+      "url": "https://arxiv.org/abs/2410.24087",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2410.24087"
+      }
+    },
+    {
+      "name": "TimesFM-Fin",
+      "organization": "Preferred Networks",
+      "date": "2024-08-02",
+      "purpose": "TimesFM 1.0 trained further on market prices, to predict the prices of stocks, currencies and cryptocurrencies.",
+      "url": "https://huggingface.co/pfnet/timesfm-1.0-200m-fin",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2412.09880"
+      }
+    },
+    {
+      "name": "TailDART",
+      "organization": "Nanyang Technological University and A*STAR",
+      "date": "2026-10-12",
+      "purpose": "A small model that forecasts the returns of financial assets, such as stocks, with fast responses.",
+      "url": "https://github.com/jjchat/taildart",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.09176"
+      }
+    },
+    {
+      "name": "FreqCondNorm",
+      "organization": "CentraleSupélec, Université Paris-Saclay",
+      "date": "2026-09-17",
+      "purpose": "A model for machine maintenance: it finds faults from vibration and other sensor signals.",
+      "url": "https://arxiv.org/abs/2609.20535",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.20535"
+      }
+    },
+    {
+      "name": "TimeOmni-VL",
+      "organization": "Griffith University, Zhejiang University, NVIDIA and others",
+      "date": "2026-05-21",
+      "purpose": "A vision and language model that answers questions about series, forecasts them and fills gaps, by working on images of the series.",
+      "url": "https://huggingface.co/TimeOmni-VL/TimeOmni-VL",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.17149"
+      }
+    },
+    {
+      "name": "Migas 1.5",
+      "organization": "Synthefy",
+      "date": "2026-03-07",
+      "purpose": "A forecasting model that also reads text, such as news, made mainly for financial and economic series.",
+      "url": "https://huggingface.co/Synthefy/migas-1.5",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "TimeOmni-o1",
+      "organization": "Tsinghua University and Shanghai Artificial Intelligence Laboratory",
+      "date": "2026-10-09",
+      "purpose": "A model that joins Chronos-2 and a language model, to answer questions about series and forecast them with the help of text.",
+      "url": "https://github.com/OpenTSLab/TimeOmni-o1",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.12902"
+      }
+    },
+    {
+      "name": "TabPFN-4",
+      "organization": "Prior Labs",
+      "date": "2026-12-01",
+      "purpose": "A general tabular foundation model, offered online, that Prior Labs' forecasting package applies to time series by turning each series into a table.",
+      "url": "https://docs.priorlabs.ai/changelog/tabpfn-4",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
     }
   ]
 };

@@ -17,6 +17,33 @@ window.NEWS_DATA = {
   "sample": false,
   "items": [
     {
+      "type": "model",
+      "date": "2026-12-01",
+      "date_source": "Hugging Face repository creation (arXiv v1 of the paper: 2026-02-05)",
+      "title": "HORAI",
+      "description": "A 955M-parameter model from East China Normal University and Huawei that forecasts from past values, text and images.",
+      "url": "https://huggingface.co/DecisionIntelligence/HORAI",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "type": "model",
+      "date": "2026-11-27",
+      "date_source": "Hugging Face repository creation (announced by Amazon on 2026-12-04)",
+      "title": "Chronos-3",
+      "description": "Amazon's pretrained forecasting models in five sizes, from 25M to 1.5B parameters. Forecasts can also be steered with text.",
+      "url": "https://huggingface.co/amazon/chronos-3-large",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "type": "leaderboard",
+      "date": "2026-10-09",
+      "date_source": "Hugging Face Space and dataset creation (arXiv v1 of the paper: 2026-10-13)",
+      "title": "GIFT-Eval-CTX",
+      "description": "Salesforce tests whether forecasts improve when the method is told what will change: 10,000 cases from 20 datasets. Salesforce also builds Moirai, which is ranked on it.",
+      "url": "https://huggingface.co/spaces/Salesforce/GIFT-Eval-CTX",
+      "retrieved": "2026-12-30"
+    },
+    {
       "type": "leaderboard",
       "date": "2026-12-28",
       "date_source": "commit in the GIFT-Eval Space",

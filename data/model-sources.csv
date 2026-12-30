@@ -1,0 +1,13 @@
+id,kind,name,url,maintainer,covers,retrieved
+tsfm-census,list,Time-Series Foundation Model Census,https://docs.google.com/spreadsheets/d/10_F1xMLoA2WRsx2aGcH_i4p5ARK2w_0KK8cfqfAZzlI/edit?gid=0#gid=0,TimeCopilot,"Models, with dates, tasks, availability and links",2026-12-30
+awesome-tsfm-lihuirui,list,Awesome Time-Series Foundation Models,https://github.com/lihuirui/awesome-time-series-foundation-models,lihuirui (GitHub),Papers on models and benchmarks,2026-12-30
+awesome-tsm-ancs21,list,Awesome Time Series Models,https://github.com/ancs21/awesome-time-series-models,ancs21 (GitHub),"Models with open weights, grouped by use",2026-12-30
+awesome-tsfm-serennity007,list,Awesome Time Series Foundation Models,https://github.com/Serennity007/awesome-time-series-foundation-models,Serennity007 (GitHub),"Models, libraries and benchmarks",2026-12-30
+awesome-papers-tscenter,list,Awesome Time Series Papers,https://github.com/TSCenter/awesome-time-series-papers,TSCenter (GitHub),Papers accepted at conferences,2026-12-30
+awesome-tsa-tongji,list,Awesome Time Series Analysis,https://github.com/TongjiFinLab/awesome-time-series-analysis,TongjiFinLab (GitHub),Papers on models and language models for time series,2026-12-30
+awesome-tsfms-zliu21,list,Awesome Time Series Foundation Models: From Pre-training to Post-training,https://github.com/ZLiu21/awesome-tsfms-from-pre-training-to-post-training,ZLiu21 (GitHub),Papers and datasets of a survey,2026-12-30
+tsfm-ai,list,TSFM.ai model directory,https://tsfm.ai/models,TSFM.ai,Models and articles on new releases,2026-12-30
+hugging-face,primary,Hugging Face,https://huggingface.co/models?pipeline_tag=time-series-forecasting,The developers of each model,"Model pages, weights, sizes and dates",2026-12-30
+arxiv,primary,arXiv,https://arxiv.org/,The authors of each paper,"Papers: architecture, training data and dates",2026-12-30
+github,primary,GitHub,https://github.com/,The developers of each model,"Code, releases and dates",2026-12-30
+developer-pages,primary,Developers' own sites,,The developers of each model,Announcements and documentation of models,2026-12-30

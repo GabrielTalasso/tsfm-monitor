@@ -220,8 +220,8 @@ window.LEADERBOARD_DATA = {
       "url": "https://huggingface.co/amazon/chronos-2",
       "open_weights": true,
       "scores": {
-        "overall": 64.7,
-        "forecasting": 62.6,
+        "overall": 64.8,
+        "forecasting": 62.7,
         "anomaly_detection": 63.2,
         "classification": 68.4
       },
@@ -325,7 +325,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 70.9,
+        "forecasting": 71.0,
         "anomaly_detection": null,
         "classification": null
       },
@@ -343,7 +343,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 18.0,
+        "forecasting": 17.9,
         "anomaly_detection": null,
         "classification": null
       },
@@ -365,7 +365,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 23.2,
+        "forecasting": 23.1,
         "anomaly_detection": null,
         "classification": null
       },
@@ -427,16 +427,33 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 47.1,
+        "forecasting": 31.2,
+        "anomaly_detection": null,
+        "classification": null
+      },
+      "sources": {
+        "forecasting": [
+          "gift-eval",
+          "impermanent",
+          "ts-arena"
+        ]
+      }
+    },
+    {
+      "name": "FlowState r1.1",
+      "organization": "IBM Research",
+      "url": "https://huggingface.co/ibm-research/flowstate/tree/r1.1",
+      "open_weights": true,
+      "scores": {
+        "overall": null,
+        "forecasting": 66.4,
         "anomaly_detection": null,
         "classification": null
       },
       "sources": {
         "forecasting": [
           "cref",
-          "gift-eval",
-          "impermanent",
-          "ts-arena"
+          "gift-eval"
         ]
       }
     },
@@ -459,13 +476,13 @@ window.LEADERBOARD_DATA = {
       }
     },
     {
-      "name": "Granite FlowState r1",
+      "name": "Granite FlowState r1.1",
       "organization": "IBM Research",
-      "url": "https://huggingface.co/ibm-granite/granite-timeseries-flowstate-r1",
+      "url": "https://huggingface.co/ibm-granite/granite-timeseries-flowstate-r1/tree/r1.1",
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 36.8,
+        "forecasting": 37.0,
         "anomaly_detection": null,
         "classification": null
       },
@@ -483,7 +500,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 45.0,
+        "forecasting": 45.2,
         "anomaly_detection": null,
         "classification": null
       },
@@ -501,7 +518,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 69.7,
+        "forecasting": 69.8,
         "anomaly_detection": null,
         "classification": null
       },
@@ -539,7 +556,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 29.0,
+        "forecasting": 28.9,
         "anomaly_detection": null,
         "classification": null
       },
@@ -557,7 +574,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 21.8,
+        "forecasting": 21.7,
         "anomaly_detection": null,
         "classification": null
       },
@@ -575,7 +592,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 34.7,
+        "forecasting": 34.6,
         "anomaly_detection": null,
         "classification": null
       },
@@ -630,7 +647,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 9.7,
+        "forecasting": 9.6,
         "anomaly_detection": null,
         "classification": null
       },
@@ -706,7 +723,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 23.6,
+        "forecasting": 23.5,
         "anomaly_detection": null,
         "classification": null
       },
@@ -806,7 +823,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 40.9,
+        "forecasting": 41.1,
         "anomaly_detection": null,
         "classification": null
       },
@@ -824,7 +841,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": false,
       "scores": {
         "overall": null,
-        "forecasting": 63.2,
+        "forecasting": 63.4,
         "anomaly_detection": null,
         "classification": null
       },
@@ -878,7 +895,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": false,
       "scores": {
         "overall": null,
-        "forecasting": 76.0,
+        "forecasting": 76.1,
         "anomaly_detection": null,
         "classification": null
       },
@@ -974,7 +991,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 63.2,
+        "forecasting": 63.3,
         "anomaly_detection": null,
         "classification": null
       },
@@ -1029,7 +1046,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 18.2,
+        "forecasting": 18.1,
         "anomaly_detection": null,
         "classification": null
       },
@@ -1049,7 +1066,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 40.8,
+        "forecasting": 41.1,
         "anomaly_detection": null,
         "classification": null
       },
@@ -1067,7 +1084,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 54.4,
+        "forecasting": 54.5,
         "anomaly_detection": null,
         "classification": null
       },
@@ -1087,7 +1104,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": 36.9,
-        "forecasting": 63.2,
+        "forecasting": 63.3,
         "anomaly_detection": 21.1,
         "classification": 26.3
       },
@@ -1133,7 +1150,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 55.1,
+        "forecasting": 55.2,
         "anomaly_detection": null,
         "classification": null
       },
@@ -1186,7 +1203,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 18.8,
+        "forecasting": 18.7,
         "anomaly_detection": null,
         "classification": null
       },
@@ -1222,8 +1239,8 @@ window.LEADERBOARD_DATA = {
       "url": "https://huggingface.co/Tafsut-FM/Tafsut-Synth",
       "open_weights": true,
       "scores": {
-        "overall": 44.4,
-        "forecasting": 49.0,
+        "overall": 44.5,
+        "forecasting": 49.3,
         "anomaly_detection": 31.6,
         "classification": 52.6
       },
@@ -1355,7 +1372,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 35.7,
+        "forecasting": 35.9,
         "anomaly_detection": null,
         "classification": null
       },
@@ -1394,7 +1411,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 19.7,
+        "forecasting": 19.6,
         "anomaly_detection": null,
         "classification": null
       },
@@ -1597,7 +1614,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 36.2,
+        "forecasting": 36.4,
         "anomaly_detection": null,
         "classification": null
       },
@@ -1681,7 +1698,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 51.7,
+        "forecasting": 51.8,
         "anomaly_detection": null,
         "classification": null
       },
@@ -1702,7 +1719,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 72.5,
+        "forecasting": 72.6,
         "anomaly_detection": null,
         "classification": null
       },
@@ -1722,7 +1739,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 40.5,
+        "forecasting": 40.4,
         "anomaly_detection": null,
         "classification": null
       },
@@ -1824,7 +1841,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 9.4,
+        "forecasting": 9.3,
         "anomaly_detection": null,
         "classification": null
       },
@@ -1894,7 +1911,7 @@ window.LEADERBOARD_DATA = {
       "open_weights": true,
       "scores": {
         "overall": null,
-        "forecasting": 88.0,
+        "forecasting": 88.1,
         "anomaly_detection": null,
         "classification": null
       },

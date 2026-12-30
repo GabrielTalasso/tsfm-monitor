@@ -577,6 +577,7 @@ thead button:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
+  max-width: 100%;
 }
 
 .filter label {
@@ -595,7 +596,7 @@ thead button:focus-visible {
   font: inherit;
 }
 
-/* Columns, in order: model, organization, date, task, size, open weights,
+/* Columns, in order: model, organization, date, task, domain, size, open weights,
    architecture, training data, what is different. Slightly smaller text, so that
    every column fits a laptop screen. */
 #models {
@@ -618,11 +619,11 @@ thead button:focus-visible {
   min-width: 0;
 }
 
-#models :is(td, th):is(:nth-child(7), :nth-child(8)) {
+#models :is(td, th):is(:nth-child(8), :nth-child(9)) {
   min-width: 11rem;
 }
 
-#models :is(td, th):nth-child(9) {
+#models :is(td, th):nth-child(10) {
   min-width: 20rem;
 }
 

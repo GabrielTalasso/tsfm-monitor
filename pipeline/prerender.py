@@ -2,7 +2,7 @@
 
 Run from the repository root:  python3 -m pipeline.prerender
 Run it after every change to data/leaderboard.js, data/timeline.js, data/features.js,
-data/news.js or data/i18n/*.js. With a language code (python3 -m pipeline.prerender pt), it writes only
+data/news.js, data/model-sources.csv or data/i18n/*.js. With a language code (python3 -m pipeline.prerender pt), it writes only
 the pages of that language, and not robots.txt or sitemap.xml.
 
 Most AI crawlers (ChatGPT, Claude, Perplexity) do not run JavaScript, so they only see
@@ -314,6 +314,24 @@ def leaderboard_tasks(board: dict) -> str:
     return "\n".join(sections)
 
 
+def model_sources() -> str:
+    """Where the models come from: the lists used to find them, then the pages where the values are read."""
+    with (DATA / "model-sources.csv").open(newline="") as file:
+        sources = list(csv.DictReader(file))
+    groups = {"list": t("Lists used to find models"), "primary": t("Pages where the values are read")}
+    if unknown := {s["kind"] for s in sources} - set(groups):
+        raise SystemExit(f"Unknown kind in data/model-sources.csv: {', '.join(sorted(unknown))}.")
+    bodies = []
+    for kind, title in groups.items():
+        rows = "\n".join(
+            f'<tr><th scope="row" class="wrap">{link(s["url"], t_name(s["name"]))}</th>'
+            f'<td>{escape(t_name(s["maintainer"]))}</td><td class="wrap">{escape(t(s["covers"]))}</td>'
+            f'<td>{time_tag(s["retrieved"]) if s["retrieved"] else missing(t("Unknown"))}</td></tr>'
+            for s in sources if s["kind"] == kind)
+        bodies.append(f'<tbody>\n<tr><th scope="rowgroup" colspan="4" class="muted">{escape(title)}</th></tr>\n{rows}\n</tbody>')
+    return "\n".join(bodies)
+
+
 def leaderboard_sources(board: dict) -> str:
     names = {task["id"]: t(task["name"]) for task in board["tasks"]}
     return "\n".join(
@@ -346,8 +364,8 @@ def models_table(features: dict) -> str:
         f'<th scope="col"{extra}>{t(name)}{mark}</th>' for name, extra, mark in [
             ("Model", ' class="sticky"', arrow), ("Organization", "", arrow),
             ("Released", ' aria-sort="descending"', '<span aria-hidden="true">&nbsp;▼</span>'),
-            ("Primary task", "", arrow), ("Parameters", "", arrow), ("Open weights", ' class="center"', arrow),
-            ("Architecture", "", arrow),
+            ("Primary task", "", arrow), ("Domain", "", arrow), ("Parameters", "", arrow),
+            ("Open weights", ' class="center"', arrow), ("Architecture", "", arrow),
             ("Training data", "", arrow), ("What is different, according to its authors", "", "")])
     ordered = sorted(sorted(features["releases"], key=lambda m: name_key(m["name"])),
                      key=lambda m: m["date"] or "", reverse=True)
@@ -360,6 +378,7 @@ def models_table(features: dict) -> str:
             f'<th scope="row" class="sticky">{link(m["url"], m["name"])}</th>'
             f'<td>{escape(t_name(m["organization"])) if m["organization"] else none}</td>'
             f'<td>{time_tag(m["date"]) if m["date"] else none}</td><td>{text(m["primary_task"])}</td>'
+            f'<td>{text(m["domain"])}</td>'
             f'<td>{", ".join(map(format_size, m["parameters"])) or none}</td><td class="center">{open_weights}</td>'
             f'{two_lines(m["architecture"], m["architecture_detail"])}{two_lines(m["training_mix"], m["training_data"])}'
             f'<td>{text(m["highlight"])}</td></tr>')
@@ -603,7 +622,7 @@ def write_pages(code: str, board: dict, timeline: dict, features: dict, news: di
         "timeline": {"cards": timeline_cards(timeline), "count": str(len(timeline["models"]))},
         "leaderboard": {"summary": leaderboard_summary(board), "table": leaderboard_table(board), "tasks": leaderboard_tasks(board),
                         "sources": leaderboard_sources(board)},
-        "models": {"table": models_table(features)},
+        "models": {"table": models_table(features), "model-sources": model_sources()},
         "news": {"news": news_cards(news)},
         "about": {},
     }

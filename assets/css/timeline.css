@@ -100,6 +100,12 @@
   stroke-dasharray: 4 3;
 }
 
+/* The forecast's 10% to 90% range. */
+.dots-range {
+  fill: var(--color-line);
+  fill-opacity: 0.35;
+}
+
 /* Joins a name to its dot. */
 .dots-lead {
   position: absolute;

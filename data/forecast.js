@@ -14,21 +14,21 @@ window.FORECAST_DATA = {
   "months": [
     {
       "month": "2027-01",
-      "median": 165.0,
-      "low": 158.0,
-      "high": 175.0
+      "median": 204.0,
+      "low": 197.0,
+      "high": 213.0
     },
     {
       "month": "2027-02",
-      "median": 181.0,
-      "low": 168.0,
-      "high": 201.0
+      "median": 226.0,
+      "low": 212.0,
+      "high": 243.0
     },
     {
       "month": "2027-03",
-      "median": 198.0,
-      "low": 179.0,
-      "high": 228.0
+      "median": 248.0,
+      "low": 227.0,
+      "high": 276.0
     }
   ]
 };

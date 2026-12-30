@@ -229,3 +229,51 @@ zeus,Zeus,,GestaltCog Lab @ ICT,,https://huggingface.co/GestaltCog/zeus,yes,2026
 zitra-core-3.5,Zitra-Core-3.5,Zitra,Zitra,tomcupr/Zitra-Core-3.5,https://huggingface.co/tomcupr/Zitra-Core-3.5,yes,2026-12-20,255614293,"config.json, num_parameters (cards: 256M and 3.52B)"
 zitra-core-v3,Zitra-Core-v3,Zitra,Zitra,tomcupr/Zitra-Core-v3,https://huggingface.co/tomcupr/Zitra-Core-v3,yes,2026-12-30,256000000,"config.json, num_parameters, and model card (256M)"
 zitra-titan-3.5,Zitra-Titan-3.5,Zitra,Zitra,tomcupr/Zitra-Titan-3.5,https://huggingface.co/tomcupr/Zitra-Titan-3.5,yes,2026-12-20,3516113317,"config.json, num_parameters (cards: 256M and 3.52B)"
+horai,HORAI,,East China Normal University and Huawei,DecisionIntelligence/HORAI,https://huggingface.co/DecisionIntelligence/HORAI,yes,2026-12-30,955000000,"paper, Table 13 (955M, including the text and image encoders)"
+kumo-anomaly,Kumo-Anomaly,,NVIDIA,nvidia/Kumo-Anomaly,https://huggingface.co/nvidia/Kumo-Anomaly,yes,2026-12-30,8000000,model card (8 million)
+flame-small,FLAME Small,FLAME,East China Normal University,DecisionIntelligence/FLAME,https://huggingface.co/DecisionIntelligence/FLAME,yes,2026-12-30,2000000,"model card and paper, Table 8 (2M)"
+flame-base,FLAME Base,FLAME,East China Normal University,DecisionIntelligence/FLAME,https://huggingface.co/DecisionIntelligence/FLAME/tree/FLAME_Base,yes,2026-12-30,6000000,"model card and paper, Table 8 (6M)"
+flame-large,FLAME Large,FLAME,East China Normal University,DecisionIntelligence/FLAME,https://huggingface.co/DecisionIntelligence/FLAME/tree/FLAME_Large,yes,2026-12-30,10000000,"model card and paper, Table 8 (10M)"
+symtime,SymTime,,Xidian University,FlowVortex/SymTime,https://huggingface.co/FlowVortex/SymTime,yes,2026-12-30,19000000,"paper 2510.08445, Table 16 (time series encoder, 19M)"
+tabpfn-3.5,TabPFN-3.5,TabPFN,Prior Labs,Prior-Labs/tabpfn_3_5,https://huggingface.co/Prior-Labs/tabpfn_3_5,yes,2026-12-30,220000000,"TabPFN-3.5 report 2609.17895, table of releases (220 M)"
+visionts,VisionTS,VisionTS,Zhejiang University,,https://github.com/Keytoyze/VisionTS,yes,2026-12-30,112000000,"paper, Table 3 (112M, the default Base size)"
+aurora-x,Aurora-X,,East China Normal University,,https://arxiv.org/abs/2609.31038,no,2026-12-30,1050000000,"paper, Figure 2 (1.05B total parameters)"
+olivia-b,Olivia-B,Olivia,Beijing Institute of Technology and others,,https://github.com/TSTS13/Olivia,no,2026-12-30,5100000,"paper, comparison with SEMPO (5.1M, context of 512)"
+olivia-e,Olivia-E,Olivia,Beijing Institute of Technology and others,,https://github.com/TSTS13/Olivia,no,2026-12-30,6300000,"paper, comparison with SEMPO (6.3M, context of 1024)"
+olivia-a,Olivia-A,Olivia,Beijing Institute of Technology and others,,https://github.com/TSTS13/Olivia,no,2026-12-30,9600000,"paper, comparison with SEMPO (9.6M, context of 1536)"
+flowtsfm,FlowTSFM,,Huawei Noah's Ark Lab and others,,https://arxiv.org/abs/2609.13640,no,2026-12-30,38845536,"paper, Table 3 (38,845,536)"
+wavemoe,WaveMoE,,"Sun Yat-sen University, Xiaomi and National University of Singapore",,https://arxiv.org/abs/2604.10544,no,2026-12-30,226000000,"paper, Table 1 (226M total, 100M activated)"
+kairos-non-autoregressive,KAIROS (non-autoregressive),,Chinese Academy of Sciences and Durham University,,https://github.com/Day333/Kairos,no,2026-12-30,130000000,"paper, section Zero-shot across Benchmarks (130M)"
+baguan-ts,Baguan-TS,,Alibaba,,https://arxiv.org/abs/2603.17439,no,2026-12-30,22400000,"paper, appendix A.1 (22.4 million)"
+timesbert,TimesBERT,,Tsinghua University,,https://arxiv.org/abs/2502.21245,no,2026-12-30,85600000,"paper, appendix A.1 (85.6M)"
+kronos-mini,Kronos-mini,Kronos,Tsinghua University,NeoQuasar/Kronos-mini,https://huggingface.co/NeoQuasar/Kronos-mini,yes,2026-12-30,4100000,"GitHub README, table Model Zoo (4.1M)"
+kronos-small,Kronos-small,Kronos,Tsinghua University,NeoQuasar/Kronos-small,https://huggingface.co/NeoQuasar/Kronos-small,yes,2026-12-30,24700000,"GitHub README, table Model Zoo (24.7M)"
+kronos-base,Kronos-base,Kronos,Tsinghua University,NeoQuasar/Kronos-base,https://huggingface.co/NeoQuasar/Kronos-base,yes,2026-12-30,102300000,"GitHub README, table Model Zoo (102.3M)"
+kronos-large,Kronos-large,Kronos,Tsinghua University,,https://github.com/shiyu-coder/Kronos,no,2026-12-30,499200000,"GitHub README, table Model Zoo (499.2M); paper, Table 1"
+exaone-forecast-finance-1.0,EXAONE Forecast for Finance 1.0,,LG AI Research,LG-AI-Research/EXAONE-Forecast-for-Finance-1.0,https://huggingface.co/LG-AI-Research/EXAONE-Forecast-for-Finance-1.0,yes,2026-12-30,202000000,model card and technical report (202M)
+exaone-forecast-demand-1.0,EXAONE Forecast for Demand 1.0,,LG AI Research,LG-AI-Research/EXAONE-Forecast-for-Demand-1.0,https://huggingface.co/LG-AI-Research/EXAONE-Forecast-for-Demand-1.0,yes,2026-12-30,348000000,"model card (348M: backbone 312M, adapter and router 36M)"
+kit-s,KiT-S,KiT,"University of California, Los Angeles and Southeast University",,https://github.com/Luciferbobo/KiT,no,2026-12-30,31000000,"paper, Table 3 (31.0M)"
+kit-m,KiT-M,KiT,"University of California, Los Angeles and Southeast University",,https://github.com/Luciferbobo/KiT,no,2026-12-30,101000000,"paper, Table 3 (101.0M)"
+kit-l,KiT-L,KiT,"University of California, Los Angeles and Southeast University",Lucifer744/KiT_model,https://huggingface.co/Lucifer744/KiT_model,yes,2026-12-30,283700000,"paper, Table 3 (283.7M)"
+macrocast,MacroCast,,Queen Mary University of London and Brandeis University,shubhranshu/MacroCast,https://huggingface.co/shubhranshu/MacroCast,yes,2026-12-30,1200000,model card (~1.2M; the paper says approximately one million)
+windfm,WindFM,,North China Electric Power University and Tsinghua University,NeoQuasar/WindFM,https://huggingface.co/NeoQuasar/WindFM,yes,2026-12-30,8100000,paper and GitHub README (8.1M)
+outagedit,OutageDiT,,Georgia Institute of Technology and Argonne National Laboratory,,https://arxiv.org/abs/2609.01896,no,2026-12-30,183460000,"paper, Table 3 (183.46M)"
+soter,SOTER,,"Zhejiang University, Shanghai Innovation Institute, Fudan University and others",SII-fkchen/SOTER,https://huggingface.co/SII-fkchen/SOTER,yes,2026-12-30,113386368,safetensors.total on Hugging Face; model card (113.4M; the paper says 49.79M)
+tspfn,TSPFN,,"Sorbonne Université, Inria, INSA-Lyon and others",,https://github.com/Jeremstym/TSPFN,yes,2026-12-30,,
+chronicle,Chronicle,,InertialAI and Queen's University,InertialAI/Chronicle,https://huggingface.co/InertialAI/Chronicle,yes,2026-12-30,324000000,model card and paper (324M)
+timebraid-1.2b,TimeBraid-1.2B,TimeBraid,"University of California San Diego, University of Southern California and Aether AI",,https://arxiv.org/abs/2609.29792,no,2026-12-30,1205000000,"paper, Table 10 (1.205B)"
+timebraid-2.5b,TimeBraid-2.5B,TimeBraid,"University of California San Diego, University of Southern California and Aether AI",XinyueWangg/TimeBraid-2.5B,https://huggingface.co/XinyueWangg/TimeBraid-2.5B,yes,2026-12-30,2497200576,"model card (2,497,200,576)"
+timebraid-6.7b,TimeBraid-6.7B,TimeBraid,"University of California San Diego, University of Southern California and Aether AI",,https://arxiv.org/abs/2609.29792,no,2026-12-30,6676000000,"paper, Table 10 (6.676B)"
+chattime-1-7b-base,ChatTime-1-7B-Base,ChatTime,"Beijing University of Posts and Telecommunications, Pengcheng Laboratory and China Unicom",ChengsenWang/ChatTime-1-7B-Base,https://huggingface.co/ChengsenWang/ChatTime-1-7B-Base,yes,2026-12-30,7000000000,"model name (7B; the weights hold 6,820,343,808)"
+chattime-1-7b-chat,ChatTime-1-7B-Chat,ChatTime,"Beijing University of Posts and Telecommunications, Pengcheng Laboratory and China Unicom",ChengsenWang/ChatTime-1-7B-Chat,https://huggingface.co/ChengsenWang/ChatTime-1-7B-Chat,yes,2026-12-30,7000000000,"model name (7B; the weights hold 6,820,343,808)"
+flowstate-r1.1,FlowState r1.1,FlowState,IBM Research,ibm-research/flowstate,https://huggingface.co/ibm-research/flowstate/tree/r1.1,yes,2026-12-30,18524928,"number of parameters in the weights file of branch r1.1 (18,524,928; model card: 18.5M)"
+granite-flowstate-r1.1,Granite FlowState r1.1,FlowState,IBM Research,ibm-granite/granite-timeseries-flowstate-r1,https://huggingface.co/ibm-granite/granite-timeseries-flowstate-r1/tree/r1.1,yes,2026-12-30,18524928,"number of parameters in the weights file of branch r1.1 (18,524,928; model card: 18.5M)"
+ttm-r2.1,TTM-R2.1,TTM,IBM Research,ibm-granite/granite-timeseries-ttm-r2,https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2/tree/512-96-ft-r2.1,yes,2026-12-30,855100,"number of parameters in the weights file of branch 512-96-ft-r2.1; four versions checked hold from 70,972 to 860,620"
+timesfm-icf,TimesFM-ICF,TimesFM,Google Research,,https://arxiv.org/abs/2410.24087,no,2026-12-30,,
+timesfm-fin,TimesFM-Fin,,Preferred Networks,pfnet/timesfm-1.0-200m-fin,https://huggingface.co/pfnet/timesfm-1.0-200m-fin,yes,2026-12-30,200000000,model name; paper: based on the 200M TimesFM
+taildart,TailDART,,Nanyang Technological University and A*STAR,,https://github.com/jjchat/taildart,yes,2026-12-30,2680000,paper (2.68 million parameters)
+freqcondnorm,FreqCondNorm,,"CentraleSupélec, Université Paris-Saclay",,https://arxiv.org/abs/2609.20535,no,2026-12-30,,
+timeomni-vl,TimeOmni-VL,,"Griffith University, Zhejiang University, NVIDIA and others",TimeOmni-VL/TimeOmni-VL,https://huggingface.co/TimeOmni-VL/TimeOmni-VL,yes,2026-12-30,14607260128,number of parameters in the weights files (safetensors total)
+migas-1.5,Migas 1.5,,Synthefy,Synthefy/migas-1.5,https://huggingface.co/Synthefy/migas-1.5,yes,2026-12-30,,
+timeomni-o1,TimeOmni-o1,,Tsinghua University and Shanghai Artificial Intelligence Laboratory,,https://github.com/OpenTSLab/TimeOmni-o1,no,2026-12-30,,
+tabpfn-4,TabPFN-4,TabPFN,Prior Labs,,https://docs.priorlabs.ai/changelog/tabpfn-4,no,2026-12-30,,

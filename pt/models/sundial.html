@@ -27,10 +27,10 @@
     <link rel="icon" href="../../favicon.ico" sizes="48x48">
     <link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
     <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
-    <link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-30i">
-    <script src="../../assets/js/theme.js?v=2026-12-30i"></script>
-    <script src="../../data/i18n/pt.js?v=2026-12-30i" defer></script>
-    <script src="../../assets/js/analytics.js?v=2026-12-30i" defer></script>
+    <link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-30k">
+    <script src="../../assets/js/theme.js?v=2026-12-30k"></script>
+    <script src="../../data/i18n/pt.js?v=2026-12-30k" defer></script>
+    <script src="../../assets/js/analytics.js?v=2026-12-30k" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Pular para o conteúdo</a>
@@ -69,13 +69,13 @@
 <p>Pontuações de 0 a 100; quanto maior, melhor. Entre parênteses, a posição entre todos os modelos do leaderboard.</p>
 <div class="table-scroll"><table aria-labelledby="scores-heading"><thead><tr><th scope="col" class="sticky">Modelo</th><th scope="col" class="number">Previsão</th><th scope="col" class="number">Detecção de anomalias</th><th scope="col" class="number">Classificação</th><th scope="col" class="number">Geral</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="sticky"><a href="https://huggingface.co/thuml/sundial-base-128m">Sundial Base 128M</a></th><td class="number">18,2 <span class="muted">(#60)</span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/thuml/sundial-base-128m">Sundial Base 128M</a></th><td class="number">18,1 <span class="muted">(#61)</span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td></tr>
 </tbody></table></div>
 <h3 id="by-source-heading">Previsão, por leaderboard</h3>
 <p>A posição em cada leaderboard, entre os modelos fundacionais, de 100 (primeiro) a 0 (último).</p>
 <div class="table-scroll"><table aria-labelledby="by-source-heading"><thead><tr><th scope="col" class="sticky">Modelo</th><th scope="col" class="number"><a href="https://huggingface.co/spaces/autogluon/fev-bench">fev-bench</a></th><th scope="col" class="number"><a href="https://huggingface.co/spaces/Salesforce/GIFT-Eval">GIFT-Eval</a></th><th scope="col" class="number"><a href="https://huggingface.co/spaces/Real-TSF/TIME-leaderboard">TIME</a></th><th scope="col" class="number"><a href="https://ts-arena.live/">TS-Arena</a></th></tr></thead>
 <tbody>
-<tr><th scope="row" class="sticky"><a href="https://huggingface.co/thuml/sundial-base-128m">Sundial Base 128M</a></th><td class="number">0,0</td><td class="number">27,0</td><td class="number">9,1</td><td class="number">36,6</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/thuml/sundial-base-128m">Sundial Base 128M</a></th><td class="number">0,0</td><td class="number">26,8</td><td class="number">9,1</td><td class="number">36,6</td></tr>
 </tbody></table></div>
 
 <p class="section-note">Resultados obtidos até 2026-12-28. <a href="../about.html">Como funcionam as pontuações</a>. <a href="../leaderboard.html">Leaderboard completo</a>.</p>
@@ -85,9 +85,9 @@
       <section class="panel is-wide" aria-labelledby="models-heading">
       <h2 id="models-heading">Características dos modelos</h2>
       <div class="panel-body">
-      <div class="table-scroll"><table id="models" aria-labelledby="models-heading"><thead><tr><th scope="col" class="sticky">Modelo<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Organização<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" aria-sort="descending">Lançamento<span aria-hidden="true">&nbsp;▼</span></th><th scope="col">Tarefa principal<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Parâmetros<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" class="center">Pesos abertos<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Arquitetura<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Dados de treino<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Diferencial, segundo os autores</th></tr></thead>
+      <div class="table-scroll"><table id="models" aria-labelledby="models-heading"><thead><tr><th scope="col" class="sticky">Modelo<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Organização<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" aria-sort="descending">Lançamento<span aria-hidden="true">&nbsp;▼</span></th><th scope="col">Tarefa principal<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Domínio<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Parâmetros<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" class="center">Pesos abertos<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Arquitetura<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Dados de treino<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Diferencial, segundo os autores</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="sticky"><a href="https://huggingface.co/thuml/sundial-base-128m">Sundial Base 128M</a></th><td>Tsinghua University</td><td><time datetime="2025-05-13">2025-05-13</time></td><td>Previsão</td><td>128M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td>Transformer, só decoder<span class="cell-detail">12 camadas, patches de 16 passos, saída por flow matching (TimeFlow Loss)</span></td><td>Reais e sintéticos<span class="cell-detail">TimeBench: 1,032 trilhão de pontos, 99,95% reais (principalmente dados meteorológicos ERA5) e 0,05% sintéticos</span></td><td>Apresentado como modelo generativo: aprende a distribuição do próximo patch por flow matching, sem converter valores em tokens discretos nem supor uma distribuição, e amostra vários futuros possíveis.</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/thuml/sundial-base-128m">Sundial Base 128M</a></th><td>Tsinghua University</td><td><time datetime="2025-05-13">2025-05-13</time></td><td>Previsão</td><td>Geral</td><td>128M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td>Transformer, só decoder<span class="cell-detail">12 camadas, patches de 16 passos, saída por flow matching (TimeFlow Loss)</span></td><td>Reais e sintéticos<span class="cell-detail">TimeBench: 1,032 trilhão de pontos, 99,95% reais (principalmente dados meteorológicos ERA5) e 0,05% sintéticos</span></td><td>Apresentado como modelo generativo: aprende a distribuição do próximo patch por flow matching, sem converter valores em tokens discretos nem supor uma distribuição, e amostra vários futuros possíveis.</td></tr>
 </tbody></table></div>
       </div>
       </section>
@@ -102,7 +102,7 @@
 <li><p class="release-name"><a href="../models/timestral.html">Timestral</a></p><p class="release-meta">Mistral AI</p><p>Lançamento mais recente: Timestral, <time datetime="2026-10-14">2026-10-14</time></p></li>
 <li><p class="release-name"><a href="../models/tirex.html">TiRex</a></p><p class="release-meta">NX-AI</p><p>Lançamento mais recente: TiRex-2 (fev-bench checkpoint), <time datetime="2026-06-25">2026-06-25</time></p></li>
 <li><p class="release-name"><a href="../models/t0.html">t0</a></p><p class="release-meta">The Forecasting Company</p><p>Lançamento mais recente: t0-gamma, <time datetime="2026-10-12">2026-10-12</time></p></li>
-<li><p class="release-name"><a href="../models/flowstate.html">FlowState</a></p><p class="release-meta">IBM Research</p><p>Lançamento mais recente: FlowState, <time datetime="2025-09-10">2025-09-10</time></p></li>
+<li><p class="release-name"><a href="../models/flowstate.html">FlowState</a></p><p class="release-meta">IBM Research</p><p>Lançamento mais recente: FlowState r1.1, <time datetime="2026-03-16">2026-03-16</time></p></li>
 <li><p class="release-name"><a href="../models/ttm.html">TTM</a></p><p class="release-meta">IBM Research</p><p>Lançamento mais recente: TTM-R3, <time datetime="2026-02-09">2026-02-09</time></p></li>
       </ul>
       </section>

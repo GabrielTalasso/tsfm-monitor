@@ -10,6 +10,17 @@ window.FEATURES_DATA = {
     "Representation learning",
     "Several tasks"
   ],
+  "domains": [
+    "General",
+    "Finance",
+    "Economics",
+    "Demand and retail",
+    "Energy",
+    "Health",
+    "Industry and physical systems",
+    "IT monitoring",
+    "Telecommunications"
+  ],
   "architectures": [
     "Transformer, encoder-only",
     "Transformer, decoder-only",
@@ -33,6 +44,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/chenguanqiao55/TydFlow-1.0",
       "date": "2026-12-27",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         18862609,
         52750961,
@@ -55,6 +67,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/IUseAMouse/TimeSSM-2",
       "date": "2026-12-26",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         9622576
       ],
@@ -74,6 +87,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/gredio/goia-ts-anomalies-nano-v0",
       "date": "2026-12-22",
       "primary_task": "Anomaly detection",
+      "domain": "General",
       "parameters": [
         1248792
       ],
@@ -93,6 +107,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/forecast-intelligence-labs/IJON-0.0",
       "date": "2026-12-22",
       "primary_task": "Forecasting",
+      "domain": "Demand and retail",
       "parameters": [],
       "open_weights": false,
       "architecture": null,
@@ -110,6 +125,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/theylor999/Utopia",
       "date": "2026-12-19",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [],
       "open_weights": false,
       "architecture": null,
@@ -127,6 +143,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/vilhess/PatchFM-2",
       "date": "2026-12-17",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         75500000
       ],
@@ -146,6 +163,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/amazon/chronos-3-synth-large",
       "date": "2026-12-18",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         24742254,
         46430990,
@@ -169,6 +187,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/ytuing/NiTSFM",
       "date": "2026-12-18",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         300000000
       ],
@@ -188,6 +207,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/EINK/MiMS-Mix-128M",
       "date": "2026-12-18",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         128000000
       ],
@@ -207,6 +227,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/MIRA-Mode/MIRA-1215",
       "date": "2026-12-15",
       "primary_task": "Forecasting",
+      "domain": "Health",
       "parameters": [
         458000000
       ],
@@ -226,6 +247,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/yyyang0/VETime_tsb-ad",
       "date": "2026-12-13",
       "primary_task": "Anomaly detection",
+      "domain": "General",
       "parameters": [
         157960000
       ],
@@ -245,6 +267,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/taharnbl/TS-ICL",
       "date": "2026-12-08",
       "primary_task": "Several tasks",
+      "domain": "General",
       "parameters": [
         39000000
       ],
@@ -264,6 +287,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Forgis/saturn-20m",
       "date": "2026-12-04",
       "primary_task": "Representation learning",
+      "domain": "Industry and physical systems",
       "parameters": [
         972768,
         10625600,
@@ -285,6 +309,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/vilhess/patch-anomaly-detector",
       "date": "2026-11-24",
       "primary_task": "Anomaly detection",
+      "domain": "General",
       "parameters": [
         8000000
       ],
@@ -304,6 +329,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/thu-sail-lab/Anlu",
       "date": "2026-11-19",
       "primary_task": "Anomaly detection",
+      "domain": "General",
       "parameters": [
         94863243
       ],
@@ -323,6 +349,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/amazon/chronos-3-large",
       "date": "2026-11-27",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         25000000,
         46000000,
@@ -346,6 +373,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/yhatlabs/ChakraTS",
       "date": "2026-10-02",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [],
       "open_weights": false,
       "architecture": null,
@@ -363,6 +391,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/yhatlabs/ChakraTS-OS-10M",
       "date": "2026-11-20",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         10600000
       ],
@@ -382,6 +411,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/h2oai/timeh2o-v1",
       "date": "2026-10-11",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         5800000,
         108800000
@@ -402,6 +432,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/ContinuousIntelligence/ci-proto",
       "date": "2026-11-11",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         167190592
       ],
@@ -421,6 +452,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/tomcupr/Zitra-Titan-3.5",
       "date": "2026-11-28",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         255614293,
         3516113317
@@ -441,6 +473,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/mistralai/Timestral-209M",
       "date": "2026-10-14",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         5000000,
         28000000,
@@ -463,6 +496,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/abel-lab/simons-297m",
       "date": "2026-10-29",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         25100000,
         60300000,
@@ -485,6 +519,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/DecisionIntelligence/QiYao-M",
       "date": "2026-09-28",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         375630000
       ],
@@ -504,6 +539,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Datadog/Toto-2.0-2.5B",
       "date": "2026-04-14",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         4000000,
         22000000,
@@ -527,6 +563,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/anishsaha/iamtime-base-forecast",
       "date": "2026-09-25",
       "primary_task": "Several tasks",
+      "domain": "General",
       "parameters": [
         300000000
       ],
@@ -546,6 +583,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/theforecastingcompany/t0-alpha",
       "date": "2026-06-09",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         102000000
       ],
@@ -565,6 +603,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/theforecastingcompany/t0-beta",
       "date": "2026-09-16",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         256000000
       ],
@@ -584,6 +623,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/theforecastingcompany/t0-gamma",
       "date": "2026-10-12",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         256000000
       ],
@@ -603,6 +643,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/amazon/chronos-2",
       "date": "2025-10-30",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         120000000
       ],
@@ -622,6 +663,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/paris-noah/Tabby",
       "date": "2026-09-10",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         145840000,
         146700000
@@ -642,6 +684,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/NX-AI/TiRex",
       "date": "2025-05-26",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         35000000
       ],
@@ -661,6 +704,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/NX-AI/TiRex-1.1-gifteval",
       "date": "2025-10-06",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         35000000
       ],
@@ -680,6 +724,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/NX-AI/TiRex-2",
       "date": "2026-06-16",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         82501744
       ],
@@ -699,6 +744,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/google/timesfm-3.0-pytorch",
       "date": "2026-08-24",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         330000000
       ],
@@ -718,6 +764,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/google/timesfm-2.5-200m-pytorch",
       "date": "2025-09-02",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         200000000
       ],
@@ -737,6 +784,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/google/timesfm-2.0-500m-pytorch",
       "date": "2024-12-24",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         500000000
       ],
@@ -756,6 +804,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/google/timesfm-1.0-200m",
       "date": "2024-05-03",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         200000000
       ],
@@ -775,6 +824,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Tafsut-FM/Tafsut-Synth",
       "date": "2026-11-29",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         102903234
       ],
@@ -794,6 +844,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-flowstate-r1",
       "date": "2025-09-10",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         9069312
       ],
@@ -813,6 +864,7 @@ window.FEATURES_DATA = {
       "url": "https://www.modelscope.cn/models/q935499957/HART-36M",
       "date": "2026-10-12",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         36000000
       ],
@@ -832,6 +884,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Prior-Labs/tabpfn_3",
       "date": "2026-05-05",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         58000000
       ],
@@ -851,6 +904,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/PriorLabs/tabpfn-time-series",
       "date": "2025-01-05",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         11000000
       ],
@@ -870,6 +924,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/ibm-research/patchtst-fm-r1",
       "date": "2026-02-02",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         260000000
       ],
@@ -889,6 +944,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/mldi-lab/kairos_50m",
       "date": "2025-09-30",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         10000000,
         23000000,
@@ -910,6 +966,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/bytedance-research/Timer-S1",
       "date": "2026-04-09",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         8300000000
       ],
@@ -929,6 +986,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Salesforce/moirai-2.0-R-small",
       "date": "2025-08-06",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         11400000
       ],
@@ -948,6 +1006,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Salesforce/moirai-1.1-R-large",
       "date": "2024-06-14",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         13827528,
         91357728,
@@ -969,6 +1028,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/amazon/chronos-bolt-base",
       "date": "2024-11-25",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         9000000,
         21000000,
@@ -991,6 +1051,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/thuml/sundial-base-128m",
       "date": "2025-05-13",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         128000000
       ],
@@ -1010,6 +1071,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Maple728/TimeMoE-200M",
       "date": "2024-09-21",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         113000000,
         453000000
@@ -1030,6 +1092,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-ttm-r1",
       "date": "2024-04-05",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         805280
       ],
@@ -1049,6 +1112,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2",
       "date": "2024-10-08",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         805280
       ],
@@ -1057,7 +1121,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "TSMixer blocks (MLP with gated attention), one model per context and horizon",
       "training_mix": "Only real",
       "training_points": null,
-      "training_data": "About 700M real samples from public datasets (Monash, traffic); 1B for version r2.1",
+      "training_data": "About 700M real samples from public datasets (Monash, traffic)",
       "training_amount": true,
       "highlight": "Its model card says these are small, focused models instead of one large model, trained on more data than R1 (about 700M samples against 250M).",
       "on_leaderboard": true
@@ -1068,6 +1132,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Datadog/Toto-Open-Base-1.0",
       "date": "2025-04-30",
       "primary_task": "Forecasting",
+      "domain": "IT monitoring",
       "parameters": [
         151000000
       ],
@@ -1087,6 +1152,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/FlowVortex/LiteSpecFormer-1.0-36M",
       "date": "2026-03-22",
       "primary_task": "Forecasting",
+      "domain": "Telecommunications",
       "parameters": [
         36000000
       ],
@@ -1106,6 +1172,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/ztxtech/fracast-0",
       "date": "2026-09-21",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         85001
       ],
@@ -1125,6 +1192,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/taharnbl/ts-icl",
       "date": "2026-06-14",
       "primary_task": "Several tasks",
+      "domain": "General",
       "parameters": [
         27000000
       ],
@@ -1144,6 +1212,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/c3aiia3c/CHARM",
       "date": "2026-06-30",
       "primary_task": "Representation learning",
+      "domain": "General",
       "parameters": [
         63300000
       ],
@@ -1163,6 +1232,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/thu-sail-lab/Time-RCD",
       "date": "2025-10-18",
       "primary_task": "Anomaly detection",
+      "domain": "General",
       "parameters": [
         37056643
       ],
@@ -1182,6 +1252,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-tspulse-r1",
       "date": "2025-06-03",
       "primary_task": "Several tasks",
+      "domain": "General",
       "parameters": [
         1000000
       ],
@@ -1201,6 +1272,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/AutonLab/MOMENT-1-base",
       "date": "2024-10-10",
       "primary_task": "Several tasks",
+      "domain": "General",
       "parameters": [
         40000000,
         125000000
@@ -1221,6 +1293,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/time-series-foundation-models/Lag-Llama",
       "date": "2024-02-07",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         2449299
       ],
@@ -1240,6 +1313,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/amazon/chronos-t5-base",
       "date": "2024-02-21",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         8000000,
         20000000,
@@ -1263,6 +1337,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/JTF2000/ChorusTIC",
       "date": "2026-08-28",
       "primary_task": "Classification",
+      "domain": "General",
       "parameters": [],
       "open_weights": true,
       "architecture": "Transformer",
@@ -1280,6 +1355,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/paris-noah/Mantis-8M",
       "date": "2024-10-04",
       "primary_task": "Classification",
+      "domain": "General",
       "parameters": [
         8000000
       ],
@@ -1299,6 +1375,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/paris-noah/MantisV2",
       "date": "2025-11-27",
       "primary_task": "Classification",
+      "domain": "General",
       "parameters": [
         4200000
       ],
@@ -1318,6 +1395,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/qianlima-lab/UniShape",
       "date": "2025-11-12",
       "primary_task": "Classification",
+      "domain": "General",
       "parameters": [
         3100000
       ],
@@ -1337,6 +1415,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/jingang/TabICL",
       "date": "2025-05-06",
       "primary_task": "Classification",
+      "domain": "General",
       "parameters": [],
       "open_weights": true,
       "architecture": "Transformer",
@@ -1354,6 +1433,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/jingang/TabICL",
       "date": "2026-02-12",
       "primary_task": "Several tasks",
+      "domain": "General",
       "parameters": [],
       "open_weights": true,
       "architecture": "Transformer",
@@ -1371,6 +1451,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/microsoft/NuTime",
       "date": "2024-11-12",
       "primary_task": "Representation learning",
+      "domain": "General",
       "parameters": [],
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
@@ -1388,6 +1469,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Gruzver/Kabosu-0.6M",
       "date": "2026-12-17",
       "primary_task": "Representation learning",
+      "domain": "Industry and physical systems",
       "parameters": [
         615008
       ],
@@ -1407,6 +1489,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/IUseAMouse/TimeJEPA-EBM",
       "date": "2026-10-12",
       "primary_task": "Several tasks",
+      "domain": "General",
       "parameters": [
         1100000
       ],
@@ -1426,6 +1509,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/nvidia/Kumo-Forecast",
       "date": "2026-04-07",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         340000000
       ],
@@ -1445,6 +1529,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/thedatumorg/TSB-AD/commit/627337fdf9ab8471c5521dd741ba009ab2088926",
       "date": "2026-12-10",
       "primary_task": "Anomaly detection",
+      "domain": "Industry and physical systems",
       "parameters": [
         7020000
       ],
@@ -1464,6 +1549,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/SaberaTalukder/TOTEM",
       "date": "2024-02-27",
       "primary_task": "Several tasks",
+      "domain": "General",
       "parameters": [
         345000
       ],
@@ -1483,6 +1569,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/autogluon/chronos-2-synth",
       "date": "2025-11-24",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         118985888
       ],
@@ -1502,6 +1589,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/AutonLab/MOMENT-1-large",
       "date": "2024-05-09",
       "primary_task": "Several tasks",
+      "domain": "General",
       "parameters": [
         385000000
       ],
@@ -1521,6 +1609,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/emiliocantuc/recursive-moirai-2",
       "date": "2026-08-03",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         9100000
       ],
@@ -1540,6 +1629,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Salesforce/moirai-1.0-R-large",
       "date": "2024-02-11",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         13827528,
         91357728,
@@ -1561,6 +1651,7 @@ window.FEATURES_DATA = {
       "url": "https://www.flashmind.com/en/models/pdm",
       "date": "2026-11-01",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         6180000,
         32200000,
@@ -1582,6 +1673,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r1",
       "date": "2026-03-11",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         260000000
       ],
@@ -1601,6 +1693,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r2",
       "date": "2026-08-07",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         385000000
       ],
@@ -1620,6 +1713,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/autogluon/pathfm-300m",
       "date": "2026-10-12",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         124985665,
         300000000
@@ -1640,6 +1734,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/ibm-research/ttm-r3",
       "date": "2026-02-09",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [],
       "open_weights": true,
       "architecture": "MLP or mixer",
@@ -1657,6 +1752,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Tafsut-FM/Tafsut-univariate-base",
       "date": "2026-08-12",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         105315648
       ],
@@ -1676,6 +1772,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Tafsut-FM/Tafsut-FEV",
       "date": "2026-11-29",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         102904770
       ],
@@ -1695,6 +1792,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Tafsut-FM/Tafsut-GIFT",
       "date": "2026-11-29",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         102904770
       ],
@@ -1714,6 +1812,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/NX-AI/TiRex-2-fevbench",
       "date": "2026-06-25",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         82501744
       ],
@@ -1733,6 +1832,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/NX-AI/TiRex-2-gifteval-pretrain",
       "date": "2026-06-24",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         82501744
       ],
@@ -1752,6 +1852,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/NX-AI/TiRex-2-gifteval-zs",
       "date": "2026-06-24",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         82501744
       ],
@@ -1771,6 +1872,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Lefei/VisionTSpp",
       "date": "2025-08-04",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         112000000
       ],
@@ -1790,6 +1892,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/tomcupr/Zitra-Core-v3",
       "date": "2026-11-26",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         256000000
       ],
@@ -1809,6 +1912,7 @@ window.FEATURES_DATA = {
       "url": "https://www.360labs.ai/product/omni-1",
       "date": null,
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         120000000
       ],
@@ -1828,6 +1932,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/qcw2333/YingLong_300m",
       "date": "2025-05-17",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         6000000,
         50000000,
@@ -1850,6 +1955,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/ant-intl/Falcon-TST",
       "date": "2026-08-13",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         585000000
       ],
@@ -1869,6 +1975,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/ant-intl/Falcon-TST/tree/main/falconx",
       "date": "2026-05-26",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         591000000
       ],
@@ -1888,6 +1995,7 @@ window.FEATURES_DATA = {
       "url": "https://arxiv.org/abs/2510.21795",
       "date": "2025-10-20",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         1500000000
       ],
@@ -1907,6 +2015,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/axiomorph-research/Axiomorph-Chronos2-99M-v1",
       "date": "2026-12-14",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         99937824
       ],
@@ -1926,6 +2035,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/axiomorph-research/Axiomorph-Chronos2-v1",
       "date": "2026-12-13",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         119500000
       ],
@@ -1945,6 +2055,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/axiomorph-research/Axiomorph-TimesFM2.5-v1",
       "date": "2026-12-14",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         200000000
       ],
@@ -1964,6 +2075,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/axiomorph-research/Axiomorph-TiRex2-v1",
       "date": "2026-12-15",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         82500000
       ],
@@ -1983,6 +2095,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/SequentialLearning/SuperLinear",
       "date": "2025-04-23",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         2500000
       ],
@@ -2002,6 +2115,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/birlaailabs/yug",
       "date": "2026-09-30",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         271845260
       ],
@@ -2021,6 +2135,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/CorteriIntelligence/TimeTron-v2-33M",
       "date": "2026-07-31",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         33520000
       ],
@@ -2040,6 +2155,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/GestaltCog/zeus",
       "date": "2026-07-13",
       "primary_task": "Several tasks",
+      "domain": "General",
       "parameters": [
         100000000
       ],
@@ -2059,6 +2175,7 @@ window.FEATURES_DATA = {
       "url": "https://arxiv.org/abs/2605.08625v1",
       "date": "2026-05-09",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [],
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
@@ -2076,6 +2193,7 @@ window.FEATURES_DATA = {
       "url": "https://arxiv.org/abs/2605.08625v1",
       "date": "2026-05-09",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [],
       "open_weights": false,
       "architecture": "Transformer, decoder-only",
@@ -2093,6 +2211,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/gredio/goia-forecast-nano-v0",
       "date": "2026-07-25",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         4730000
       ],
@@ -2112,6 +2231,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/hitachi-nlp/citras-fm",
       "date": "2026-06-26",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         7200000
       ],
@@ -2131,6 +2251,7 @@ window.FEATURES_DATA = {
       "url": "https://arxiv.org/abs/2610.24321",
       "date": "2026-10-16",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         413000000
       ],
@@ -2150,6 +2271,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/LGAI-Research/EXAONE-Forecast",
       "date": "2026-08-07",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         312000000
       ],
@@ -2169,6 +2291,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/vilhess/PatchFM-1",
       "date": "2025-09-28",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         285000000
       ],
@@ -2188,6 +2311,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/shinfxh/reverso",
       "date": "2026-02-19",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         200000,
         550000,
@@ -2209,6 +2333,7 @@ window.FEATURES_DATA = {
       "url": "https://arxiv.org/abs/2602.14024",
       "date": "2026-05-01",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         12700000
       ],
@@ -2228,6 +2353,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/CelMind/predict-ai-farda-1",
       "date": "2026-12-04",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         3872072,
         9987584,
@@ -2251,6 +2377,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/raws-labs/tinycast",
       "date": "2026-07-27",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         146505
       ],
@@ -2270,6 +2397,7 @@ window.FEATURES_DATA = {
       "url": "https://arxiv.org/abs/2602.06909",
       "date": "2026-02-06",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [],
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
@@ -2287,6 +2415,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/EINK/CleanTS-65M",
       "date": "2026-01-08",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         65392320
       ],
@@ -2306,6 +2435,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/software-competence-center-hagenberg/PCFM",
       "date": "2026-08-26",
       "primary_task": "Forecasting",
+      "domain": "Industry and physical systems",
       "parameters": [
         53000000
       ],
@@ -2325,6 +2455,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/tabsutra/tabSutra_39M_v1.0",
       "date": "2026-11-05",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         39100000
       ],
@@ -2344,6 +2475,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/automl/TempoPFN",
       "date": "2025-11-06",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         38000000
       ],
@@ -2363,6 +2495,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/vencortexio/DeOSAlphaTimeGPTPredictor-2025",
       "date": "2025-10-13",
       "primary_task": "Forecasting",
+      "domain": "Finance",
       "parameters": [],
       "open_weights": false,
       "architecture": "Other",
@@ -2380,6 +2513,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/IUseAMouse/timessm-10m",
       "date": "2026-11-13",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         9982512
       ],
@@ -2399,6 +2533,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/IUseAMouse/timessm-2.5m",
       "date": "2026-10-11",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         2525771
       ],
@@ -2418,6 +2553,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/Nixtla/nixtla",
       "date": "2023-10-05",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [],
       "open_weights": false,
       "architecture": "Transformer, encoder-decoder",
@@ -2435,6 +2571,7 @@ window.FEATURES_DATA = {
       "url": "https://www.nixtla.io/blog/timegpt-2-announcement",
       "date": "2025-10-14",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [],
       "open_weights": false,
       "architecture": null,
@@ -2452,6 +2589,7 @@ window.FEATURES_DATA = {
       "url": "https://www.nixtla.io/blog/timegpt-2-1-announcement",
       "date": "2025-12-10",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [],
       "open_weights": false,
       "architecture": null,
@@ -2469,6 +2607,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/abacusai/ForecastPFN",
       "date": "2023-10-27",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [],
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
@@ -2486,6 +2625,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/cfeng783/GTT",
       "date": "2024-02-12",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         7000000,
         19000000,
@@ -2507,6 +2647,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/mims-harvard/UniTS",
       "date": "2024-02-16",
       "primary_task": "Several tasks",
+      "domain": "General",
       "parameters": [
         1570000,
         8240000
@@ -2527,6 +2668,7 @@ window.FEATURES_DATA = {
       "url": "https://arxiv.org/abs/2405.15273",
       "date": "2024-05-24",
       "primary_task": "Anomaly detection",
+      "domain": "General",
       "parameters": [],
       "open_weights": null,
       "architecture": "Convolutional",
@@ -2544,6 +2686,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/decisionintelligence/ROSE",
       "date": "2025-03-19",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         7400000
       ],
@@ -2563,6 +2706,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/thuml/timer-base-84m",
       "date": "2024-11-23",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         84000000
       ],
@@ -2582,6 +2726,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Melady/TEMPO",
       "date": "2024-06-23",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         80000000
       ],
@@ -2601,6 +2746,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Salesforce/moirai-moe-1.0-R-base",
       "date": "2024-11-01",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         117000000,
         935000000
@@ -2621,6 +2767,7 @@ window.FEATURES_DATA = {
       "url": "https://arxiv.org/abs/2409.02322",
       "date": "2024-09-03",
       "primary_task": "Several tasks",
+      "domain": "General",
       "parameters": [
         33000000,
         130000000,
@@ -2643,6 +2790,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/automl/Mamba4Cast",
       "date": "2024-10-11",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         27000000
       ],
@@ -2662,6 +2810,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/decisionintelligence/LightGTS",
       "date": "2025-03-19",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         1300000,
         4000000
@@ -2682,6 +2831,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/DurstewitzLab/dynamix",
       "date": "2025-09-15",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [],
       "open_weights": true,
       "architecture": "State space or recurrent",
@@ -2699,6 +2849,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/ant-intl/Falcon-TST_Large",
       "date": "2025-10-11",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         2491557824
       ],
@@ -2718,6 +2869,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/mala-lab/SEMPO",
       "date": "2025-10-04",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         6500000
       ],
@@ -2737,6 +2889,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/cisco-ai/cisco-time-series-model-1.0-preview",
       "date": "2025-11-19",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         500000000
       ],
@@ -2756,6 +2909,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/cisco-ai/cisco-time-series-model-1.0",
       "date": "2026-03-03",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         250000000
       ],
@@ -2775,6 +2929,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/cisco-ai/cisco-time-series-model-1.5",
       "date": "2026-11-24",
       "primary_task": "Forecasting",
+      "domain": null,
       "parameters": [
         254315920
       ],
@@ -2794,6 +2949,7 @@ window.FEATURES_DATA = {
       "url": "https://sites.google.com/view/tsicl",
       "date": "2025-11-24",
       "primary_task": "Classification",
+      "domain": "General",
       "parameters": [],
       "open_weights": true,
       "architecture": "Transformer, encoder-decoder",
@@ -2811,6 +2967,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Jwpqkh/TIC-FM",
       "date": "2026-02-06",
       "primary_task": "Classification",
+      "domain": "General",
       "parameters": [],
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
@@ -2828,6 +2985,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/liamsbhoo/timee",
       "date": "2026-07-07",
       "primary_task": "Classification",
+      "domain": "General",
       "parameters": [
         4500000
       ],
@@ -2847,6 +3005,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/DecisionIntelligence/Aurora",
       "date": "2026-01-27",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         210800000
       ],
@@ -2866,6 +3025,7 @@ window.FEATURES_DATA = {
       "url": "https://github.com/mala-lab/TimeRadar",
       "date": "2026-02-13",
       "primary_task": "Anomaly detection",
+      "domain": "General",
       "parameters": [
         1600000
       ],
@@ -2885,6 +3045,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/Tncrd/Hirondel-7M",
       "date": "2026-10-23",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         7500000
       ],
@@ -2904,6 +3065,7 @@ window.FEATURES_DATA = {
       "url": "https://huggingface.co/autogluon/chronos-2-small",
       "date": "2025-12-03",
       "primary_task": "Forecasting",
+      "domain": "General",
       "parameters": [
         28000000
       ],
@@ -2915,6 +3077,705 @@ window.FEATURES_DATA = {
       "training_data": "Chronos and GIFT-Eval pretraining datasets plus synthetic series, amount not stated",
       "training_amount": false,
       "highlight": "Its model card presents it as the small variant of Chronos-2, whose authors describe one model for univariate, multivariate and covariate-informed forecasting.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "HORAI",
+      "organization": "East China Normal University and Huawei",
+      "url": "https://huggingface.co/DecisionIntelligence/HORAI",
+      "date": "2026-12-01",
+      "primary_task": "Several tasks",
+      "domain": "General",
+      "parameters": [
+        955000000
+      ],
+      "open_weights": true,
+      "architecture": "Transformer, encoder-decoder",
+      "architecture_detail": "Text and image encoders (Qwen-0.5B, ViT), patches of 48, mixture of experts",
+      "training_mix": "Only real",
+      "training_points": 1000000000,
+      "training_data": "MM-TS: about 1B time points from six domains, with plots, generated descriptions and news",
+      "training_amount": true,
+      "highlight": "The authors match text with slow trends in a series and images with its fast changes, and use both time and frequency information to choose which part of the model handles each token.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "Kumo-Anomaly",
+      "organization": "NVIDIA",
+      "url": "https://huggingface.co/nvidia/Kumo-Anomaly",
+      "date": "2026-04-21",
+      "primary_task": "Anomaly detection",
+      "domain": "General",
+      "parameters": [
+        8000000
+      ],
+      "open_weights": true,
+      "architecture": "Transformer",
+      "architecture_detail": "Diffusion model with a transformer denoiser; windows of 100 steps, adaptive thresholds",
+      "training_mix": "Real and synthetic",
+      "training_points": 3000000,
+      "training_data": "3M data points from public labeled multivariate series, partly synthetic",
+      "training_amount": true,
+      "highlight": "The authors train it from easy to hard, raising both the share of hidden values and the noise level, and say this keeps training stable; thresholds then adapt to signals that drift.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "FLAME",
+      "organization": "East China Normal University",
+      "url": "https://huggingface.co/DecisionIntelligence/FLAME/tree/FLAME_Large",
+      "date": "2025-07-21",
+      "primary_task": "Forecasting",
+      "domain": "General",
+      "parameters": [
+        2000000,
+        6000000,
+        10000000
+      ],
+      "open_weights": true,
+      "architecture": "Hybrid",
+      "architecture_detail": "Attention encoder, state space decoder, normalizing flow output; patches of 48",
+      "training_mix": "Only real",
+      "training_points": null,
+      "training_data": "Public datasets from six domains, including parts of Monash, UEA and UCR, total not stated",
+      "training_amount": false,
+      "highlight": "The authors use Legendre memory, a compact mathematical summary of the past, to keep the models small, and an output layer that generates full distributions instead of single values.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "SymTime",
+      "organization": "Xidian University",
+      "url": "https://huggingface.co/FlowVortex/SymTime",
+      "date": "2025-03-26",
+      "primary_task": "Representation learning",
+      "domain": "General",
+      "parameters": [
+        19000000
+      ],
+      "open_weights": true,
+      "architecture": "Transformer, encoder-only",
+      "architecture_detail": "6 layers, patches of 16; separate symbol encoder used in pretraining",
+      "training_mix": "Only synthetic",
+      "training_points": 50000000000,
+      "training_data": "50B synthetic time points: 40M series, each paired with the formula that generated it",
+      "training_amount": true,
+      "highlight": "The authors generate each training series from a random mathematical formula and teach the model to match series and formula, as an answer to scarce and unbalanced real data.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "TabPFN-3.5",
+      "organization": "Prior Labs",
+      "url": "https://huggingface.co/Prior-Labs/tabpfn_3_5",
+      "date": "2026-09-09",
+      "primary_task": "Several tasks",
+      "domain": "General",
+      "parameters": [
+        220000000
+      ],
+      "open_weights": true,
+      "architecture": "Transformer",
+      "architecture_detail": "Tabular model with an in-context transformer twice as wide as in TabPFN-3",
+      "training_mix": "Only synthetic",
+      "training_points": null,
+      "training_data": "Synthetic tables only; no time series, amount not stated",
+      "training_amount": false,
+      "highlight": "The authors report that this general tabular model, with no fine-tuning on time series, forecasts better on fev-bench than TabPFN-TS-3, their checkpoint made for time series.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "VisionTS",
+      "organization": "Zhejiang University",
+      "url": "https://github.com/Keytoyze/VisionTS",
+      "date": "2024-08-26",
+      "primary_task": "Forecasting",
+      "domain": "General",
+      "parameters": [
+        112000000
+      ],
+      "open_weights": true,
+      "architecture": "Transformer",
+      "architecture_detail": "Image masked autoencoder (ViT Base) from ImageNet, used without changes",
+      "training_mix": "Only real",
+      "training_points": null,
+      "training_data": "ImageNet photographs only; no time series, amount not stated",
+      "training_amount": false,
+      "highlight": "The authors say an image model trained on photographs can forecast without any training on time series, because images and real series share similar patterns.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "Aurora-X",
+      "organization": "East China Normal University",
+      "url": "https://arxiv.org/abs/2609.31038",
+      "date": "2026-09-25",
+      "primary_task": "Forecasting",
+      "domain": "General",
+      "parameters": [
+        1050000000
+      ],
+      "open_weights": false,
+      "architecture": "Transformer",
+      "architecture_detail": "Mixture of 16 experts (4 active), patches of 48, attention across series",
+      "training_mix": null,
+      "training_points": null,
+      "training_data": "TimeBench, then a 1B-point subset of the ROSE and LightGTS pretraining data, total not stated",
+      "training_amount": false,
+      "highlight": "The authors train it in stages of rising difficulty, and let the user choose how many time steps each token covers, to read longer histories at the same cost.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "Olivia",
+      "organization": "Beijing Institute of Technology and others",
+      "url": "https://github.com/TSTS13/Olivia",
+      "date": "2026-05-17",
+      "primary_task": "Forecasting",
+      "domain": "General",
+      "parameters": [
+        5100000,
+        6300000,
+        9600000
+      ],
+      "open_weights": false,
+      "architecture": "Transformer, encoder-decoder",
+      "architecture_detail": "6 layers, patches of 64, attention through few intermediate tokens",
+      "training_mix": "Only real",
+      "training_points": 67000000,
+      "training_data": "About 67M time points, a subset of the UTSD collection from several domains",
+      "training_amount": true,
+      "highlight": "The authors reshape each series so that data from different domains have similar frequency content, and say this makes pretraining on mixed datasets more effective.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "FlowTSFM",
+      "organization": "Huawei Noah's Ark Lab and others",
+      "url": "https://arxiv.org/abs/2609.13640",
+      "date": "2026-09-12",
+      "primary_task": "Forecasting",
+      "domain": "General",
+      "parameters": [
+        38845536
+      ],
+      "open_weights": false,
+      "architecture": "Transformer, encoder-only",
+      "architecture_detail": "One shared block applied 12 times, patches of 16, 99 quantiles",
+      "training_mix": "Real and synthetic",
+      "training_points": null,
+      "training_data": "Half GIFT-Eval pretraining data, half synthetic series, amount not stated",
+      "training_amount": false,
+      "highlight": "The authors treat the depth of the network as a path that moves step by step from a simple starting distribution to the forecast, and train the intermediate steps too.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "WaveMoE",
+      "organization": "Sun Yat-sen University, Xiaomi and National University of Singapore",
+      "url": "https://arxiv.org/abs/2604.10544",
+      "date": "2026-04-12",
+      "primary_task": "Forecasting",
+      "domain": "General",
+      "parameters": [
+        226000000
+      ],
+      "open_weights": false,
+      "architecture": "Transformer, decoder-only",
+      "architecture_detail": "Mixture of 8 experts, 2 active; 12 layers, patches of 8",
+      "training_mix": "Real and synthetic",
+      "training_points": 98000000000,
+      "training_data": "About 98B time points: Time-300B, filtered and balanced (with synthetic data), plus UTSD sensor data",
+      "training_amount": true,
+      "highlight": "The authors process value tokens and wavelet tokens in two parallel paths that share the choice of experts; they present the results as preliminary.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "KAIROS (non-autoregressive)",
+      "organization": "Chinese Academy of Sciences and Durham University",
+      "url": "https://github.com/Day333/Kairos",
+      "date": "2025-09-22",
+      "primary_task": "Forecasting",
+      "domain": "General",
+      "parameters": [
+        130000000
+      ],
+      "open_weights": false,
+      "architecture": "Transformer, encoder-decoder",
+      "architecture_detail": "Mixture of experts, adaptive patch sizes, all future segments in parallel",
+      "training_mix": "Only real",
+      "training_points": 321000000000,
+      "training_data": "BLAST: 321B observations, mostly climate and weather data, plus energy and over 300 public datasets",
+      "training_amount": true,
+      "highlight": "The authors say it avoids the errors that build up when a model forecasts step by step, and uses several experts per segment so that different possible futures are not averaged into one.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "Baguan-TS",
+      "organization": "Alibaba",
+      "url": "https://arxiv.org/abs/2603.17439",
+      "date": "2026-03-18",
+      "primary_task": "Forecasting",
+      "domain": "General",
+      "parameters": [
+        22400000
+      ],
+      "open_weights": false,
+      "architecture": "Transformer, encoder-only",
+      "architecture_detail": "12 blocks with attention over time, variables and examples; patches of 8",
+      "training_mix": "Real and synthetic",
+      "training_points": null,
+      "training_data": "GIFT-Eval pretraining data plus synthetic series with covariates, amount not stated",
+      "training_amount": false,
+      "highlight": "The authors combine learning from raw sequences with learning from examples given as input, and retrieve similar past windows to correct the forecast, instead of using hand-made table features.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "TimesBERT",
+      "organization": "Tsinghua University",
+      "url": "https://arxiv.org/abs/2502.21245",
+      "date": "2025-02-28",
+      "primary_task": "Several tasks",
+      "domain": "General",
+      "parameters": [
+        85600000
+      ],
+      "open_weights": false,
+      "architecture": "Transformer, encoder-only",
+      "architecture_detail": "12 layers, as BERT Base; patches of 4 to 36",
+      "training_mix": "Only real",
+      "training_points": 260000000000,
+      "training_data": "260B time points: mainly LOTSA, plus the UEA archive",
+      "training_amount": true,
+      "highlight": "The authors treat a multivariate series like a document whose sentences are its variables, and train the model as BERT is trained, adding a task that spots a replaced variable.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "Kronos",
+      "organization": "Tsinghua University",
+      "url": "https://huggingface.co/NeoQuasar/Kronos-base",
+      "date": "2025-06-30",
+      "primary_task": "Forecasting",
+      "domain": "Finance",
+      "parameters": [
+        4100000,
+        24700000,
+        102300000,
+        499200000
+      ],
+      "open_weights": "some",
+      "architecture": "Transformer, decoder-only",
+      "architecture_detail": "A tokenizer turns each candlestick into coarse and fine discrete tokens",
+      "training_mix": "Only real",
+      "training_points": 12000000000,
+      "training_data": "Over 12 billion candlestick records from 45 exchanges, at seven sampling frequencies",
+      "training_amount": true,
+      "highlight": "The authors say general models often do worse than non-pretrained ones on candlestick data, and turn prices and trading volume into discrete tokens to learn them as a language.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "EXAONE Forecast for Finance 1.0",
+      "organization": "LG AI Research",
+      "url": "https://huggingface.co/LG-AI-Research/EXAONE-Forecast-for-Finance-1.0",
+      "date": "2026-09-03",
+      "primary_task": "Forecasting",
+      "domain": "Finance",
+      "parameters": [
+        202000000
+      ],
+      "open_weights": true,
+      "architecture": "Convolutional",
+      "architecture_detail": "12 blocks; causal convolutions, pooled MLP across series; patches of 16",
+      "training_mix": "Only synthetic",
+      "training_points": null,
+      "training_data": "Synthetic financial series plus general synthetic series (KernelSynth), no real market data, amount not stated",
+      "training_amount": false,
+      "highlight": "The authors use no attention layers, so that cost grows linearly with length and number of series, and train on synthetic series that imitate market behavior such as sudden jumps and clustered volatility.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "EXAONE Forecast for Demand 1.0",
+      "organization": "LG AI Research",
+      "url": "https://huggingface.co/LG-AI-Research/EXAONE-Forecast-for-Demand-1.0",
+      "date": "2026-10-02",
+      "primary_task": "Forecasting",
+      "domain": "Demand and retail",
+      "parameters": [
+        348000000
+      ],
+      "open_weights": true,
+      "architecture": "Transformer, encoder-only",
+      "architecture_detail": "Frozen 24-block base model, adapter with five small branches, patches of 16",
+      "training_mix": "Only synthetic",
+      "training_points": null,
+      "training_data": "KernelSynth series for the base model, 47,500 synthetic demand series for the adapter, total not stated",
+      "training_amount": false,
+      "highlight": "The authors adapt a general model with one small branch per type of demand (smooth, intermittent, erratic, lumpy); a router weighs the branches from eight statistics of each series.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "KiT",
+      "organization": "University of California, Los Angeles and Southeast University",
+      "url": "https://huggingface.co/Lucifer744/KiT_model",
+      "date": "2026-10-02",
+      "primary_task": "Forecasting",
+      "domain": "Finance",
+      "parameters": [
+        31000000,
+        101000000,
+        283700000
+      ],
+      "open_weights": "some",
+      "architecture": "Transformer",
+      "architecture_detail": "Diffusion transformer with flow matching; history and forecast in one sequence",
+      "training_mix": "Only real",
+      "training_points": null,
+      "training_data": "About 3 billion candlestick bars, 4,830 instruments (stocks, cryptocurrencies), including validation and test periods",
+      "training_amount": true,
+      "highlight": "The authors generate the whole forecast at once instead of step by step, to avoid accumulating errors, and describe each bar by ratios, so that cheap and expensive assets share one scale.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "MacroCast",
+      "organization": "Queen Mary University of London and Brandeis University",
+      "url": "https://huggingface.co/shubhranshu/MacroCast",
+      "date": "2026-06-25",
+      "primary_task": "Forecasting",
+      "domain": "Economics",
+      "parameters": [
+        1200000
+      ],
+      "open_weights": true,
+      "architecture": "State space or recurrent",
+      "architecture_detail": "Linear RNN (GatedDeltaProduct) based on TempoPFN, 3 layers, quantile output",
+      "training_mix": "Real and synthetic",
+      "training_points": null,
+      "training_data": "About ten million synthetic series, then panels simulated or resampled from real macroeconomic data (FRED-MD)",
+      "training_amount": true,
+      "highlight": "The authors fine-tune one version per year using only the data published up to that date, so that, they say, no future or later revised value enters the model.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "WindFM",
+      "organization": "North China Electric Power University and Tsinghua University",
+      "url": "https://huggingface.co/NeoQuasar/WindFM",
+      "date": "2025-09-05",
+      "primary_task": "Forecasting",
+      "domain": "Energy",
+      "parameters": [
+        8100000
+      ],
+      "open_weights": true,
+      "architecture": "Transformer, decoder-only",
+      "architecture_detail": "4 layers; a tokenizer turns weather and power values into discrete tokens",
+      "training_mix": "Only real",
+      "training_points": 150000000000,
+      "training_data": "About 150 billion multivariate time steps from over 126,000 United States wind sites (WIND Toolkit)",
+      "training_amount": true,
+      "highlight": "The authors train one model only on wind energy data from many sites, so that it can forecast new wind farms without training a model for each one.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "OutageDiT",
+      "organization": "Georgia Institute of Technology and Argonne National Laboratory",
+      "url": "https://arxiv.org/abs/2609.01896",
+      "date": "2026-09-01",
+      "primary_task": "Forecasting",
+      "domain": "Energy",
+      "parameters": [
+        183460000
+      ],
+      "open_weights": false,
+      "architecture": "Transformer, encoder-decoder",
+      "architecture_detail": "Four encoder and two flow matching decoder blocks, patches of 4",
+      "training_mix": "Only real",
+      "training_points": null,
+      "training_data": "United States county outage records every 15 minutes (2018–2024) with weather data, amount not stated",
+      "training_amount": false,
+      "highlight": "The authors train on outages across the United States because severe events are rare in any single region, and report that the model transfers to a state left out of training.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "SOTER",
+      "organization": "Zhejiang University, Shanghai Innovation Institute, Fudan University and others",
+      "url": "https://huggingface.co/SII-fkchen/SOTER",
+      "date": "2026-09-09",
+      "primary_task": "Several tasks",
+      "domain": "Health",
+      "parameters": [
+        113386368
+      ],
+      "open_weights": true,
+      "architecture": "Hybrid",
+      "architecture_detail": "Causal attention, eight experts by frequency band, continuous-time decoder (neural differential equations)",
+      "training_mix": "Only real",
+      "training_points": 226000000000,
+      "training_data": "About 226 billion time points from five public physiological datasets, including MIMIC-III Waveform and PTB-XL",
+      "training_amount": true,
+      "highlight": "The authors send each signal to experts tied to fixed frequency bands, by a rule that is not learned, and predict values at any moment, for irregularly sampled signals.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "TSPFN",
+      "organization": "Sorbonne Université, Inria, INSA-Lyon and others",
+      "url": "https://github.com/Jeremstym/TSPFN",
+      "date": "2026-08-31",
+      "primary_task": "Classification",
+      "domain": "Health",
+      "parameters": [],
+      "open_weights": true,
+      "architecture": "Transformer",
+      "architecture_detail": "Built on TabPFN, with added position encodings for time and channel",
+      "training_mix": "Real and synthetic",
+      "training_points": null,
+      "training_data": "About 140,000 real heart, brain and intensive care series; starts from TabPFN weights (synthetic tables)",
+      "training_amount": true,
+      "highlight": "The authors adapt a model for tables to the order of time and channels, and train it on real medical series because, they say, realistic labeled ones are hard to synthesize.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "Chronicle",
+      "organization": "InertialAI and Queen's University",
+      "url": "https://huggingface.co/InertialAI/Chronicle",
+      "date": "2026-07-08",
+      "primary_task": "Several tasks",
+      "domain": "General",
+      "parameters": [
+        324000000
+      ],
+      "open_weights": true,
+      "architecture": "Transformer, decoder-only",
+      "architecture_detail": "16 layers, shared by text tokens and time series patches of 32",
+      "training_mix": "Real and synthetic",
+      "training_points": null,
+      "training_data": "About 12 billion series patches (GiftEvalPretrain, synthetic series) and 138 billion text tokens",
+      "training_amount": true,
+      "highlight": "The authors train one small model from scratch on text and time series, instead of adapting an existing language model, and say it is the first trained this way.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "TimeBraid",
+      "organization": "University of California San Diego, University of Southern California and Aether AI",
+      "url": "https://huggingface.co/XinyueWangg/TimeBraid-2.5B",
+      "date": "2026-09-25",
+      "primary_task": "Several tasks",
+      "domain": "General",
+      "parameters": [
+        1205000000,
+        2497200576,
+        6676000000
+      ],
+      "open_weights": "some",
+      "architecture": "Transformer, decoder-only",
+      "architecture_detail": "Qwen3 language model and a TimesFM-based model joined by shared attention layers",
+      "training_mix": "Real and synthetic",
+      "training_points": null,
+      "training_data": "2.2M series and text pairs, then 4.9M instruction samples, including CAF-7M and GIFT-Eval Pretrain",
+      "training_amount": true,
+      "highlight": "The authors join a pretrained language model and a pretrained forecasting model, each kept in its own form, so that one model explains series in words and forecasts them.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "ChatTime",
+      "organization": "Beijing University of Posts and Telecommunications, Pengcheng Laboratory and China Unicom",
+      "url": "https://huggingface.co/ChengsenWang/ChatTime-1-7B-Chat",
+      "date": "2024-07-08",
+      "primary_task": "Forecasting",
+      "domain": "General",
+      "parameters": [
+        7000000000
+      ],
+      "open_weights": true,
+      "architecture": "Transformer, decoder-only",
+      "architecture_detail": "Built on LLaMA-2-7B, with series values added to its vocabulary",
+      "training_mix": "Real and synthetic",
+      "training_points": null,
+      "training_data": "1M series slices from Monash and TFB, then 100,000 instruction samples, some of them synthetic",
+      "training_amount": true,
+      "highlight": "The authors treat time series as a foreign language: values become words of a language model, which then reads and writes both text and series.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "FlowState r1.1",
+      "organization": "IBM Research",
+      "url": "https://huggingface.co/ibm-granite/granite-timeseries-flowstate-r1/tree/r1.1",
+      "date": "2026-03-16",
+      "primary_task": "Forecasting",
+      "domain": "General",
+      "parameters": [
+        18524928
+      ],
+      "open_weights": true,
+      "architecture": "State space or recurrent",
+      "architecture_detail": "S5 state space encoder with gated output, functional basis decoder",
+      "training_mix": "Real and synthetic",
+      "training_points": null,
+      "training_data": "Adds synthetic series made with the CauKer method to the training data, amount not stated",
+      "training_amount": false,
+      "highlight": "Its model card lists the changes from version 1.0: synthetic training data, a context twice as long (4,096 steps), a gated state space layer and about twice the parameters.",
+      "on_leaderboard": true
+    },
+    {
+      "name": "TTM-R2.1",
+      "organization": "IBM Research",
+      "url": "https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2/tree/512-96-ft-r2.1",
+      "date": "2025-01-31",
+      "primary_task": "Forecasting",
+      "domain": "General",
+      "parameters": [
+        855100
+      ],
+      "open_weights": true,
+      "architecture": "MLP or mixer",
+      "architecture_detail": "TSMixer blocks (MLP with gated attention), one model per context and horizon",
+      "training_mix": null,
+      "training_points": null,
+      "training_data": "About 1B samples, against about 700M for TTM-R2",
+      "training_amount": true,
+      "highlight": "Its model card says this version was trained on more data than R2 and adds daily and weekly series, where R2 covers series from minutes to hours.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "TimesFM-ICF",
+      "organization": "Google Research",
+      "url": "https://arxiv.org/abs/2410.24087",
+      "date": "2024-10-31",
+      "primary_task": "Forecasting",
+      "domain": "General",
+      "parameters": [],
+      "open_weights": false,
+      "architecture": "Transformer, decoder-only",
+      "architecture_detail": "TimesFM with separators between example series and no position encoding",
+      "training_mix": "Real and synthetic",
+      "training_points": null,
+      "training_data": "TimesFM training data (90% real, 10% synthetic), then more training with example series, amount not stated",
+      "training_amount": false,
+      "highlight": "The authors say that giving it related series as examples at forecast time rivals fine-tuning a model on the target data, with no further training.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "TimesFM-Fin",
+      "organization": "Preferred Networks",
+      "url": "https://huggingface.co/pfnet/timesfm-1.0-200m-fin",
+      "date": "2024-08-02",
+      "primary_task": "Forecasting",
+      "domain": "Finance",
+      "parameters": [
+        200000000
+      ],
+      "open_weights": true,
+      "architecture": "Transformer, decoder-only",
+      "architecture_detail": "TimesFM 1.0 with further training and no architectural change",
+      "training_mix": "Real and synthetic",
+      "training_points": 90000000,
+      "training_data": "Over 90M points of real prices; base model TimesFM-1.0 used real and synthetic series",
+      "training_amount": true,
+      "highlight": "The authors say that TimesFM alone predicts market prices poorly, because they are irregular, and that further training on prices makes it more accurate in their tests.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "TailDART",
+      "organization": "Nanyang Technological University and A*STAR",
+      "url": "https://github.com/jjchat/taildart",
+      "date": "2026-10-12",
+      "primary_task": "Forecasting",
+      "domain": "Finance",
+      "parameters": [
+        2680000
+      ],
+      "open_weights": true,
+      "architecture": "Transformer, decoder-only",
+      "architecture_detail": "Grouped-query attention, with an output head for extreme values",
+      "training_mix": "Only real",
+      "training_points": null,
+      "training_data": "21 public datasets of several domains, then 6 more with short histories, amount not stated",
+      "training_amount": false,
+      "highlight": "The authors say that a larger model is not always better for noisy financial series, and that theirs, with 2.68M parameters, answers up to 48% faster than other models.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "FreqCondNorm",
+      "organization": "CentraleSupélec, Université Paris-Saclay",
+      "url": "https://arxiv.org/abs/2609.20535",
+      "date": "2026-09-17",
+      "primary_task": "Classification",
+      "domain": "Industry and physical systems",
+      "parameters": [],
+      "open_weights": false,
+      "architecture": "Transformer, encoder-only",
+      "architecture_detail": "4 PatchTST-style layers whose normalization depends on the sampling frequency",
+      "training_mix": "Only real",
+      "training_points": null,
+      "training_data": "Five public datasets on bearings and turbofan engines, amount not stated",
+      "training_amount": false,
+      "highlight": "The authors train one model on signals from 1 to about 100,000 readings per second. They call it \"foundation-model-style\", because five datasets are few for a foundation model.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "TimeOmni-VL",
+      "organization": "Griffith University, Zhejiang University, NVIDIA and others",
+      "url": "https://huggingface.co/TimeOmni-VL/TimeOmni-VL",
+      "date": "2026-05-21",
+      "primary_task": "Several tasks",
+      "domain": "General",
+      "parameters": [
+        14607260128
+      ],
+      "open_weights": true,
+      "architecture": "Transformer",
+      "architecture_detail": "Built on Bagel-7B, a model that reads and generates images",
+      "training_mix": "Only real",
+      "training_points": null,
+      "training_data": "10,000 forecasting and gap-filling samples from GIFT-Eval data, and 9,409 questions with answers",
+      "training_amount": true,
+      "highlight": "The authors turn each series into an image and back almost without loss, so that one model both explains a series and generates its values.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "Migas 1.5",
+      "organization": "Synthefy",
+      "url": "https://huggingface.co/Synthefy/migas-1.5",
+      "date": "2026-03-07",
+      "primary_task": "Forecasting",
+      "domain": "Finance",
+      "parameters": [],
+      "open_weights": true,
+      "architecture": "Transformer, encoder-only",
+      "architecture_detail": "Chronos-2, kept unchanged, joined with text summaries by gated attention",
+      "training_mix": null,
+      "training_points": null,
+      "training_data": null,
+      "training_amount": false,
+      "highlight": "The authors say that the forecast responds to the text: changing the story, for example a cut in oil production, changes the predicted values.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "TimeOmni-o1",
+      "organization": "Tsinghua University and Shanghai Artificial Intelligence Laboratory",
+      "url": "https://github.com/OpenTSLab/TimeOmni-o1",
+      "date": "2026-10-09",
+      "primary_task": "Several tasks",
+      "domain": "General",
+      "parameters": [],
+      "open_weights": false,
+      "architecture": "Transformer",
+      "architecture_detail": "Chronos-2 and Qwen3.5-9B, joined in both directions by attention layers",
+      "training_mix": "Real and synthetic",
+      "training_points": null,
+      "training_data": "573,653 samples of real and synthetic series with text and written reasoning, from 12 domains",
+      "training_amount": true,
+      "highlight": "The authors pass information both ways: the language model reads the series through the forecasting model, and its reasoning then guides the forecast.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "TabPFN-4",
+      "organization": "Prior Labs",
+      "url": "https://docs.priorlabs.ai/changelog/tabpfn-4",
+      "date": "2026-12-01",
+      "primary_task": "Several tasks",
+      "domain": "General",
+      "parameters": [],
+      "open_weights": false,
+      "architecture": null,
+      "architecture_detail": null,
+      "training_mix": null,
+      "training_points": null,
+      "training_data": null,
+      "training_amount": false,
+      "highlight": "The authors say it learns from tables of up to 10 million rows, ten times more than TabPFN-3.5, and answers up to 100 times faster on large tables.",
       "on_leaderboard": false
     }
   ]

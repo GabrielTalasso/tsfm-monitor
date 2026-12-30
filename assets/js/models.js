@@ -45,6 +45,7 @@
     ...release,
     organization: translated(release.organization),
     primaryTask: translated(release.primary_task),
+    domainName: translated(release.domain),
     architectureName: translated(release.architecture),
     detail: translated(release.architecture_detail),
     trainingMix: translated(release.training_mix),
@@ -52,7 +53,7 @@
     highlight: translated(release.highlight),
   }));
   for (const row of rows) {
-    row.text = fold([row.name, row.organization, row.primaryTask, row.architectureName, row.detail, row.trainingMix, row.trainingData, row.highlight].join(" "));
+    row.text = fold([row.name, row.organization, row.primaryTask, row.domainName, row.architectureName, row.detail, row.trainingMix, row.trainingData, row.highlight].join(" "));
   }
 
   // Search ignores case and accents.
@@ -67,6 +68,7 @@
     { id: "organization", name: t("Organization"), value: (row) => row.organization },
     { id: "date", name: t("Released"), highestFirst: true, value: (row) => row.date },
     { id: "task", name: t("Primary task"), value: (row) => row.primaryTask },
+    { id: "domain", name: t("Domain"), value: (row) => row.domainName },
     {
       // A release with several sizes sorts by its smallest or its largest one.
       id: "size",
@@ -101,6 +103,7 @@
       el("td", {}, row.organization ?? none()),
       el("td", {}, row.date === null ? none() : el("time", { datetime: row.date }, row.date)),
       el("td", {}, row.primaryTask ?? none()),
+      el("td", {}, row.domainName ?? none()),
       el("td", {}, row.parameters.length ? row.parameters.map(formatSize).join(", ") : none()),
       el("td", { class: "center" }, weights(row.open_weights)),
       twoLines(row.architectureName, row.detail),
@@ -118,6 +121,15 @@
       options: [
         ...data.primary_tasks.map((task) => [t(task), (row) => row.primary_task === task]),
         [NOT_STATED, (row) => row.primary_task === null],
+      ],
+    },
+    {
+      id: "domain",
+      name: t("Domain"),
+      options: [
+        ...data.domains.map((domain) => [t(domain), (row) => row.domain === domain]),
+        [t("Any specific domain"), (row) => row.domain !== null && row.domain !== "General"],
+        [NOT_STATED, (row) => row.domain === null],
       ],
     },
     {

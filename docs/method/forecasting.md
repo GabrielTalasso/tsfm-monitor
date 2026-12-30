@@ -39,14 +39,15 @@ Two source entries count as the same model only with evidence:
 
 - the same weights repository, as published by the sources: GIFT-Eval `model_link`, fev-bench `url`, TS-Arena `readable_id`, CAFE `weights`, CREF `url`, TIME `url`;
 - or the same name with an explicit version and size, for sources that publish no link (BOOM, some TS-Arena entries);
-- or, for Impermanent, the version read from its code. Its forecasts use `amazon/chronos-2` and `google/timesfm-2.5-200m-pytorch`, and for the other models the defaults of timecopilot 0.0.28: `Datadog/Toto-Open-Base-1.0`, `Salesforce/moirai-1.0-R-large`, `NX-AI/TiRex` and `ibm-research/flowstate`.
+- or, for Impermanent, the version read from its code (also fev-bench's FlowState, whose code loads version r1.1). Impermanent's forecasts use `amazon/chronos-2` and `google/timesfm-2.5-200m-pytorch`, and for the other models the defaults of timecopilot 0.0.28: `Datadog/Toto-Open-Base-1.0`, `Salesforce/moirai-1.0-R-large`, `NX-AI/TiRex` and `ibm-research/flowstate`.
+
+A repository can hold several versions of a model, with different weights. They are separate models: FlowState r1.0 and r1.1 share a repository, and GIFT-Eval's notebook says which version each of its entries ran.
 
 When a source contradicts itself, or does not state the version or size, the entry is left out and `data/aliases.csv` says why. As of 2026-12-20 these entries are left out:
 
 | Source | Entry | Reason |
 |---|---|---|
 | GIFT-Eval | Moirai_small | It links Moirai-1.1-R large. |
-| GIFT-Eval | FlowState-9.1M | It has the same link as FlowState-r1.1. |
 | GIFT-Eval | VisionTS | Size not stated. |
 | TS-Arena | visiontspp-base, visiontspp-large | Named VisionTS++, but they point to the original VisionTS repository. |
 | BOOM | timer | Version not stated. |

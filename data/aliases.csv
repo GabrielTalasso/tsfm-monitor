@@ -59,7 +59,7 @@ cref,direct-prompt-sonnet-5,,not a foundation model,the source labels it 'llm-ba
 cref,dp-chronos2-gpt-5-6-sol,,not a foundation model,the source labels it 'llm-based'
 cref,dp-chronos2-opus-5,,not a foundation model,the source labels it 'llm-based'
 cref,dp-chronos2-sonnet-4-6,,not a foundation model,the source labels it 'llm-based'
-cref,flowstate-r1-1,flowstate,same weights repository,
+cref,flowstate-r1-1,flowstate-r1.1,the source links branch r1.1,
 cref,moirai-2-small,moirai-2.0-r-small,same weights repository,
 cref,naive,,not a foundation model,the source labels it 'statistical'
 cref,t0-gamma,t0-gamma,same weights repository,
@@ -79,7 +79,7 @@ fev-bench,Chronos-3 (Large),chronos-3-large,same weights repository,
 fev-bench,Chronos-Bolt,chronos-bolt-base,same weights repository,
 fev-bench,DeepAR,,not a foundation model,the source labels it 'task-specific'
 fev-bench,Drift,,not a foundation model,the source labels it 'statistical'
-fev-bench,FlowState,granite-flowstate-r1,same weights repository,
+fev-bench,FlowState,granite-flowstate-r1.1,version read from the source code (fev models/flowstate/model.py: revision r1.1),
 fev-bench,LightGBM,,not a foundation model,the source labels it 'task-specific'
 fev-bench,Moirai-2.0,moirai-2.0-r-small,same weights repository,
 fev-bench,Naive,,not a foundation model,the source labels it 'statistical'
@@ -155,11 +155,11 @@ gift-eval,Falcon-2.0,falcon-2.0,only source with this model; source's own metada
 gift-eval,Falcon-Agent,,not a foundation model,the source labels it 'agentic'
 gift-eval,Falcon-X,falcon-x,only source with this model; source's own metadata,
 gift-eval,FastCastrage,,not a foundation model,the source labels it 'agentic'
-gift-eval,FlowState-9.1M,,excluded,same link as FlowState-r1.1 on this source; which checkpoint it is cannot be told
-gift-eval,FlowState-r1.1,flowstate,same weights repository,
+gift-eval,FlowState-9.1M,flowstate,version stated in the GIFT-Eval notebook,
+gift-eval,FlowState-r1.1,flowstate-r1.1,version stated in the GIFT-Eval notebook,
 gift-eval,ForecastMate,,not a foundation model,the source labels it 'agentic'
 gift-eval,Fracast-0,fracast-0,only source with this model; source's own metadata,
-gift-eval,Granite-FlowState-r1.1,granite-flowstate-r1,same weights repository,
+gift-eval,Granite-FlowState-r1.1,granite-flowstate-r1.1,version stated in the GIFT-Eval notebook,
 gift-eval,Granite-PatchTST-FM-r1,granite-patchtst-fm-r1,same weights repository,
 gift-eval,Granite-PatchTST-FM-r2,granite-patchtst-fm-r2,same weights repository,
 gift-eval,Granite-timeseries-ensemble-r1-iqr,,not a foundation model,the source labels it 'agentic'
@@ -240,7 +240,7 @@ gift-eval,TSOrchestra-test,,not a foundation model,the source labels it 'fine-tu
 gift-eval,TSRouter,,not a foundation model,the source labels it 'agentic'
 gift-eval,TTM-R1-Pretrained,ttm-r1,same weights repository,
 gift-eval,TTM-R2-Finetuned,,not a foundation model,the source labels it 'fine-tuned'
-gift-eval,TTM-R2-Pretrained,ttm-r2,same weights repository,
+gift-eval,TTM-R2-Pretrained,ttm-r2,same weights repository,the notebook picks one version per dataset; for daily and weekly series it loads r2.1 versions
 gift-eval,TTM-R3-FT,,not a foundation model,the source labels it 'fine-tuned'
 gift-eval,TTM-R3-PT,ttm-r3,same weights repository,
 gift-eval,TW3Cast,,not a foundation model,the source labels it 'agentic'
@@ -399,7 +399,7 @@ ts-arena,chronos-bolt-mini,chronos-bolt-mini,same weights repository,
 ts-arena,chronos-bolt-small,chronos-bolt-small,same weights repository,
 ts-arena,chronos-bolt-tiny,chronos-bolt-tiny,same weights repository,
 ts-arena,ci-proto,ci-proto,name states version and size,
-ts-arena,flowstate,flowstate,same weights repository,
+ts-arena,flowstate,flowstate,same weights repository,"the source gives a size of 9M, which is r1.0"
 ts-arena,kairos-10m,kairos-10m,name states version and size,
 ts-arena,kairos-50m,kairos-50m,name states version and size,
 ts-arena,moirai-2-small,moirai-2.0-r-small,same weights repository,

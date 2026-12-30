@@ -7,8 +7,10 @@ sizes of a model published together. Columns:
 - name, date: the release name and its date (YYYY-MM-DD). A release without a
   verified date has an empty one: it is on the Models page only (pipeline/features.py).
 - date_source: where the date comes from. It is the creation date of the
-  model's official page (usually its Hugging Face repository), the earliest
-  one among the sizes of the release.
+  model's official repository (usually on Hugging Face), the earliest one among
+  the sizes of the release. For a version added to an existing repository, it is the
+  commit that adds it. Without a repository, it is the first version of the paper or
+  the developer's announcement.
 - page_model_id: the model in data/models.csv whose official page the name links to.
 - paper_arxiv: the arXiv id of the paper that describes the model, or empty.
 - purpose: one neutral sentence on what the model is for.
