@@ -1183,7 +1183,7 @@ window.LEADERBOARD_DATA = {
       "name": "TabPFN-TS",
       "organization": "Prior Labs",
       "url": "https://github.com/PriorLabs/tabpfn-time-series",
-      "open_weights": null,
+      "open_weights": true,
       "scores": {
         "overall": null,
         "forecasting": 18.8,

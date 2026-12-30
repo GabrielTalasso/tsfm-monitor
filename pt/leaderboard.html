@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Leaderboard | TSFM Monitor</title>
-    <meta name="description" content="Resultados de modelos fundacionais de séries temporais, reunidos de leaderboards públicos.">
+    <title>Leaderboard de modelos fundacionais de séries temporais | TSFM Monitor</title>
+    <meta name="description" content="Pontuações de modelos fundacionais de séries temporais (TSFMs) em previsão, detecção de anomalias e classificação, combinadas de leaderboards públicos.">
     <!-- prerender:head -->
 <link rel="canonical" href="https://gabrieltalasso.github.io/tsfm-monitor/pt/leaderboard.html">
 <link rel="alternate" hreflang="en" href="https://gabrieltalasso.github.io/tsfm-monitor/leaderboard.html">
@@ -13,20 +13,20 @@
 <link rel="alternate" hreflang="x-default" href="https://gabrieltalasso.github.io/tsfm-monitor/leaderboard.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TSFM Monitor">
-<meta property="og:title" content="Leaderboard | TSFM Monitor">
-<meta property="og:description" content="Resultados de modelos fundacionais de séries temporais, reunidos de leaderboards públicos.">
+<meta property="og:title" content="Leaderboard de modelos fundacionais de séries temporais | TSFM Monitor">
+<meta property="og:description" content="Pontuações de modelos fundacionais de séries temporais (TSFMs) em previsão, detecção de anomalias e classificação, combinadas de leaderboards públicos.">
 <meta property="og:url" content="https://gabrieltalasso.github.io/tsfm-monitor/pt/leaderboard.html">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Leaderboard | TSFM Monitor", "description": "Resultados de modelos fundacionais de séries temporais, reunidos de leaderboards públicos.", "inLanguage": "pt-BR", "dateModified": "2026-12-29", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "pt-BR", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://gabrieltalasso.github.io/tsfm-monitor/pt/"}, "url": "https://gabrieltalasso.github.io/tsfm-monitor/pt/leaderboard.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Leaderboard de modelos fundacionais de séries temporais | TSFM Monitor", "description": "Pontuações de modelos fundacionais de séries temporais (TSFMs) em previsão, detecção de anomalias e classificação, combinadas de leaderboards públicos.", "inLanguage": "pt-BR", "dateModified": "2026-12-30", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "pt-BR", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://gabrieltalasso.github.io/tsfm-monitor/pt/"}, "url": "https://gabrieltalasso.github.io/tsfm-monitor/pt/leaderboard.html"}</script>
 <!-- /prerender:head -->
     <link rel="icon" href="data:,">
-    <link rel="stylesheet" href="../assets/css/style.css?v=2026-12-29x">
-    <script src="../assets/js/theme.js?v=2026-12-29x"></script>
-    <script src="../data/i18n/pt.js?v=2026-12-29x" defer></script>
-    <script src="../data/leaderboard.js?v=2026-12-29x" defer></script>
-    <script src="../assets/js/common.js?v=2026-12-29x" defer></script>
-    <script src="../assets/js/leaderboard.js?v=2026-12-29x" defer></script>
-    <script src="../assets/js/analytics.js?v=2026-12-29x" defer></script>
+    <link rel="stylesheet" href="../assets/css/style.css?v=2026-12-30g">
+    <script src="../assets/js/theme.js?v=2026-12-30g"></script>
+    <script src="../data/i18n/pt.js?v=2026-12-30g" defer></script>
+    <script src="../data/leaderboard.js?v=2026-12-30g" defer></script>
+    <script src="../assets/js/common.js?v=2026-12-30g" defer></script>
+    <script src="../assets/js/leaderboard.js?v=2026-12-30g" defer></script>
+    <script src="../assets/js/analytics.js?v=2026-12-30g" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Pular para o conteúdo</a>
@@ -36,6 +36,7 @@
       <nav class="site-nav" aria-label="Principal">
         <a href="timeline.html">Linha do tempo</a>
         <a href="leaderboard.html" aria-current="page">Leaderboard</a>
+        <a href="models.html">Modelos</a>
         <a href="news.html">Notícias</a>
         <a href="about.html">Sobre</a>
       </nav>
@@ -48,7 +49,7 @@
 
     <main id="main">
       <h1>Leaderboard</h1>
-      <p class="lead">Resultados de leaderboards públicos, combinados por tarefa. Pontuações de 0 a 100; quanto maior, melhor.</p>
+      <p class="lead">Resultados de modelos fundacionais de séries temporais (TSFMs) em leaderboards públicos, combinados por tarefa. Pontuações de 0 a 100; quanto maior, melhor.</p>
       <noscript><p>Sem JavaScript, não é possível ordenar a tabela; o ranking de cada tarefa está abaixo dela.</p></noscript>
 
       <section class="panel is-wide" aria-labelledby="scores-heading">
@@ -130,7 +131,7 @@
 <tr class="static-extra"><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem posição</span></span></td><th scope="row" class="sticky"><a href="https://huggingface.co/paris-noah/Tabby-Pretrain">Tabby-Pretrain</a></th><td>Huawei Noah&#x27;s Ark Lab</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number">55,1</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number">3</td></tr>
 <tr class="static-extra"><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem posição</span></span></td><th scope="row" class="sticky"><a href="https://huggingface.co/jingang/TabICL">TabICL v1.1</a></th><td>Inria e ENS-PSL</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number">14,3</td><td class="number">1</td></tr>
 <tr class="static-extra"><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem posição</span></span></td><th scope="row" class="sticky"><a href="https://huggingface.co/jingang/TabICL">TabICLv2</a></th><td>Inria e ENS-PSL</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number">28,6</td><td class="number">1</td></tr>
-<tr class="static-extra"><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem posição</span></span></td><th scope="row" class="sticky"><a href="https://github.com/PriorLabs/tabpfn-time-series">TabPFN-TS</a></th><td>Prior Labs</td><td class="center"><span class="muted"><span aria-hidden="true">?</span><span class="visually-hidden">Não verificado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number">18,8</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number">3</td></tr>
+<tr class="static-extra"><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem posição</span></span></td><th scope="row" class="sticky"><a href="https://github.com/PriorLabs/tabpfn-time-series">TabPFN-TS</a></th><td>Prior Labs</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number">18,8</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number">3</td></tr>
 <tr class="static-extra"><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem posição</span></span></td><th scope="row" class="sticky"><a href="https://huggingface.co/Prior-Labs/tabpfn_3">TabPFN-TS-3</a></th><td>Prior Labs</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number">39,3</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number">2</td></tr>
 <tr class="static-extra"><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem posição</span></span></td><th scope="row" class="sticky"><a href="https://huggingface.co/vilhess/patch-anomaly-detector">TiFAD</a></th><td>LITIS, INSA Rouen Normandie</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number">77,8</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number">1</td></tr>
 <tr class="static-extra"><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem posição</span></span></td><th scope="row" class="sticky"><a href="https://huggingface.co/Maple728/TimeMoE-50M">Time-MoE 50M</a></th><td>Maple728</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number">12,9</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sem resultado</span></span></td><td class="number">2</td></tr>
@@ -234,7 +235,7 @@
 <tr><td class="number">56</td><th scope="row"><a href="https://huggingface.co/mldi-lab/kairos_23m">Kairos 23M</a></th><td>ShanghaiTech University</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td class="number">21,8</td><td class="number">2</td></tr>
 <tr><td class="number">57</td><th scope="row"><a href="https://huggingface.co/Salesforce/moirai-1.1-R-base">Moirai-1.1-R Base</a></th><td>Salesforce AI Research</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td class="number">19,8</td><td class="number">4</td></tr>
 <tr><td class="number">58</td><th scope="row"><a href="https://huggingface.co/google/timesfm-2.0-500m-pytorch">TimesFM-2.0 500M</a></th><td>Google Research</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td class="number">19,7</td><td class="number">4</td></tr>
-<tr><td class="number">59</td><th scope="row"><a href="https://github.com/PriorLabs/tabpfn-time-series">TabPFN-TS</a></th><td>Prior Labs</td><td class="center"><span class="muted"><span aria-hidden="true">?</span><span class="visually-hidden">Não verificado</span></span></td><td class="number">18,8</td><td class="number">3</td></tr>
+<tr><td class="number">59</td><th scope="row"><a href="https://github.com/PriorLabs/tabpfn-time-series">TabPFN-TS</a></th><td>Prior Labs</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td class="number">18,8</td><td class="number">3</td></tr>
 <tr><td class="number">60</td><th scope="row"><a href="https://huggingface.co/thuml/sundial-base-128m">Sundial Base 128M</a></th><td>Tsinghua University</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td class="number">18,2</td><td class="number">4</td></tr>
 <tr><td class="number">61</td><th scope="row"><a href="https://huggingface.co/amazon/chronos-bolt-base">Chronos-Bolt Base</a></th><td>Amazon</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td class="number">18,0</td><td class="number">6</td></tr>
 <tr><td class="number">62</td><th scope="row"><a href="https://huggingface.co/Maple728/TimeMoE-50M">Time-MoE 50M</a></th><td>Maple728</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sim</span></span></td><td class="number">12,9</td><td class="number">2</td></tr>
@@ -360,7 +361,7 @@
         <a class="support-button" href="https://buymeacoffee.com/tsfmmonitor"><span>Me pague um café <span aria-hidden="true">→</span></span></a>
         <p>Apoie este site: as doações ajudam a mantê-lo no ar e gratuito.</p>
       </div>
-      <p><!-- prerender:updated -->Última atualização: <time datetime="2026-12-29">2026-12-29</time>.<!-- /prerender:updated --> Mantido por <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
+      <p><!-- prerender:updated -->Última atualização: <time datetime="2026-12-30">2026-12-30</time>.<!-- /prerender:updated --> Mantido por <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
       <p>As pontuações vêm de leaderboards públicos, creditados na <a href="leaderboard.html#sources-heading">página do leaderboard</a>.</p>
     </footer>
   </body>

@@ -205,7 +205,7 @@ window.TIMELINE_DATA = {
     {
       "name": "TimeH2O-v1",
       "organization": "H2O.ai",
-      "date": "2026-10-22",
+      "date": "2026-10-11",
       "purpose": "A pretrained foundation model for time series forecasting.",
       "url": "https://huggingface.co/h2oai/timeh2o-v1",
       "on_leaderboard": true,
@@ -665,10 +665,10 @@ window.TIMELINE_DATA = {
       }
     },
     {
-      "name": "MOMENT-1 Base",
+      "name": "MOMENT-1 Small and Base",
       "organization": "Auton Lab (Carnegie Mellon University)",
-      "date": "2024-10-12",
-      "purpose": "The base size of MOMENT, a family of open time series foundation models for several tasks.",
+      "date": "2024-10-10",
+      "purpose": "The small and base sizes of MOMENT, a family of open time series foundation models for several tasks.",
       "url": "https://huggingface.co/AutonLab/MOMENT-1-base",
       "on_leaderboard": true,
       "links": {
@@ -687,10 +687,10 @@ window.TIMELINE_DATA = {
       }
     },
     {
-      "name": "Chronos-T5 Base",
+      "name": "Chronos-T5",
       "organization": "Amazon",
       "date": "2024-02-21",
-      "purpose": "The base size of the first Chronos models, which learn time series with a language model architecture (T5).",
+      "purpose": "The first Chronos models, which learn time series with a language model architecture (T5) for zero-shot probabilistic forecasting.",
       "url": "https://huggingface.co/amazon/chronos-t5-base",
       "on_leaderboard": true,
       "links": {
@@ -738,7 +738,7 @@ window.TIMELINE_DATA = {
       "url": "https://github.com/qianlima-lab/UniShape",
       "on_leaderboard": true,
       "links": {
-        "paper": null
+        "paper": "https://arxiv.org/abs/2601.06429"
       }
     },
     {
@@ -827,6 +827,831 @@ window.TIMELINE_DATA = {
       "on_leaderboard": false,
       "links": {
         "paper": "https://arxiv.org/abs/2402.16412"
+      }
+    },
+    {
+      "name": "Chronos-2-Synth",
+      "organization": "Amazon",
+      "date": "2025-11-24",
+      "purpose": "A version of Chronos-2 trained only on synthetic series, for zero-shot univariate, multivariate and covariate-informed forecasting.",
+      "url": "https://huggingface.co/autogluon/chronos-2-synth",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.15821"
+      }
+    },
+    {
+      "name": "MOMENT-1 Large",
+      "organization": "Auton Lab (Carnegie Mellon University)",
+      "date": "2024-05-09",
+      "purpose": "The large size of MOMENT, and the first one published, a family of open time series foundation models for several tasks.",
+      "url": "https://huggingface.co/AutonLab/MOMENT-1-large",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2402.03885"
+      }
+    },
+    {
+      "name": "Recursive Moirai-2",
+      "organization": "Emilio Cantu",
+      "date": "2026-08-03",
+      "purpose": "A small univariate forecasting model inspired by Moirai 2 and built to improve probabilistic forecasts over long horizons.",
+      "url": "https://huggingface.co/emiliocantuc/recursive-moirai-2",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "Moirai-1.0-R",
+      "organization": "Salesforce AI Research",
+      "date": "2024-02-11",
+      "purpose": "A universal forecasting transformer for zero-shot forecasts of series with any frequency and any number of variables.",
+      "url": "https://huggingface.co/Salesforce/moirai-1.0-R-large",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2402.02592"
+      }
+    },
+    {
+      "name": "PDM",
+      "organization": "Flashmind UAE",
+      "date": "2026-11-01",
+      "purpose": "Three sizes of a zero-shot forecasting model served through an API, for single or related series with covariates.",
+      "url": "https://www.flashmind.com/en/models/pdm",
+      "on_leaderboard": true,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "Granite PatchTST-FM r1",
+      "organization": "IBM Research / Rensselaer Polytechnic Institute",
+      "date": "2026-03-11",
+      "purpose": "The Apache-2.0 version of PatchTST-FM r1, for zero-shot probabilistic forecasting.",
+      "url": "https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r1",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.06909"
+      }
+    },
+    {
+      "name": "Granite PatchTST-FM r2",
+      "organization": "IBM Research / Rensselaer Polytechnic Institute",
+      "date": "2026-08-07",
+      "purpose": "The second release of PatchTST-FM, for zero-shot probabilistic forecasting.",
+      "url": "https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r2",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "PathFM",
+      "organization": "Caltech / AWS",
+      "date": "2026-10-12",
+      "purpose": "Generates sample paths of the future of multivariate series, for probabilistic forecasting.",
+      "url": "https://huggingface.co/autogluon/pathfm-300m",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.22358"
+      }
+    },
+    {
+      "name": "TTM-R3",
+      "organization": "IBM Research",
+      "date": "2026-02-09",
+      "purpose": "Third release of Tiny Time Mixers, small pretrained models for fast forecasting of multivariate series.",
+      "url": "https://huggingface.co/ibm-research/ttm-r3",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "Tafsut Univariate Base",
+      "organization": "Tafsut-FM",
+      "date": "2026-08-12",
+      "purpose": "An earlier Tafsut model, for zero-shot probabilistic forecasting of single series.",
+      "url": "https://huggingface.co/Tafsut-FM/Tafsut-univariate-base",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "Tafsut-FEV",
+      "organization": "Tafsut-FM",
+      "date": "2026-11-29",
+      "purpose": "The Tafsut forecasting model adapted with real data selected for zero-shot evaluation on fev-bench.",
+      "url": "https://huggingface.co/Tafsut-FM/Tafsut-FEV",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.38847"
+      }
+    },
+    {
+      "name": "Tafsut-GIFT",
+      "organization": "Tafsut-FM",
+      "date": "2026-11-29",
+      "purpose": "The Tafsut forecasting model adapted with real data selected for zero-shot evaluation on GIFT-Eval.",
+      "url": "https://huggingface.co/Tafsut-FM/Tafsut-GIFT",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.38847"
+      }
+    },
+    {
+      "name": "TiRex-2 (fev-bench checkpoint)",
+      "organization": "NX-AI",
+      "date": "2026-06-25",
+      "purpose": "A TiRex-2 checkpoint for zero-shot evaluation on fev-bench.",
+      "url": "https://huggingface.co/NX-AI/TiRex-2-fevbench",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.01204"
+      }
+    },
+    {
+      "name": "TiRex-2 (GIFT-Eval pretrain checkpoint)",
+      "organization": "NX-AI",
+      "date": "2026-06-24",
+      "purpose": "A TiRex-2 checkpoint for evaluation on GIFT-Eval, trained with the GIFT-Eval-Pretrain collection.",
+      "url": "https://huggingface.co/NX-AI/TiRex-2-gifteval-pretrain",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.01204"
+      }
+    },
+    {
+      "name": "TiRex-2 (GIFT-Eval zero-shot checkpoint)",
+      "organization": "NX-AI",
+      "date": "2026-06-24",
+      "purpose": "A TiRex-2 checkpoint for zero-shot evaluation on GIFT-Eval.",
+      "url": "https://huggingface.co/NX-AI/TiRex-2-gifteval-zs",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.01204"
+      }
+    },
+    {
+      "name": "VisionTS++",
+      "organization": "Zhejiang University",
+      "date": "2025-08-04",
+      "purpose": "A forecasting model that turns series into images and completes them with a pretrained vision model, for multivariate and probabilistic forecasts.",
+      "url": "https://huggingface.co/Lefei/VisionTSpp",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2508.04379"
+      }
+    },
+    {
+      "name": "Zitra-Core-v3",
+      "organization": "Zitra",
+      "date": "2026-11-26",
+      "purpose": "A compact zero-shot forecasting model, distilled from Zitra-Titan-v3, for fast use on GPU or CPU.",
+      "url": "https://huggingface.co/tomcupr/Zitra-Core-v3",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "YingLong",
+      "organization": "Alibaba",
+      "date": "2025-05-17",
+      "purpose": "A family of pretrained models in four sizes for zero-shot forecasting.",
+      "url": "https://huggingface.co/qcw2333/YingLong_300m",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2506.11029"
+      }
+    },
+    {
+      "name": "Falcon-2.0",
+      "organization": "Ant International",
+      "date": "2026-08-13",
+      "purpose": "A model for zero-shot probabilistic forecasting of single series, served through an API; no weights are published.",
+      "url": "https://github.com/ant-intl/Falcon-TST",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.13262"
+      }
+    },
+    {
+      "name": "Falcon-X",
+      "organization": "Ant International",
+      "date": "2026-05-26",
+      "purpose": "A model for zero-shot forecasting of multivariate series whose variables measure different things, served through an API.",
+      "url": "https://github.com/ant-intl/Falcon-TST/tree/main/falconx",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.27286"
+      }
+    },
+    {
+      "name": "Xihe-max",
+      "organization": "Ant",
+      "date": "2025-10-20",
+      "purpose": "The largest model of the Xihe family, for zero-shot forecasting; the paper gives no link to weights.",
+      "url": "https://arxiv.org/abs/2510.21795",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.21795"
+      }
+    },
+    {
+      "name": "Axiomorph-Chronos2-99M-v1",
+      "organization": "Axiomorph Research",
+      "date": "2026-12-14",
+      "purpose": "A reduced version of Chronos-2, with under 100M parameters, for probabilistic forecasting.",
+      "url": "https://huggingface.co/axiomorph-research/Axiomorph-Chronos2-99M-v1",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "Axiomorph-Chronos2-v1",
+      "organization": "Axiomorph Research",
+      "date": "2026-12-13",
+      "purpose": "A version of Chronos-2 with further training, for probabilistic forecasting.",
+      "url": "https://huggingface.co/axiomorph-research/Axiomorph-Chronos2-v1",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "Axiomorph-TimesFM2.5-v1",
+      "organization": "Axiomorph Research",
+      "date": "2026-12-14",
+      "purpose": "A version of TimesFM 2.5 with further training, for probabilistic forecasting.",
+      "url": "https://huggingface.co/axiomorph-research/Axiomorph-TimesFM2.5-v1",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "Axiomorph-TiRex2-v1",
+      "organization": "Axiomorph Research",
+      "date": "2026-12-15",
+      "purpose": "A version of TiRex-2 with further training, for probabilistic forecasting.",
+      "url": "https://huggingface.co/axiomorph-research/Axiomorph-TiRex2-v1",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "Super-Linear",
+      "organization": "Ben-Gurion University of the Negev",
+      "date": "2025-04-23",
+      "purpose": "A small zero-shot forecasting model that combines linear forecasters specialized by frequency.",
+      "url": "https://huggingface.co/SequentialLearning/SuperLinear",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2509.15105"
+      }
+    },
+    {
+      "name": "Yug",
+      "organization": "Birla AI Labs",
+      "date": "2026-09-30",
+      "purpose": "A model for zero-shot probabilistic forecasting of single series, with optional covariates.",
+      "url": "https://huggingface.co/birlaailabs/yug",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "TimeTron-v2-33M",
+      "organization": "Corteri Intelligence",
+      "date": "2026-07-31",
+      "purpose": "A small model distilled from Chronos-2 for probabilistic forecasting of single series.",
+      "url": "https://huggingface.co/CorteriIntelligence/TimeTron-v2-33M",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "Zeus",
+      "organization": "GestaltCog Lab @ ICT",
+      "date": "2026-07-13",
+      "purpose": "A model for forecasting, imputation, anomaly detection and classification without task-specific tuning.",
+      "url": "https://huggingface.co/GestaltCog/zeus",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.01918"
+      }
+    },
+    {
+      "name": "STRIDE (+Chronos-2)",
+      "organization": "Google Cloud AI Research",
+      "date": "2026-05-09",
+      "purpose": "Chronos-2 trained together with a small language model that adds written reasoning to its forecasts.",
+      "url": "https://arxiv.org/abs/2605.08625v1",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.08625"
+      }
+    },
+    {
+      "name": "STRIDE (+Timer-S1)",
+      "organization": "Google Cloud AI Research",
+      "date": "2026-05-09",
+      "purpose": "Timer-S1 trained together with a small language model that adds written reasoning to its forecasts.",
+      "url": "https://arxiv.org/abs/2605.08625v1",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.08625"
+      }
+    },
+    {
+      "name": "goia-forecast-nano-v0",
+      "organization": "Gredio",
+      "date": "2026-07-25",
+      "purpose": "A 4.73M-parameter model for zero-shot probabilistic forecasting of single series.",
+      "url": "https://huggingface.co/gredio/goia-forecast-nano-v0",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "CITRAS-FM",
+      "organization": "Hitachi",
+      "date": "2026-06-26",
+      "purpose": "A 7.2M-parameter model for zero-shot forecasting of one or several series, with optional covariates.",
+      "url": "https://huggingface.co/hitachi-nlp/citras-fm",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.10798"
+      }
+    },
+    {
+      "name": "Morpheus-2.0",
+      "organization": "JP Morgan Chase",
+      "date": "2026-10-16",
+      "purpose": "A probabilistic forecasting model for one or several series with covariates, at different horizons and sampling rates.",
+      "url": "https://arxiv.org/abs/2610.24321",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.24321"
+      }
+    },
+    {
+      "name": "EXAONE Forecast",
+      "organization": "LG AI Research",
+      "date": "2026-08-07",
+      "purpose": "A general zero-shot forecasting model for univariate and multivariate series, with or without covariates.",
+      "url": "https://github.com/LGAI-Research/EXAONE-Forecast",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "PatchFM-1",
+      "organization": "LITIS",
+      "date": "2025-09-28",
+      "purpose": "A zero-shot forecasting model for single series that predicts the next patch, as language models predict the next token.",
+      "url": "https://huggingface.co/vilhess/PatchFM-1",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "Reverso",
+      "organization": "MIT",
+      "date": "2026-02-19",
+      "purpose": "A family of small zero-shot forecasting models, with 200K to 2.6M parameters.",
+      "url": "https://huggingface.co/shinfxh/reverso",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.17634"
+      }
+    },
+    {
+      "name": "Eidos",
+      "organization": "Nankai University et al.",
+      "date": "2026-05-01",
+      "purpose": "A forecasting model family pretrained to predict its own internal representations of the series as well as future values.",
+      "url": "https://arxiv.org/abs/2602.14024",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.14024"
+      }
+    },
+    {
+      "name": "Farda-1",
+      "organization": "Predict.ai (CelMind)",
+      "date": "2026-12-04",
+      "purpose": "Probabilistic forecasting models for univariate and multivariate series, with past and known future covariates.",
+      "url": "https://huggingface.co/CelMind/predict-ai-farda-1",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "TinyCast",
+      "organization": "RAWS Labs",
+      "date": "2026-07-27",
+      "purpose": "A 146,505-parameter model for zero-shot probabilistic forecasting of single series, including on small embedded devices.",
+      "url": "https://huggingface.co/raws-labs/tinycast",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.15767"
+      }
+    },
+    {
+      "name": "PatchTST-FM-Extended",
+      "organization": "Rensselaer Polytechnic Institute & IBM Research",
+      "date": "2026-02-06",
+      "purpose": "A forecasting model that tests how far a standard transformer goes with a broader mix of training data.",
+      "url": "https://arxiv.org/abs/2602.06909",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.06909"
+      }
+    },
+    {
+      "name": "CleanTS-65M",
+      "organization": "Shandong University",
+      "date": "2026-01-08",
+      "purpose": "A forecasting model meant as a baseline that shows the effect of careful cleaning of training data.",
+      "url": "https://huggingface.co/EINK/CleanTS-65M",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "PCFM",
+      "organization": "Software Competence Center Hagenberg",
+      "date": "2026-08-26",
+      "purpose": "A forecasting model for systems with many related variables, such as industrial plants, that can also simulate interventions.",
+      "url": "https://huggingface.co/software-competence-center-hagenberg/PCFM",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "tabSutra 39M v1.0",
+      "organization": "tabSutra",
+      "date": "2026-11-05",
+      "purpose": "A zero-shot forecasting model that reads a series as a table, with covariates and related series.",
+      "url": "https://huggingface.co/tabsutra/tabSutra_39M_v1.0",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "TempoPFN",
+      "organization": "University of Freiburg",
+      "date": "2025-11-06",
+      "purpose": "A zero-shot forecasting model for univariate series, pretrained only on synthetic data.",
+      "url": "https://github.com/automl/TempoPFN",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.25502"
+      }
+    },
+    {
+      "name": "DeOSAlphaTimeGPTPredictor-2025",
+      "organization": "vencortex",
+      "date": "2025-10-13",
+      "purpose": "A probabilistic forecasting model for multivariate series with optional covariates, trained on financial data and used through an API key.",
+      "url": "https://huggingface.co/vencortexio/DeOSAlphaTimeGPTPredictor-2025",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "TimeSSM-10M",
+      "organization": "Yvann Vincent",
+      "date": "2026-11-13",
+      "purpose": "A small zero-shot forecasting model for univariate series that outputs nine quantiles for any horizon.",
+      "url": "https://huggingface.co/IUseAMouse/timessm-10m",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "TimeSSM-2.5M",
+      "organization": "Yvann Vincent",
+      "date": "2026-10-11",
+      "purpose": "A 2.5M-parameter zero-shot forecasting model for univariate series, built on a state space model.",
+      "url": "https://huggingface.co/IUseAMouse/timessm-2.5m",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "TimeGPT-1",
+      "organization": "Nixtla",
+      "date": "2023-10-05",
+      "purpose": "A closed model, used through an API, for zero-shot forecasting and anomaly detection.",
+      "url": "https://github.com/Nixtla/nixtla",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2310.03589"
+      }
+    },
+    {
+      "name": "TimeGPT-2",
+      "organization": "Nixtla",
+      "date": "2025-10-14",
+      "purpose": "A closed family of forecasting models for companies, announced as a private preview.",
+      "url": "https://www.nixtla.io/blog/timegpt-2-announcement",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "TimeGPT-2.1",
+      "organization": "Nixtla",
+      "date": "2025-12-10",
+      "purpose": "A closed model for univariate and multivariate forecasting, announced as a private preview.",
+      "url": "https://www.nixtla.io/blog/timegpt-2-1-announcement",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "ForecastPFN",
+      "organization": "Abacus.AI and Caltech",
+      "date": "2023-10-27",
+      "purpose": "A zero-shot forecasting model for univariate series with short histories.",
+      "url": "https://github.com/abacusai/ForecastPFN",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2311.01933"
+      }
+    },
+    {
+      "name": "GTT",
+      "organization": "Siemens Technology and Tsinghua University",
+      "date": "2024-02-12",
+      "purpose": "General Time Transformer, a model for zero-shot forecasting of multivariate series.",
+      "url": "https://github.com/cfeng783/GTT",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2402.07570"
+      }
+    },
+    {
+      "name": "UniTS",
+      "organization": "Harvard University, MIT Lincoln Laboratory and University of Virginia",
+      "date": "2024-02-16",
+      "purpose": "One model for several time series tasks, adapted to new data with prompts or fine-tuning.",
+      "url": "https://github.com/mims-harvard/UniTS",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2403.00131"
+      }
+    },
+    {
+      "name": "DADA",
+      "organization": "East China Normal University, Aalborg University and Huawei",
+      "date": "2024-05-24",
+      "purpose": "A general anomaly detection model, pretrained on many domains, for use on new series without extra training.",
+      "url": "https://arxiv.org/abs/2405.15273",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2405.15273"
+      }
+    },
+    {
+      "name": "ROSE",
+      "organization": "East China Normal University, Aalborg University and Huawei",
+      "date": "2025-03-19",
+      "purpose": "A small general forecasting model for zero-shot use or fine-tuning with few examples.",
+      "url": "https://github.com/decisionintelligence/ROSE",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2405.17478"
+      }
+    },
+    {
+      "name": "Timer",
+      "organization": "Tsinghua University",
+      "date": "2024-11-23",
+      "purpose": "A generative transformer for zero-shot point forecasting of univariate series.",
+      "url": "https://huggingface.co/thuml/timer-base-84m",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2402.02368"
+      }
+    },
+    {
+      "name": "TEMPO",
+      "organization": "University of Southern California and Google Cloud AI Research",
+      "date": "2024-06-23",
+      "purpose": "A forecasting model built on GPT-2, for zero-shot use on new series.",
+      "url": "https://huggingface.co/Melady/TEMPO",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2310.04948"
+      }
+    },
+    {
+      "name": "Moirai-MoE-1.0-R",
+      "organization": "Salesforce AI Research",
+      "date": "2024-11-01",
+      "purpose": "A version of Moirai with a mixture of experts, for zero-shot probabilistic forecasting.",
+      "url": "https://huggingface.co/Salesforce/moirai-moe-1.0-R-base",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2410.10469"
+      }
+    },
+    {
+      "name": "TimeDiT",
+      "organization": "University of Southern California",
+      "date": "2024-09-03",
+      "purpose": "A diffusion model for forecasting, imputation, anomaly detection and data generation on multivariate series.",
+      "url": "https://arxiv.org/abs/2409.02322",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2409.02322"
+      }
+    },
+    {
+      "name": "Mamba4Cast",
+      "organization": "University of Freiburg and ELLIS Institute Tübingen",
+      "date": "2024-10-11",
+      "purpose": "A zero-shot forecasting model for univariate series, based on the Mamba state space architecture.",
+      "url": "https://github.com/automl/Mamba4Cast",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2410.09385"
+      }
+    },
+    {
+      "name": "LightGTS",
+      "organization": "East China Normal University and Huawei",
+      "date": "2025-03-19",
+      "purpose": "A small general model for zero-shot forecasting on limited hardware.",
+      "url": "https://github.com/decisionintelligence/LightGTS",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2506.06005"
+      }
+    },
+    {
+      "name": "DynaMix",
+      "organization": "Central Institute of Mental Health and Heidelberg University",
+      "date": "2025-09-15",
+      "purpose": "A very small model for zero-shot reconstruction of dynamical systems and forecasting of general time series.",
+      "url": "https://huggingface.co/DurstewitzLab/dynamix",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2505.13192"
+      }
+    },
+    {
+      "name": "Falcon-TST",
+      "organization": "Ant International",
+      "date": "2025-10-11",
+      "purpose": "A large pretrained model, with about 2.5 billion parameters, for time series forecasting.",
+      "url": "https://huggingface.co/ant-intl/Falcon-TST_Large",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "SEMPO",
+      "organization": "Beijing Institute of Technology, Singapore Management University, State Information Center and Tongji University",
+      "date": "2025-10-04",
+      "purpose": "A small forecasting model for zero-shot and few-shot use.",
+      "url": "https://github.com/mala-lab/SEMPO",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.19710"
+      }
+    },
+    {
+      "name": "Cisco Time Series Model 1.0 Preview",
+      "organization": "Cisco",
+      "date": "2025-11-19",
+      "purpose": "A zero-shot model for univariate series with long histories, with much of its training data from system monitoring.",
+      "url": "https://huggingface.co/cisco-ai/cisco-time-series-model-1.0-preview",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2511.19841"
+      }
+    },
+    {
+      "name": "Cisco Time Series Model 1.0",
+      "organization": "Cisco",
+      "date": "2026-03-03",
+      "purpose": "A zero-shot forecasting model for univariate series that reads recent data and a longer, coarser history together.",
+      "url": "https://huggingface.co/cisco-ai/cisco-time-series-model-1.0",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2511.19841"
+      }
+    },
+    {
+      "name": "Cisco Time Series Model 1.5",
+      "organization": "Cisco",
+      "date": "2026-11-24",
+      "purpose": "A zero-shot forecasting model with emphasis on daily, weekly and other repeating patterns in machine data.",
+      "url": "https://huggingface.co/cisco-ai/cisco-time-series-model-1.5",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "TiCT",
+      "organization": "Visa Research",
+      "date": "2025-11-24",
+      "purpose": "A model that classifies new series from a few labeled examples, without fine-tuning.",
+      "url": "https://sites.google.com/view/tsicl",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2511.19694"
+      }
+    },
+    {
+      "name": "TIC-FM",
+      "organization": "Guangdong University of Technology, Huawei Noah's Ark Lab and others",
+      "date": "2026-02-06",
+      "purpose": "A model that classifies new series from labeled examples, without training a classifier for each dataset.",
+      "url": "https://huggingface.co/Jwpqkh/TIC-FM",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.00620"
+      }
+    },
+    {
+      "name": "TimEE",
+      "organization": "University of Freiburg, Prior Labs and others",
+      "date": "2026-07-07",
+      "purpose": "A small model that classifies new series from labeled examples in one pass, without training on each dataset.",
+      "url": "https://huggingface.co/liamsbhoo/timee",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.07500"
+      }
+    },
+    {
+      "name": "Aurora",
+      "organization": "East China Normal University",
+      "date": "2026-01-27",
+      "purpose": "A model for zero-shot probabilistic forecasting that can also use text about the series.",
+      "url": "https://huggingface.co/DecisionIntelligence/Aurora",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2509.22295"
+      }
+    },
+    {
+      "name": "TimeRadar",
+      "organization": "Singapore Management University, Chinese Academy of Sciences and State Information Center",
+      "date": "2026-02-13",
+      "purpose": "A small model for anomaly detection in new series, with zero-shot or few-shot use.",
+      "url": "https://github.com/mala-lab/TimeRadar",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.19068"
+      }
+    },
+    {
+      "name": "Hirondel-7M",
+      "organization": "Tncrd (Hugging Face account)",
+      "date": "2026-10-23",
+      "purpose": "A small zero-shot model for probabilistic forecasting of univariate series over any horizon.",
+      "url": "https://huggingface.co/Tncrd/Hirondel-7M",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "Chronos-2-Small",
+      "organization": "Amazon",
+      "date": "2025-12-03",
+      "purpose": "A smaller Chronos-2 for zero-shot probabilistic forecasting with related series and covariates.",
+      "url": "https://huggingface.co/autogluon/chronos-2-small",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.15821"
       }
     }
   ]

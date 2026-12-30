@@ -1,15 +1,15 @@
 """Write the site's data into the HTML pages, so that it can be read without JavaScript.
 
 Run from the repository root:  python3 -m pipeline.prerender
-Run it after every change to data/leaderboard.js, data/timeline.js, data/news.js or
-data/i18n/*.js. With a language code (python3 -m pipeline.prerender pt), it writes only
+Run it after every change to data/leaderboard.js, data/timeline.js, data/features.js,
+data/news.js or data/i18n/*.js. With a language code (python3 -m pipeline.prerender pt), it writes only
 the pages of that language, and not robots.txt or sitemap.xml.
 
 Most AI crawlers (ChatGPT, Claude, Perplexity) do not run JavaScript, so they only see
 what is in the HTML file. This script fills the parts of each page between
 <!-- prerender:NAME --> and <!-- /prerender:NAME --> with the same content that the
 page's JavaScript draws. In a browser, the JavaScript then replaces it. Keep the markup
-here in step with assets/js/home.js, leaderboard.js, model-cards.js and news.js.
+here in step with assets/js/home.js, leaderboard.js, model-cards.js, models.js and news.js.
 
 The English pages are in the repository root and the others in one folder per language
 (pt/, es/). Texts that come from the data or the scripts are translated by
@@ -22,6 +22,7 @@ SITE_URL is set, sitemap.xml. Do not edit the text between the markers by hand.
 from __future__ import annotations
 
 import json
+import math
 import re
 import sys
 from html import escape, unescape
@@ -42,12 +43,13 @@ MAINTAINER = {
     "url": "https://gabrieltalasso.github.io/",
     "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"],
 }
-PAGES = ["index", "timeline", "leaderboard", "news", "about"]
+PAGES = ["index", "timeline", "leaderboard", "models", "news", "about"]
 
 # Keep in step with the JavaScript files.
 HOME_PER_TASK = 5
 HOME_RELEASES = 6
 LEADERBOARD_ROWS = 15
+MODEL_ROWS = 15
 TIMELINE_CARDS = 10
 NEWS_LABELS = {"model": "Model", "paper": "Paper", "benchmark": "Benchmark", "dataset": "Dataset",
                "leaderboard": "Leaderboard"}
@@ -268,6 +270,51 @@ def leaderboard_sources(board: dict) -> str:
         f'<td>{s["retrieved"] or missing(t("Unknown"))}</td></tr>' for s in board["sources"])
 
 
+# Models page
+
+
+def format_size(value: int) -> str:
+    """85K, 9.6M, 316M, 2.5B, as formatSize() in assets/js/models.js."""
+    unit, letter = (10**9, "B") if value >= 10**9 else (10**6, "M") if value >= 10**6 else (10**3, "K")
+    tenths = math.floor(value * 10 / unit + 0.5)
+    whole = tenths >= 1000 or tenths % 10 == 0
+    return (str(math.floor(tenths / 10 + 0.5)) if whole else format_score(tenths / 10)) + letter
+
+
+def models_table(features: dict) -> str:
+    """Every release, newest first. Those without a date go last."""
+    none = missing(t("Not stated"))
+    text = lambda value: escape(t(value)) if value else none
+
+    def two_lines(value: str | None, detail: str | None) -> str:
+        first = text(value) if value or not detail else ""
+        return f'<td>{first}' + (f'<span class="cell-detail">{escape(t(detail))}</span>' if detail else "") + "</td>"
+
+    arrow = '<span aria-hidden="true">&nbsp;&nbsp;</span>'
+    head = "".join(
+        f'<th scope="col"{extra}>{t(name)}{mark}</th>' for name, extra, mark in [
+            ("Model", ' class="sticky"', arrow), ("Organization", "", arrow),
+            ("Released", ' aria-sort="descending"', '<span aria-hidden="true">&nbsp;▼</span>'),
+            ("Primary task", "", arrow), ("Parameters", "", arrow), ("Open weights", ' class="center"', arrow),
+            ("Architecture", "", arrow),
+            ("Training data", "", arrow), ("What is different, according to its authors", "", "")])
+    ordered = sorted(sorted(features["releases"], key=lambda m: name_key(m["name"])),
+                     key=lambda m: m["date"] or "", reverse=True)
+    rows = []
+    for i, m in enumerate(ordered):
+        open_weights = (f'<span><span aria-hidden="true">√</span> <span class="muted">{t("some sizes")}</span></span>'
+                        if m["open_weights"] == "some" else weights(m["open_weights"]))
+        rows.append(
+            f'<tr{" class=" + chr(34) + "static-extra" + chr(34) if i >= MODEL_ROWS else ""}>'
+            f'<th scope="row" class="sticky">{link(m["url"], m["name"])}</th>'
+            f'<td>{escape(t_name(m["organization"])) if m["organization"] else none}</td>'
+            f'<td>{time_tag(m["date"]) if m["date"] else none}</td><td>{text(m["primary_task"])}</td>'
+            f'<td>{", ".join(map(format_size, m["parameters"])) or none}</td><td class="center">{open_weights}</td>'
+            f'{two_lines(m["architecture"], m["architecture_detail"])}{two_lines(m["training_mix"], m["training_data"])}'
+            f'<td>{text(m["highlight"])}</td></tr>')
+    return f"<thead><tr>{head}</tr></thead>\n<tbody>\n" + "\n".join(rows) + "\n</tbody>"
+
+
 # News page
 
 
@@ -332,7 +379,7 @@ def head_tags(page: str, html: str) -> str:
     if page == "index":
         data = {"@context": "https://schema.org", **site, "description": description}
     else:
-        kind = {"about": "AboutPage", "news": "CollectionPage", "timeline": "CollectionPage"}.get(page, "WebPage")
+        kind = {"about": "AboutPage", "news": "CollectionPage", "timeline": "CollectionPage", "models": "CollectionPage"}.get(page, "WebPage")
         data = {"@context": "https://schema.org", "@type": kind, "name": title, "description": description,
                 "inLanguage": tag, "dateModified": last_change(html), "isPartOf": site}
         if SITE_URL:
@@ -350,7 +397,7 @@ def fill(html: str, name: str, content: str) -> str:
     return pattern.sub(lambda m: f"{m[1]}{edge}{content}{edge}{m[2]}", html)
 
 
-def write_pages(code: str, board: dict, timeline: dict, news: dict, updated: str) -> dict[str, str]:
+def write_pages(code: str, board: dict, timeline: dict, features: dict, news: dict, updated: str) -> dict[str, str]:
     """Fill the pages of one language. Returns the date of the last change of each page."""
     global language, translations
     language = code
@@ -362,6 +409,7 @@ def write_pages(code: str, board: dict, timeline: dict, news: dict, updated: str
         "timeline": {"cards": timeline_cards(timeline), "count": str(len(timeline["models"]))},
         "leaderboard": {"table": leaderboard_table(board), "tasks": leaderboard_tasks(board),
                         "sources": leaderboard_sources(board)},
+        "models": {"table": models_table(features)},
         "news": {"news": news_cards(news)},
         "about": {},
     }
@@ -388,9 +436,10 @@ def main() -> None:
     if unknown := set(codes) - set(LANGUAGES):
         raise SystemExit(f"Unknown language: {', '.join(sorted(unknown))}. Use {', '.join(LANGUAGES)}.")
     board, timeline, news = load("leaderboard.js"), load("timeline.js"), load("news.js")
+    features = load("features.js")
     # One date for the whole site, shown in every footer: the latest change of any page.
     updated = max(last_change((ROOT / page_file(page, code)).read_text()) for code in LANGUAGES for page in PAGES)
-    changes = {code: write_pages(code, board, timeline, news, updated) for code in codes}
+    changes = {code: write_pages(code, board, timeline, features, news, updated) for code in codes}
     print(f"{len(timeline['models'])} timeline models, {len(board['models'])} leaderboard models, "
           f"{len(news['items'])} news items -> {len(PAGES)} pages in {', '.join(codes)}")
     if sys.argv[1:]:

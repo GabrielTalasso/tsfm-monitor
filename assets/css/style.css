@@ -560,6 +560,76 @@ thead button:focus-visible {
   }
 }
 
+/* Models page: filters above a table with long text cells. */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-m) var(--space-l);
+}
+
+.filter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.filter label {
+  color: var(--color-muted);
+}
+
+.filter input,
+.filter select {
+  padding: 0.25rem 0.5rem;
+  max-width: 100%;
+  height: 2.25rem;
+  border: 1px solid var(--color-text);
+  border-radius: 0;
+  background: var(--color-box);
+  color: inherit;
+  font: inherit;
+}
+
+/* Columns, in order: model, organization, date, task, size, open weights,
+   architecture, training data, what is different. Slightly smaller text, so that
+   every column fits a laptop screen. */
+#models {
+  font-size: 0.875rem;
+}
+
+#models th,
+#models td {
+  min-width: 6.5rem;
+  padding-right: var(--space-m);
+  white-space: normal;
+}
+
+#models :is(td, th):nth-child(3) {
+  min-width: 0;
+  white-space: nowrap;
+}
+
+#models .center {
+  min-width: 0;
+}
+
+#models :is(td, th):is(:nth-child(7), :nth-child(8)) {
+  min-width: 11rem;
+}
+
+#models :is(td, th):nth-child(9) {
+  min-width: 20rem;
+}
+
+#models thead th {
+  vertical-align: bottom;
+}
+
+/* The second line of an architecture cell. */
+.cell-detail {
+  display: block;
+  color: var(--color-muted);
+}
+
 /* Small screens. Keep this width in step with SMALL_SCREEN in leaderboard.js. */
 @media (max-width: 40rem) {
   :root {

@@ -4,7 +4,8 @@ Run from the repository root:  python3 -m pipeline.timeline
 
 data/releases.csv is curated by hand. One row is one release: a model, or the
 sizes of a model published together. Columns:
-- name, date: the release name and its date (YYYY-MM-DD).
+- name, date: the release name and its date (YYYY-MM-DD). A release without a
+  verified date has an empty one: it is on the Models page only (pipeline/features.py).
 - date_source: where the date comes from. It is the creation date of the
   model's official page (usually its Hugging Face repository), the earliest
   one among the sizes of the release.
@@ -12,7 +13,7 @@ sizes of a model published together. Columns:
 - paper_arxiv: the arXiv id of the paper that describes the model, or empty.
 - purpose: one neutral sentence on what the model is for.
 - model_ids: the models of the release in data/models.csv, separated by spaces.
-Every release in the file enters the timeline. Releases with a model ranked on the
+Every release with a date enters the timeline. Releases with a model ranked on the
 leaderboard, in any task, are marked as such; the others are models that no source
 leaderboard lists, new or older, or that the maintainer left out of the leaderboard
 (maintainer decisions, 2026-12-23).
@@ -33,13 +34,16 @@ def main() -> None:
               for r in csv.DictReader(open(DATA / "scores" / f"{task}.csv")) if r["ranked"] == "True"}
     releases = list(csv.DictReader(open(DATA / "releases.csv")))
 
-    errors, covered, models = [], set(), []
+    errors, covered, undated, models = [], set(), [], []
     for r in releases:
         ids = r["model_ids"].split()
         for i in ids + [r["page_model_id"]]:
             if i not in registry:
                 errors.append(f"{r['name']}: unknown model {i}")
         covered.update(ids)
+        if not r["date"]:
+            undated.append(r["name"])
+            continue
         page = registry.get(r["page_model_id"], {})
         orgs = sorted({registry[i]["organization"] for i in ids if i in registry})
         org = orgs[0] if len(orgs) == 1 else None
@@ -65,8 +69,10 @@ def main() -> None:
     missing = sorted(ranked - covered)
     off = [m["name"] for m in models if not m["on_leaderboard"]]
     print(f"{len(models)} releases -> data/timeline.js; not on the leaderboard: {', '.join(off) or 'none'}")
+    if undated:
+        print("Releases without a verified date, on the Models page only:", ", ".join(undated))
     if missing:
-        print("Ranked models not on the timeline (no verified date):", ", ".join(missing))
+        print("Ranked models in no release:", ", ".join(missing))
 
 
 if __name__ == "__main__":

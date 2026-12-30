@@ -17,7 +17,7 @@ Anlu,2026-11-19,Hugging Face repository creation,anlu,2610.06180,"An anomaly det
 Chronos-3,2026-11-27,Hugging Face repository creation,chronos-3-large,,"A family of pretrained forecasting models in five sizes for univariate, multivariate and covariate-informed forecasting, with optional steering by text.",chronos-3-tiny chronos-3-mini chronos-3-small chronos-3-base chronos-3-large
 ChakraTS,2026-10-02,Hugging Face repository creation (model card only),chakrats,,A probabilistic forecasting model served through an API; no weights are published.,chakrats
 ChakraTS-OS-10M,2026-11-20,Hugging Face repository creation,chakrats-os-10m,,An open-weight forecasting model with 10.6M parameters that supports covariates and multivariate series.,chakrats-os-10m
-TimeH2O-v1,2026-10-22,Hugging Face repository creation,timeh2o-v1,2612.13597,A pretrained foundation model for time series forecasting.,timeh2o-v1
+TimeH2O-v1,2026-10-11,Hugging Face repository creation,timeh2o-v1,2612.13597,A pretrained foundation model for time series forecasting.,timeh2o-v1 timeh2o-v1-tiny
 ci-proto,2026-11-11,Hugging Face repository creation,ci-proto,2611.16934,A forecasting model for univariate and multivariate series; its authors report a context window of more than 2 million time steps.,ci-proto
 Zitra 3.5,2026-11-28,Hugging Face repository creation,zitra-titan-3.5,,Zero-shot forecasting models (Titan and Core) that predict future values and a range of likely outcomes.,zitra-core-3.5 zitra-titan-3.5
 Timestral,2026-10-14,Hugging Face repository creation,timestral-209m,2610.37585,"A family of models in four sizes for zero-shot univariate and multivariate forecasting, with covariates and probabilistic output.",timestral-5m timestral-28m timestral-123m timestral-209m
@@ -47,7 +47,7 @@ Kairos,2025-09-30,Hugging Face repository creation,kairos-50m,2509.25826,A famil
 Timer-S1,2026-04-09,Hugging Face repository creation,timer-s1,2603.04791,A billion-scale forecasting model that scales through serial computation.,timer-s1
 Moirai-2.0-R Small,2025-08-06,Hugging Face repository creation,moirai-2.0-r-small,2511.11698,The second version of Salesforce's Moirai forecasting model; its authors report that a simpler design works better.,moirai-2.0-r-small
 Moirai-1.1-R,2024-06-14,Hugging Face repository creation,moirai-1.1-r-large,2402.02592,"An update of Moirai-1.0-R, a universal forecasting transformer; its authors report better accuracy on yearly and quarterly data.",moirai-1.1-r-small moirai-1.1-r-base moirai-1.1-r-large
-Chronos-Bolt,2024-11-25,Hugging Face repository creation,chronos-bolt-base,2403.07815,Pretrained models for zero-shot forecasting based on the T5 encoder-decoder architecture.,chronos-bolt-small chronos-bolt-base
+Chronos-Bolt,2024-11-25,Hugging Face repository creation,chronos-bolt-base,2403.07815,Pretrained models for zero-shot forecasting based on the T5 encoder-decoder architecture.,chronos-bolt-small chronos-bolt-base chronos-bolt-tiny chronos-bolt-mini
 Sundial Base 128M,2025-05-13,Hugging Face repository creation,sundial-base-128m,2502.00816,"The 128M-parameter base model of Sundial, a family of pretrained forecasting models.",sundial-base-128m
 Time-MoE,2024-09-21,Hugging Face repository creation,time-moe-200m,2409.16040,"Forecasting models with a mixture-of-experts design, which runs only part of the model for each input.",time-moe-50m time-moe-200m
 TTM-R1,2024-04-05,Hugging Face repository creation,ttm-r1,2401.03955,Tiny Time Mixers: small pretrained models for zero-shot and few-shot forecasting of multivariate series.,ttm-r1
@@ -59,13 +59,13 @@ TS-ICL,2026-06-14,Hugging Face repository creation,ts-icl,2606.05878,A time-inde
 CHARM,2026-06-30,Hugging Face repository creation (model card only),charm,2605.31580,"A foundation model for multivariate time series from C3 AI, served through an API; it returns embeddings and zero-shot forecasts.",charm
 Time-RCD,2025-10-18,Hugging Face repository creation,time-rcd,2509.21190,"A model for zero-shot anomaly detection, pretrained on synthetic data.",time-rcd
 TSPulse r1,2025-06-03,Hugging Face repository creation,tspulse-r1,2505.13033,"Tiny pretrained models for fast time series analysis, including anomaly detection.",tspulse-r1
-MOMENT-1 Base,2024-10-12,Hugging Face repository creation,moment-1-base,2402.03885,"The base size of MOMENT, a family of open time series foundation models for several tasks.",moment-1-base
+MOMENT-1 Small and Base,2024-10-10,Hugging Face repository creation,moment-1-base,2402.03885,"The small and base sizes of MOMENT, a family of open time series foundation models for several tasks.",moment-1-base moment-1-small
 Lag-Llama,2024-02-07,Hugging Face repository creation,lag-llama,2310.08278,An early foundation model for probabilistic time series forecasting.,lag-llama
-Chronos-T5 Base,2024-02-21,Hugging Face repository creation,chronos-t5-base,2403.07815,"The base size of the first Chronos models, which learn time series with a language model architecture (T5).",chronos-t5-base
+Chronos-T5,2024-02-21,Hugging Face repository creation,chronos-t5-base,2403.07815,"The first Chronos models, which learn time series with a language model architecture (T5) for zero-shot probabilistic forecasting.",chronos-t5-base chronos-t5-small chronos-t5-large chronos-t5-tiny chronos-t5-mini
 ChorusTIC,2026-08-28,Hugging Face repository creation,chorustic,2608.24033,"A foundation model that classifies univariate and multivariate series from labeled examples given with the input, without training a classifier.",chorustic
 Mantis,2024-10-04,Hugging Face repository creation,mantis,2502.15637,A lightweight foundation model for time series classification.,mantis
 MantisV2,2025-11-27,Hugging Face repository creation,mantisv2,2602.17868,The second version of Mantis; its authors use synthetic data and test-time strategies to improve classification without extra training.,mantisv2
-UniShape,2025-11-12,GitHub repository creation,unishape,,A shape-aware foundation model for time series classification.,unishape
+UniShape,2025-11-12,GitHub repository creation,unishape,2601.06429,A shape-aware foundation model for time series classification.,unishape
 TabICL v1.1,2025-05-06,"GitHub release v0.1.1, which adds this checkpoint",tabicl-v1.1,2502.05564,A tabular foundation model that learns each task from labeled examples given with the input; TSC-FM applies it to time series.,tabicl-v1.1
 TabICLv2,2026-02-12,Hugging Face repository creation,tabicl-v2,2602.11139,"The second version of TabICL, a tabular foundation model that learns each task from labeled examples given with the input.",tabicl-v2
 NuTime,2024-11-12,checkpoint release date in the GitHub README,nutime,2310.07402,"A model pretrained with self-supervised learning on a large set of series, which embeds values at several numeric scales.",nutime
@@ -74,3 +74,79 @@ TimeJEPA-EBM,2026-10-12,Hugging Face repository creation,timejepa-ebm,,"A model 
 Kumo-Forecast,2026-04-07,Hugging Face repository creation,kumo-forecast,,A forecasting model that combines MOMENT encoders and a trained forecasting head with retrieval of similar patterns from past data.,kumo-forecast
 TopoVoid-0.2B-Acoustic,2026-12-10,GitHub commit that added it to the TSB-AD repository,topovoid-0.2b-acoustic,,"An anomaly detector submitted to the TSB-AD benchmark as a pretrained model; it is released only as compiled files with encrypted weights, and no paper was found.",topovoid-0.2b-acoustic
 TOTEM,2024-02-27,GitHub repository creation,totem,2402.16412,"A generalist model that turns time series from many domains into discrete tokens learned by self-supervision, then uses these fixed tokens for several tasks.",totem
+Chronos-2-Synth,2025-11-24,Hugging Face repository creation,chronos-2-synth,2510.15821,"A version of Chronos-2 trained only on synthetic series, for zero-shot univariate, multivariate and covariate-informed forecasting.",chronos-2-synth
+MOMENT-1 Large,2024-05-09,Hugging Face repository creation,moment-1-large,2402.03885,"The large size of MOMENT, and the first one published, a family of open time series foundation models for several tasks.",moment-1-large
+Recursive Moirai-2,2026-08-03,Hugging Face repository creation,recursive-moirai-2,,A small univariate forecasting model inspired by Moirai 2 and built to improve probabilistic forecasts over long horizons.,recursive-moirai-2
+Moirai-1.0-R,2024-02-11,Hugging Face repository creation,moirai-1.0-r-large,2402.02592,A universal forecasting transformer for zero-shot forecasts of series with any frequency and any number of variables.,moirai-1.0-r-large moirai-1.0-r-small moirai-1.0-r-base
+PDM,2026-11-01,official announcement on the developer's site,pdm-femto,,"Three sizes of a zero-shot forecasting model served through an API, for single or related series with covariates.",pdm-femto pdm-pico pdm-nano
+Granite PatchTST-FM r1,2026-03-11,Hugging Face repository creation,granite-patchtst-fm-r1,2602.06909,"The Apache-2.0 version of PatchTST-FM r1, for zero-shot probabilistic forecasting.",granite-patchtst-fm-r1
+Granite PatchTST-FM r2,2026-08-07,Hugging Face repository creation,granite-patchtst-fm-r2,,"The second release of PatchTST-FM, for zero-shot probabilistic forecasting.",granite-patchtst-fm-r2
+PathFM,2026-10-12,Hugging Face repository creation,pathfm-300m,2610.22358,"Generates sample paths of the future of multivariate series, for probabilistic forecasting.",pathfm-300m pathfm-125m
+TTM-R3,2026-02-09,Hugging Face repository creation,ttm-r3,,"Third release of Tiny Time Mixers, small pretrained models for fast forecasting of multivariate series.",ttm-r3
+Tafsut Univariate Base,2026-08-12,Hugging Face repository creation,tafsut-univariate-base,,"An earlier Tafsut model, for zero-shot probabilistic forecasting of single series.",tafsut-univariate-base
+Tafsut-FEV,2026-11-29,Hugging Face repository creation,tafsut-fev,2611.38847,The Tafsut forecasting model adapted with real data selected for zero-shot evaluation on fev-bench.,tafsut-fev
+Tafsut-GIFT,2026-11-29,Hugging Face repository creation,tafsut-gift,2611.38847,The Tafsut forecasting model adapted with real data selected for zero-shot evaluation on GIFT-Eval.,tafsut-gift
+TiRex-2 (fev-bench checkpoint),2026-06-25,Hugging Face repository creation,tirex-2-fevbench,2607.01204,A TiRex-2 checkpoint for zero-shot evaluation on fev-bench.,tirex-2-fevbench
+TiRex-2 (GIFT-Eval pretrain checkpoint),2026-06-24,Hugging Face repository creation,tirex-2-gifteval-pretrain,2607.01204,"A TiRex-2 checkpoint for evaluation on GIFT-Eval, trained with the GIFT-Eval-Pretrain collection.",tirex-2-gifteval-pretrain
+TiRex-2 (GIFT-Eval zero-shot checkpoint),2026-06-24,Hugging Face repository creation,tirex-2-gifteval-zs,2607.01204,A TiRex-2 checkpoint for zero-shot evaluation on GIFT-Eval.,tirex-2-gifteval-zs
+VisionTS++,2025-08-04,Hugging Face repository creation,visionts-pp-base,2508.04379,"A forecasting model that turns series into images and completes them with a pretrained vision model, for multivariate and probabilistic forecasts.",visionts-pp-base
+Zitra-Core-v3,2026-11-26,Hugging Face repository creation,zitra-core-v3,,"A compact zero-shot forecasting model, distilled from Zitra-Titan-v3, for fast use on GPU or CPU.",zitra-core-v3
+OmniScient,,,omniscient,,A version of Chronos-2 fine-tuned by 360 Labs for forecasting business time series.,omniscient
+YingLong,2025-05-17,Hugging Face repository creation,yinglong-300m,2506.11029,A family of pretrained models in four sizes for zero-shot forecasting.,yinglong-6m yinglong-50m yinglong-110m yinglong-300m
+Falcon-2.0,2026-08-13,arXiv v1,falcon-2.0,2608.13262,"A model for zero-shot probabilistic forecasting of single series, served through an API; no weights are published.",falcon-2.0
+Falcon-X,2026-05-26,arXiv v1,falcon-x,2605.27286,"A model for zero-shot forecasting of multivariate series whose variables measure different things, served through an API.",falcon-x
+Xihe-max,2025-10-20,arXiv v1,xihe-max,2510.21795,"The largest model of the Xihe family, for zero-shot forecasting; the paper gives no link to weights.",xihe-max
+Axiomorph-Chronos2-99M-v1,2026-12-14,Hugging Face repository creation,axiomorph-chronos2-99m-v1,,"A reduced version of Chronos-2, with under 100M parameters, for probabilistic forecasting.",axiomorph-chronos2-99m-v1
+Axiomorph-Chronos2-v1,2026-12-13,Hugging Face repository creation,axiomorph-chronos2-v1,,"A version of Chronos-2 with further training, for probabilistic forecasting.",axiomorph-chronos2-v1
+Axiomorph-TimesFM2.5-v1,2026-12-14,Hugging Face repository creation,axiomorph-timesfm2.5-v1,,"A version of TimesFM 2.5 with further training, for probabilistic forecasting.",axiomorph-timesfm2.5-v1
+Axiomorph-TiRex2-v1,2026-12-15,Hugging Face repository creation,axiomorph-tirex2-v1,,"A version of TiRex-2 with further training, for probabilistic forecasting.",axiomorph-tirex2-v1
+Super-Linear,2025-04-23,Hugging Face repository creation,super-linear,2509.15105,A small zero-shot forecasting model that combines linear forecasters specialized by frequency.,super-linear
+Yug,2026-09-30,Hugging Face repository creation,yug,,"A model for zero-shot probabilistic forecasting of single series, with optional covariates.",yug
+TimeTron-v2-33M,2026-07-31,Hugging Face repository creation,timetron-v2-33m,,A small model distilled from Chronos-2 for probabilistic forecasting of single series.,timetron-v2-33m
+Zeus,2026-07-13,Hugging Face repository creation,zeus,2607.01918,"A model for forecasting, imputation, anomaly detection and classification without task-specific tuning.",zeus
+STRIDE (+Chronos-2),2026-05-09,arXiv v1,stride-chronos-2,2605.08625,Chronos-2 trained together with a small language model that adds written reasoning to its forecasts.,stride-chronos-2
+STRIDE (+Timer-S1),2026-05-09,arXiv v1,stride-timer-s1,2605.08625,Timer-S1 trained together with a small language model that adds written reasoning to its forecasts.,stride-timer-s1
+goia-forecast-nano-v0,2026-07-25,Hugging Face repository creation,goia-forecast-nano-v0,,A 4.73M-parameter model for zero-shot probabilistic forecasting of single series.,goia-forecast-nano-v0
+CITRAS-FM,2026-06-26,Hugging Face repository creation,citras-fm,2606.10798,"A 7.2M-parameter model for zero-shot forecasting of one or several series, with optional covariates.",citras-fm
+Morpheus-2.0,2026-10-16,arXiv v1,morpheus-2.0,2610.24321,"A probabilistic forecasting model for one or several series with covariates, at different horizons and sampling rates.",morpheus-2.0
+EXAONE Forecast,2026-08-07,LG press release,exaone-forecast,,"A general zero-shot forecasting model for univariate and multivariate series, with or without covariates.",exaone-forecast
+PatchFM-1,2025-09-28,Hugging Face repository creation,patchfm,,"A zero-shot forecasting model for single series that predicts the next patch, as language models predict the next token.",patchfm
+Reverso,2026-02-19,Hugging Face repository creation,reverso,2602.17634,"A family of small zero-shot forecasting models, with 200K to 2.6M parameters.",reverso reverso-nano reverso-small
+Eidos,2026-05-01,GitHub repository creation,eidos,2602.14024,A forecasting model family pretrained to predict its own internal representations of the series as well as future values.,eidos
+Farda-1,2026-12-04,Hugging Face repository creation,tsfm-1-224m,,"Probabilistic forecasting models for univariate and multivariate series, with past and known future covariates.",tsfm-1-224m tsfm-1-4m tsfm-1-10m tsfm-1-28m tsfm-1-120m
+TinyCast,2026-07-27,Hugging Face repository creation,tinycast,2608.15767,"A 146,505-parameter model for zero-shot probabilistic forecasting of single series, including on small embedded devices.",tinycast
+PatchTST-FM-Extended,2026-02-06,arXiv v1,patchtst-fm-extended,2602.06909,A forecasting model that tests how far a standard transformer goes with a broader mix of training data.,patchtst-fm-extended
+CleanTS-65M,2026-01-08,Hugging Face repository creation,cleants-65m,,A forecasting model meant as a baseline that shows the effect of careful cleaning of training data.,cleants-65m
+PCFM,2026-08-26,Hugging Face repository creation,pcfm,,"A forecasting model for systems with many related variables, such as industrial plants, that can also simulate interventions.",pcfm
+tabSutra 39M v1.0,2026-11-05,Hugging Face repository creation,tabsutra-39m-v1.0,,"A zero-shot forecasting model that reads a series as a table, with covariates and related series.",tabsutra-39m-v1.0
+TempoPFN,2025-11-06,Hugging Face repository creation,tempopfn,2510.25502,"A zero-shot forecasting model for univariate series, pretrained only on synthetic data.",tempopfn
+DeOSAlphaTimeGPTPredictor-2025,2025-10-13,Hugging Face repository creation,deosalphatimegptpredictor-2025,,"A probabilistic forecasting model for multivariate series with optional covariates, trained on financial data and used through an API key.",deosalphatimegptpredictor-2025
+TimeSSM-10M,2026-11-13,Hugging Face repository creation,timessm-10m,,A small zero-shot forecasting model for univariate series that outputs nine quantiles for any horizon.,timessm-10m
+TimeSSM-2.5M,2026-10-11,Hugging Face repository creation,timessm-2.5m,,"A 2.5M-parameter zero-shot forecasting model for univariate series, built on a state space model.",timessm-2.5m
+TimeGPT-1,2023-10-05,arXiv v1,timegpt-1,2310.03589,"A closed model, used through an API, for zero-shot forecasting and anomaly detection.",timegpt-1
+TimeGPT-2,2025-10-14,announcement on the developer's site,timegpt-2-mini,,"A closed family of forecasting models for companies, announced as a private preview.",timegpt-2-mini timegpt-2 timegpt-2-pro
+TimeGPT-2.1,2025-12-10,announcement on the developer's site,timegpt-2.1,,"A closed model for univariate and multivariate forecasting, announced as a private preview.",timegpt-2.1
+ForecastPFN,2023-10-27,GitHub repository creation,forecastpfn,2311.01933,A zero-shot forecasting model for univariate series with short histories.,forecastpfn
+GTT,2024-02-12,arXiv v1,gtt-tiny,2402.07570,"General Time Transformer, a model for zero-shot forecasting of multivariate series.",gtt-tiny gtt-small gtt-large
+UniTS,2024-02-16,GitHub repository creation,units-x32,2403.00131,"One model for several time series tasks, adapted to new data with prompts or fine-tuning.",units-x32 units-x128
+DADA,2024-05-24,arXiv v1,dada,2405.15273,"A general anomaly detection model, pretrained on many domains, for use on new series without extra training.",dada
+ROSE,2025-03-19,GitHub repository creation,rose-7.4m,2405.17478,A small general forecasting model for zero-shot use or fine-tuning with few examples.,rose-7.4m
+Timer,2024-11-23,Hugging Face repository creation,timer-base-84m,2402.02368,A generative transformer for zero-shot point forecasting of univariate series.,timer-base-84m
+TEMPO,2024-06-23,Hugging Face repository creation,tempo-80m,2310.04948,"A forecasting model built on GPT-2, for zero-shot use on new series.",tempo-80m
+Moirai-MoE-1.0-R,2024-11-01,Hugging Face repository creation,moirai-moe-1.0-r-small,2410.10469,"A version of Moirai with a mixture of experts, for zero-shot probabilistic forecasting.",moirai-moe-1.0-r-small moirai-moe-1.0-r-base
+TimeDiT,2024-09-03,arXiv v1,timedit-s-33m,2409.02322,"A diffusion model for forecasting, imputation, anomaly detection and data generation on multivariate series.",timedit-s-33m timedit-b-130m timedit-l-460m timedit-xl-680m
+Mamba4Cast,2024-10-11,GitHub repository creation,mamba4cast-27m,2410.09385,"A zero-shot forecasting model for univariate series, based on the Mamba state space architecture.",mamba4cast-27m
+LightGTS,2025-03-19,GitHub repository creation,lightgts-tiny,2506.06005,A small general model for zero-shot forecasting on limited hardware.,lightgts-tiny lightgts-mini
+DynaMix,2025-09-15,Hugging Face repository creation,dynamix-3d-alrnn-v1.0,2505.13192,A very small model for zero-shot reconstruction of dynamical systems and forecasting of general time series.,dynamix-3d-alrnn-v1.0 dynamix-6d-alrnn-v1.0
+Falcon-TST,2025-10-11,Hugging Face repository creation,falcon-tst-large,,"A large pretrained model, with about 2.5 billion parameters, for time series forecasting.",falcon-tst-large
+SEMPO,2025-10-04,GitHub repository creation,sempo-6.5m,2510.19710,A small forecasting model for zero-shot and few-shot use.,sempo-6.5m
+Cisco Time Series Model 1.0 Preview,2025-11-19,Hugging Face repository creation,cisco-tsm-1.0-preview,2511.19841,"A zero-shot model for univariate series with long histories, with much of its training data from system monitoring.",cisco-tsm-1.0-preview
+Cisco Time Series Model 1.0,2026-03-03,Hugging Face repository creation,cisco-tsm-1.0,2511.19841,"A zero-shot forecasting model for univariate series that reads recent data and a longer, coarser history together.",cisco-tsm-1.0
+Cisco Time Series Model 1.5,2026-11-24,Hugging Face repository creation,cisco-tsm-1.5,,"A zero-shot forecasting model with emphasis on daily, weekly and other repeating patterns in machine data.",cisco-tsm-1.5
+TiCT,2025-11-24,arXiv v1,tict,2511.19694,"A model that classifies new series from a few labeled examples, without fine-tuning.",tict
+TIC-FM,2026-02-06,Hugging Face repository creation,tic-fm,2602.00620,"A model that classifies new series from labeled examples, without training a classifier for each dataset.",tic-fm
+TimEE,2026-07-07,Hugging Face repository creation,timee-4.5m,2607.07500,"A small model that classifies new series from labeled examples in one pass, without training on each dataset.",timee-4.5m
+Aurora,2026-01-27,Hugging Face repository creation,aurora-210.8m,2509.22295,A model for zero-shot probabilistic forecasting that can also use text about the series.,aurora-210.8m
+TimeRadar,2026-02-13,GitHub repository creation,timeradar-1.6m,2602.19068,"A small model for anomaly detection in new series, with zero-shot or few-shot use.",timeradar-1.6m
+Hirondel-7M,2026-10-23,Hugging Face repository creation,hirondel-7m,,A small zero-shot model for probabilistic forecasting of univariate series over any horizon.,hirondel-7m
+Chronos-2-Small,2025-12-03,Hugging Face repository creation,chronos-2-small,2510.15821,A smaller Chronos-2 for zero-shot probabilistic forecasting with related series and covariates.,chronos-2-small
