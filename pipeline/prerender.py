@@ -497,7 +497,7 @@ def family_page(family: dict, families: list[dict], board: dict, updated: str) -
     html = fill(html, "updated", f"{t('Last updated')} {time_tag(updated)}.")
     html = fill(html, "head", head_tags(page, html))
     # The page is one folder below the others, so its relative links go one level up.
-    return re.sub(r'\b(href|src)="(?![a-z]+:|#)', r'\1="../', html)
+    return re.sub(r'\b(href|src)="(?![a-z]+:|#)(?:\./)?', r'\1="../', html)
 
 
 # News page
@@ -528,10 +528,15 @@ def page_url(page: str, code: str) -> str:
 
 
 def language_links(page: str) -> str:
-    """The same page in each language. Relative links, so they also work from disk."""
+    """The same page in each language. The home pages are linked by folder, without index.html."""
     up = "" if language == "en" else "../"
+
+    def address(code: str) -> str:
+        path = page + ".html" if code == language else up + page_file(page, code)
+        return path.removesuffix("index.html") or "./"
+
     return "\n".join(
-        f'<a href="{page + ".html" if code == language else up + page_file(page, code)}" lang="{tag}" hreflang="{tag}" '
+        f'<a href="{address(code)}" lang="{tag}" hreflang="{tag}" '
         f'title="{name}"{" aria-current=" + chr(34) + "true" + chr(34) if code == language else ""}>{code.upper()}</a>'
         for code, (tag, name) in LANGUAGES.items())
 
