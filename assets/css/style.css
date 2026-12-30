@@ -865,6 +865,15 @@ thead button:focus-visible {
   }
 }
 
+/* The link to the general models, after the models of a domain: the tint of the title bars. */
+.release-list .is-general {
+  background: var(--color-bar);
+}
+
+.release-list .is-general .release-meta {
+  color: inherit;
+}
+
 /* Main domains: one pixel icon each, in whole pixels of its 11 x 11 grid. */
 .domain-icon {
   display: block;

@@ -554,7 +554,8 @@ def load_domains(timeline: dict, features: dict) -> list[dict]:
     return domains
 
 
-def domain_page(domain: dict, domains: list[dict], updated: str) -> str:
+def domain_page(domain: dict, domains: list[dict], general: int, updated: str) -> str:
+    """The whole page. The last box of the models links to the Models page, for the general models."""
     text = lambda template, **more: escape(t(template, name=t(domain["name"]), **more))
     paragraphs = "\n".join(f"<p>{text(p)}</p>" for p in domain["text"])
     sources = ", ".join(link(url, name) for name, url in domain["sources"])
@@ -567,8 +568,8 @@ def domain_page(domain: dict, domains: list[dict], updated: str) -> str:
       <h2 id="releases-heading">{text("Models built for this domain")}</h2>
       <ol class="release-list">
 {family_releases(domain)}
+<li class="is-general"><h3 class="release-name"><a href="models.html">{text("General models")} <span aria-hidden="true">→</span></a></h3><p class="release-meta">{text("{count} models", count=general)}</p><p>{text("Models made for series of any domain, which can also be used in this one.")}</p></li>
       </ol>
-      <p class="more"><a href="models.html">{text("All models")} <span aria-hidden="true">→</span></a></p>
       </section>
 
       <section class="panel is-quiet" aria-labelledby="others-heading">
@@ -701,7 +702,8 @@ def write_pages(code: str, board: dict, timeline: dict, features: dict, news: di
         path.write_text(html)
         changes[page] = last_change(html)
     whole = {f"models/{f['id']}": family_page(f, families, board, updated) for f in families}
-    whole |= {f"domains/{d['id']}": domain_page(d, domains, updated) for d in domains}
+    general = sum(m["domain"] == "General" for m in features["releases"])
+    whole |= {f"domains/{d['id']}": domain_page(d, domains, general, updated) for d in domains}
     for page, html in whole.items():
         path = ROOT / page_file(page, code)
         path.parent.mkdir(exist_ok=True)
