@@ -21,6 +21,7 @@ python3 -m pipeline.prerender    # data/*.js -> the HTML pages, robots.txt, site
 
 - `prerender` writes the lists and tables into the HTML pages, because most AI crawlers do not run JavaScript. Run it last, after every change to `data/leaderboard.js`, `data/timeline.js`, `data/features.js`, `data/news.js` or `data/i18n/*.js`, and after changing the version tags. It replaces only the text between the `prerender` markers. Its markup repeats what the page scripts draw: when one changes, change the other.
 - Languages: the English pages are in the repository root, Portuguese in `pt/` and Spanish in `es/`. The text of each page is written by hand in each folder. Texts from the data and the page scripts are translated in `data/i18n/<language>.js`, keyed by the English text. `prerender` lists the texts that have no translation; they show in English until one is added. `python3 -m pipeline.prerender pt` writes one language only.
+- `prerender` also writes the pages of the main model families, `models/<id>.html`, whole and in every language. The families are in `FAMILIES` in `pipeline/prerender.py`; their models are those with the same `family` and `organization` in `data/models.csv`, so fill in `family` when adding a model to one of them.
 - `SITE_URL` in `pipeline/prerender.py` is the public address. If it is empty, the pages have no canonical address and `sitemap.xml` is not written.
 
 ## Files

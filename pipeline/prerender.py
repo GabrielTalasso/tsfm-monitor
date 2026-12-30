@@ -18,9 +18,12 @@ stays in English, and this script lists it.
 
 It also writes the language links in each header, the search and sharing tags in each <head>, robots.txt and, once
 SITE_URL is set, sitemap.xml. Do not edit the text between the markers by hand.
+
+The pages of the main model families, models/<id>.html, are written whole by this script.
 """
 from __future__ import annotations
 
+import csv
 import json
 import math
 import re
@@ -48,6 +51,24 @@ MAINTAINER = {
     "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"],
 }
 PAGES = ["index", "timeline", "leaderboard", "models", "news", "about"]
+
+# The best-known model families, each with its own page, models/<id>.html, written whole by
+# this script (maintainer request, 2026-12-30). The order is that of the "Main models" box on
+# the home page, which shows the first five and then the other five. "family" and
+# "organization" are as in data/models.csv; models of the same family by another developer are
+# left out. "own" lists the leaderboards run by the developer's own organization.
+FAMILIES = [
+    {"id": "chronos", "family": "Chronos", "organization": "Amazon", "own": ["fev-bench", "cref"]},
+    {"id": "timesfm", "family": "TimesFM", "organization": "Google Research", "own": []},
+    {"id": "toto", "family": "Toto", "organization": "Datadog", "own": ["boom"]},
+    {"id": "moirai", "family": "Moirai", "organization": "Salesforce AI Research", "own": ["gift-eval"]},
+    {"id": "timestral", "family": "Timestral", "organization": "Mistral AI", "own": []},
+    {"id": "tirex", "family": "TiRex", "organization": "NX-AI", "own": []},
+    {"id": "t0", "family": "t0", "organization": "The Forecasting Company", "own": []},
+    {"id": "flowstate", "family": "FlowState", "organization": "IBM Research", "own": []},
+    {"id": "sundial", "family": "Sundial", "organization": "Tsinghua University", "own": []},
+    {"id": "ttm", "family": "TTM", "organization": "IBM Research", "own": []},
+]
 
 # Keep in step with the JavaScript files.
 HOME_PER_TASK = 5
@@ -186,6 +207,20 @@ def home_leaderboard(board: dict) -> str:
     return "\n".join(tables)
 
 
+def main_models(families: list[dict], leave_out: str = "") -> str:
+    """The boxes that open the family pages, on the home page and at the end of each family page."""
+    items = []
+    for f in families:
+        if f["id"] == leave_out:
+            continue
+        latest = f["releases"][0]
+        items.append(
+            f'<li><p class="release-name"><a href="models/{f["id"]}.html">{escape(f["family"])}</a></p>'
+            f'<p class="release-meta">{escape(t_name(f["organization"]))}</p>'
+            f'<p>{escape(t("Latest release:"))} {escape(latest["name"])}, {time_tag(latest["date"])}</p></li>')
+    return "\n".join(items)
+
+
 # Timeline page
 
 
@@ -243,6 +278,18 @@ def leaderboard_table(board: dict) -> str:
             f'<td class="center">{weights(m["open_weights"])}</td>{scores}'
             f'<td class="number">{source_count(m, "overall")}</td></tr>')
     return f"<thead><tr>{head}</tr></thead>\n<tbody>\n" + "\n".join(rows) + "\n</tbody>"
+
+
+def leaderboard_summary(board: dict) -> str:
+    """One sentence with the first place of each view. Models that share it are all named."""
+    first = {}
+    for view in ["overall", *(task["id"] for task in board["tasks"])]:
+        models = sorted((m for m in board["models"] if rank_of(m, board["models"], view) == 1),
+                        key=lambda m: name_key(m["name"]))
+        first[view] = f" {t('and')} ".join(link(m["url"], m["name"]) for m in models)
+    date = max(s["retrieved"] for s in board["sources"])
+    return "<p>" + t("In first place on {date}: {forecasting} in forecasting, {anomaly_detection} in anomaly detection, "
+                     "{classification} in classification, and {overall} overall.", date=time_tag(date), **first) + "</p>"
 
 
 def leaderboard_tasks(board: dict) -> str:
@@ -317,6 +364,140 @@ def models_table(features: dict) -> str:
             f'{two_lines(m["architecture"], m["architecture_detail"])}{two_lines(m["training_mix"], m["training_data"])}'
             f'<td>{text(m["highlight"])}</td></tr>')
     return f"<thead><tr>{head}</tr></thead>\n<tbody>\n" + "\n".join(rows) + "\n</tbody>"
+
+
+# Family pages: models/<id>.html
+
+
+def load_families(board: dict, timeline: dict, features: dict) -> list[dict]:
+    """FAMILIES, each with its releases (newest first), their characteristics and its scores."""
+    rows = lambda name: list(csv.DictReader((DATA / name).open()))
+    registry = {m["model_id"]: m for m in rows("models.csv")}
+    of_release = {r["name"]: r["model_ids"].split() for r in rows("releases.csv")}
+    by_source = {r["model_id"]: json.loads(r["per_source"]) for r in rows("scores/forecasting.csv")}
+    families = []
+    for f in FAMILIES:
+        ids = [i for i, m in registry.items() if (m["family"], m["organization"]) == (f["family"], f["organization"])]
+        names = {registry[i]["name"] for i in ids}
+        mine = lambda items: [m for m in items if set(of_release.get(m["name"], [])) & set(ids)]
+        family = {**f, "releases": newest_first(mine(timeline["models"])),
+                  "features": {"releases": mine(features["releases"])},
+                  "scored": [m for m in board["models"] if m["name"] in names],
+                  "by_source": {registry[i]["name"]: (registry[i]["url"], by_source[i]) for i in ids if i in by_source}}
+        if not family["releases"] or not family["by_source"]:
+            raise SystemExit(f"No releases or no results for the family {f['family']}.")
+        families.append(family)
+    return families
+
+
+def family_releases(family: dict) -> str:
+    items = []
+    for m in family["releases"]:
+        label = escape(t("Paper for {name}", name=m["name"]))
+        paper = (f'<p>{link(m["links"]["paper"], t("Paper"), f""" aria-label="{label}" """.rstrip())}</p>'
+                 if m["links"].get("paper") else "")
+        items.append(f'<li><h3 class="release-name">{link(m["url"], m["name"])}</h3>'
+                     f'<p class="release-meta">{time_tag(m["date"])}</p><p>{escape(t(m["purpose"]))}</p>{paper}</li>')
+    return "\n".join(items)
+
+
+def family_scores(family: dict, board: dict) -> str:
+    """The scores of the leaderboard page, with the rank among all its models."""
+    views = [("forecasting", "Forecasting"), ("anomaly_detection", "Anomaly detection"),
+             ("classification", "Classification"), ("overall", "Overall")]
+
+    def cell(m: dict, view: str) -> str:
+        if m["scores"][view] is None:
+            return f'<td class="number">{missing(t("No result"))}</td>'
+        return (f'<td class="number">{format_score(m["scores"][view])} '
+                f'<span class="muted">(#{rank_of(m, board["models"], view)})</span></td>')
+
+    ordered = sorted(family["scored"], key=lambda m: (-(m["scores"]["forecasting"] or -1), name_key(m["name"])))
+    rows = "\n".join(f'<tr><th scope="row" class="sticky">{link(m["url"], m["name"])}</th>'
+                     + "".join(cell(m, view) for view, _ in views) + "</tr>" for m in ordered)
+    head = "".join(f'<th scope="col" class="number">{t(name)}</th>' for _, name in views)
+    return (f'<thead><tr><th scope="col" class="sticky">{t("Model")}</th>{head}</tr></thead>\n<tbody>\n{rows}\n</tbody>')
+
+
+def family_sources(family: dict, board: dict) -> str:
+    """The 0-100 forecasting score on each leaderboard, also for models on only one."""
+    used = {s for _, scores in family["by_source"].values() for s in scores}
+    sources = [s for s in board["sources"] if s["id"] in used]
+    head = "".join(f'<th scope="col" class="number">{link(s["url"], s["name"])}{" *" if s["id"] in family["own"] else ""}</th>'
+                   for s in sources)
+    average = lambda scores: sum(scores.values()) / len(scores)
+    ordered = sorted(family["by_source"].items(), key=lambda x: (-len(x[1][1]), -average(x[1][1]), name_key(x[0])))
+    rows = "\n".join(
+        f'<tr><th scope="row" class="sticky">{link(url, name)}</th>' + "".join(
+            f'<td class="number">{format_score(scores[s["id"]]) if s["id"] in scores else missing(t("No result"))}</td>'
+            for s in sources) + "</tr>" for name, (url, scores) in ordered)
+    return f'<thead><tr><th scope="col" class="sticky">{t("Model")}</th>{head}</tr></thead>\n<tbody>\n{rows}\n</tbody>'
+
+
+def family_page(family: dict, families: list[dict], board: dict, updated: str) -> str:
+    """The whole page. The header and the footer come from the About page of the same language."""
+    page = f"models/{family['id']}"
+    values = {"name": family["family"], "organization": t_name(family["organization"])}
+    text = lambda template, **more: escape(t(template, **values, **more))
+    used = {s for _, scores in family["by_source"].values() for s in scores}
+    own = f'<p class="section-note">{text("* Run by the organization that develops these models.")}</p>' if used & set(family["own"]) else ""
+    date = max(s["retrieved"] for s in board["sources"])
+    # Not every family has a model with enough sources to be on the leaderboard page.
+    scores = (f'<h3 id="scores-heading">{text("Scores by task")}</h3>\n'
+              f'<p>{text("Scores from 0 to 100, higher is better. In parentheses, the rank among all models on the leaderboard.")}</p>\n'
+              f'<div class="table-scroll"><table aria-labelledby="scores-heading">{family_scores(family, board)}</table></div>\n'
+              if family["scored"] else "")
+    main = f"""<main id="main">
+      <h1>{escape(family["family"])} <span class="title-tagline">– {text("Time series foundation models by {organization}")}</span></h1>
+      <p class="lead">{text("Every {name} release followed by this site, with its sizes, architecture and results on public leaderboards.")}</p>
+
+      <section class="panel" aria-labelledby="releases-heading">
+      <h2 id="releases-heading">{text("Releases")}</h2>
+      <ol class="release-list">
+{family_releases(family)}
+      </ol>
+      </section>
+
+      <section class="panel" aria-labelledby="results-heading">
+      <h2 id="results-heading">{text("Results on public leaderboards")}</h2>
+      <div class="panel-body">
+{scores}<h3 id="by-source-heading">{text("Forecasting, by leaderboard")}</h3>
+<p>{text("The position on each leaderboard, among foundation models, from 100 (first) to 0 (last).")}</p>
+<div class="table-scroll"><table aria-labelledby="by-source-heading">{family_sources(family, board)}</table></div>
+{own}
+<p class="section-note">{text("Results retrieved up to {date}.", date=date)} <a href="about.html">{text("How scores work")}</a>. <a href="leaderboard.html">{text("Full leaderboard")}</a>.</p>
+      </div>
+      </section>
+
+      <section class="panel is-wide" aria-labelledby="models-heading">
+      <h2 id="models-heading">{text("Model characteristics")}</h2>
+      <div class="panel-body">
+      <div class="table-scroll"><table id="models" aria-labelledby="models-heading">{models_table(family["features"])}</table></div>
+      </div>
+      </section>
+
+      <section class="panel is-quiet" aria-labelledby="others-heading">
+      <h2 id="others-heading">{text("Other main models")}</h2>
+      <ul class="release-list">
+{main_models(families, leave_out=family["id"])}
+      </ul>
+      </section>
+    </main>"""
+    title = text("{name} Time Series Models: Versions, Sizes and Results") + f" | {SITE_NAME}"
+    description = text("{name}, time series foundation models by {organization}: releases, sizes, architecture, open weights and results on public leaderboards.")
+    html = (ROOT / page_file("about", language)).read_text()
+    for pattern, new in [(r"<!DOCTYPE html>", "<!DOCTYPE html>\n<!-- Written by pipeline/prerender.py. Do not edit by hand. -->"),
+                         (r"<title>.*?</title>", f"<title>{title}</title>"),
+                         (r'<meta name="description" content=".*?">', f'<meta name="description" content="{description}">'),
+                         (r' aria-current="page"', ""), (r'<main id="main">.*?</main>', main)]:
+        html, count = re.subn(pattern, lambda _: new, html, flags=re.S | re.I)
+        if count != 1:
+            raise SystemExit(f"Expected one match of {pattern} in {page_file('about', language)}.")
+    html = fill(html, "languages", language_links(page))
+    html = fill(html, "updated", f"{t('Last updated')} {time_tag(updated)}.")
+    html = fill(html, "head", head_tags(page, html))
+    # The page is one folder below the others, so its relative links go one level up.
+    return re.sub(r'\b(href|src)="(?![a-z]+:|#)', r'\1="../', html)
 
 
 # News page
@@ -404,7 +585,8 @@ def fill(html: str, name: str, content: str) -> str:
     return pattern.sub(lambda m: f"{m[1]}{edge}{content}{edge}{m[2]}", html)
 
 
-def write_pages(code: str, board: dict, timeline: dict, features: dict, news: dict, updated: str) -> dict[str, str]:
+def write_pages(code: str, board: dict, timeline: dict, features: dict, news: dict, families: list[dict],
+                updated: str) -> dict[str, str]:
     """Fill the pages of one language. Returns the date of the last change of each page."""
     global language, translations
     language = code
@@ -412,9 +594,9 @@ def write_pages(code: str, board: dict, timeline: dict, features: dict, news: di
     untranslated.clear()
     blocks = {
         "index": {"timeline": home_timeline(timeline), "releases": home_releases(timeline),
-                  "leaderboard": home_leaderboard(board)},
+                  "leaderboard": home_leaderboard(board), "main-models": main_models(families)},
         "timeline": {"cards": timeline_cards(timeline), "count": str(len(timeline["models"]))},
-        "leaderboard": {"table": leaderboard_table(board), "tasks": leaderboard_tasks(board),
+        "leaderboard": {"summary": leaderboard_summary(board), "table": leaderboard_table(board), "tasks": leaderboard_tasks(board),
                         "sources": leaderboard_sources(board)},
         "models": {"table": models_table(features)},
         "news": {"news": news_cards(news)},
@@ -427,6 +609,13 @@ def write_pages(code: str, board: dict, timeline: dict, features: dict, news: di
         for name, content in {"head": head_tags(page, html), "languages": language_links(page),
                               "updated": f"{t('Last updated')} {time_tag(updated)}.", **blocks[page]}.items():
             html = fill(html, name, content)
+        path.write_text(html)
+        changes[page] = last_change(html)
+    for family in families:
+        page = f"models/{family['id']}"
+        path = ROOT / page_file(page, code)
+        path.parent.mkdir(exist_ok=True)
+        html = family_page(family, families, board, updated)
         path.write_text(html)
         changes[page] = last_change(html)
     for text in script_texts():
@@ -444,11 +633,12 @@ def main() -> None:
         raise SystemExit(f"Unknown language: {', '.join(sorted(unknown))}. Use {', '.join(LANGUAGES)}.")
     board, timeline, news = load("leaderboard.js"), load("timeline.js"), load("news.js")
     features = load("features.js")
+    families = load_families(board, timeline, features)
     # One date for the whole site, shown in every footer: the latest change of any page.
     updated = max(last_change((ROOT / page_file(page, code)).read_text()) for code in LANGUAGES for page in PAGES)
-    changes = {code: write_pages(code, board, timeline, features, news, updated) for code in codes}
+    changes = {code: write_pages(code, board, timeline, features, news, families, updated) for code in codes}
     print(f"{len(timeline['models'])} timeline models, {len(board['models'])} leaderboard models, "
-          f"{len(news['items'])} news items -> {len(PAGES)} pages in {', '.join(codes)}")
+          f"{len(news['items'])} news items -> {len(PAGES) + len(families)} pages in {', '.join(codes)}")
     if sys.argv[1:]:
         return
 

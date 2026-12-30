@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<!-- Written by pipeline/prerender.py. Do not edit by hand. -->
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Moirai, modelos de series temporales: versiones y resultados | TSFM Monitor</title>
+    <meta name="description" content="Moirai, modelos fundacionales de series temporales (Salesforce AI Research): lanzamientos, tamaños, arquitectura, pesos abiertos y resultados en leaderboards públicos.">
+    <!-- prerender:head -->
+<link rel="canonical" href="https://tsfm-monitor.com/es/models/moirai.html">
+<link rel="alternate" hreflang="en" href="https://tsfm-monitor.com/models/moirai.html">
+<link rel="alternate" hreflang="pt-BR" href="https://tsfm-monitor.com/pt/models/moirai.html">
+<link rel="alternate" hreflang="es" href="https://tsfm-monitor.com/es/models/moirai.html">
+<link rel="alternate" hreflang="x-default" href="https://tsfm-monitor.com/models/moirai.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TSFM Monitor">
+<meta property="og:title" content="Moirai, modelos de series temporales: versiones y resultados | TSFM Monitor">
+<meta property="og:description" content="Moirai, modelos fundacionales de series temporales (Salesforce AI Research): lanzamientos, tamaños, arquitectura, pesos abiertos y resultados en leaderboards públicos.">
+<meta property="og:url" content="https://tsfm-monitor.com/es/models/moirai.html">
+<meta property="og:image" content="https://tsfm-monitor.com/assets/icons/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Time Series Foundation Models Monitor: releases, performance, weights and news">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Moirai, modelos de series temporales: versiones y resultados | TSFM Monitor", "description": "Moirai, modelos fundacionales de series temporales (Salesforce AI Research): lanzamientos, tamaños, arquitectura, pesos abiertos y resultados en leaderboards públicos.", "inLanguage": "es", "dateModified": "2026-12-30", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "es", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://tsfm-monitor.com/es/"}, "url": "https://tsfm-monitor.com/es/models/moirai.html"}</script>
+<!-- /prerender:head -->
+    <link rel="icon" href="../../favicon.ico" sizes="48x48">
+    <link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+    <link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-30i">
+    <script src="../../assets/js/theme.js?v=2026-12-30i"></script>
+    <script src="../../data/i18n/es.js?v=2026-12-30i" defer></script>
+    <script src="../../assets/js/analytics.js?v=2026-12-30i" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+
+    <header class="site-header">
+      <a class="site-name" href="../index.html">TSFM Monitor</a>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="../timeline.html">Cronología</a>
+        <a href="../leaderboard.html">Leaderboard</a>
+        <a href="../models.html">Modelos</a>
+        <a href="../news.html">Noticias</a>
+        <a href="../about.html">Acerca de</a>
+      </nav>
+      <nav class="lang-nav" aria-label="Idioma"><!-- prerender:languages -->
+<a href="../../models/moirai.html" lang="en" hreflang="en" title="English">EN</a>
+<a href="../../pt/models/moirai.html" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a>
+<a href="../models/moirai.html" lang="es" hreflang="es" title="Español" aria-current="true">ES</a>
+<!-- /prerender:languages --></nav>
+    </header>
+
+    <main id="main">
+      <h1>Moirai <span class="title-tagline">– Modelos fundacionales de series temporales (Salesforce AI Research)</span></h1>
+      <p class="lead">Todos los lanzamientos de Moirai seguidos por este sitio, con tamaños, arquitectura y resultados en leaderboards públicos.</p>
+
+      <section class="panel" aria-labelledby="releases-heading">
+      <h2 id="releases-heading">Lanzamientos</h2>
+      <ol class="release-list">
+<li><h3 class="release-name"><a href="https://huggingface.co/Salesforce/moirai-2.0-R-small">Moirai-2.0-R Small</a></h3><p class="release-meta"><time datetime="2025-08-06">2025-08-06</time></p><p>La segunda versión de Moirai, el modelo de pronóstico de Salesforce; sus autores informan de que un diseño más simple funciona mejor.</p><p><a href="https://arxiv.org/abs/2511.11698" aria-label="Artículo de Moirai-2.0-R Small">Artículo</a></p></li>
+<li><h3 class="release-name"><a href="https://huggingface.co/Salesforce/moirai-moe-1.0-R-base">Moirai-MoE-1.0-R</a></h3><p class="release-meta"><time datetime="2024-11-01">2024-11-01</time></p><p>Una versión de Moirai con mezcla de expertos, para el pronóstico probabilístico zero-shot.</p><p><a href="https://arxiv.org/abs/2410.10469" aria-label="Artículo de Moirai-MoE-1.0-R">Artículo</a></p></li>
+<li><h3 class="release-name"><a href="https://huggingface.co/Salesforce/moirai-1.1-R-large">Moirai-1.1-R</a></h3><p class="release-meta"><time datetime="2024-06-14">2024-06-14</time></p><p>Una actualización de Moirai-1.0-R, un transformer de pronóstico universal; sus autores informan de una mayor precisión en datos anuales y trimestrales.</p><p><a href="https://arxiv.org/abs/2402.02592" aria-label="Artículo de Moirai-1.1-R">Artículo</a></p></li>
+<li><h3 class="release-name"><a href="https://huggingface.co/Salesforce/moirai-1.0-R-large">Moirai-1.0-R</a></h3><p class="release-meta"><time datetime="2024-02-11">2024-02-11</time></p><p>Un transformer de pronóstico universal para pronósticos zero-shot de series con cualquier frecuencia y cualquier número de variables.</p><p><a href="https://arxiv.org/abs/2402.02592" aria-label="Artículo de Moirai-1.0-R">Artículo</a></p></li>
+      </ol>
+      </section>
+
+      <section class="panel" aria-labelledby="results-heading">
+      <h2 id="results-heading">Resultados en leaderboards públicos</h2>
+      <div class="panel-body">
+<h3 id="scores-heading">Puntuaciones por tarea</h3>
+<p>Puntuaciones de 0 a 100; cuanto más alta, mejor. Entre paréntesis, la posición entre todos los modelos del leaderboard.</p>
+<div class="table-scroll"><table aria-labelledby="scores-heading"><thead><tr><th scope="col" class="sticky">Modelo</th><th scope="col" class="number">Pronóstico</th><th scope="col" class="number">Detección de anomalías</th><th scope="col" class="number">Clasificación</th><th scope="col" class="number">General</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/Salesforce/moirai-2.0-R-small">Moirai-2.0-R Small</a></th><td class="number">30,7 <span class="muted">(#50)</span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/Salesforce/moirai-1.1-R-large">Moirai-1.1-R Large</a></th><td class="number">23,6 <span class="muted">(#53)</span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/Salesforce/moirai-1.1-R-small">Moirai-1.1-R Small</a></th><td class="number">22,4 <span class="muted">(#55)</span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/Salesforce/moirai-1.1-R-base">Moirai-1.1-R Base</a></th><td class="number">19,8 <span class="muted">(#57)</span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td></tr>
+</tbody></table></div>
+<h3 id="by-source-heading">Pronóstico, por leaderboard</h3>
+<p>La posición en cada leaderboard, entre los modelos fundacionales, de 100 (primero) a 0 (último).</p>
+<div class="table-scroll"><table aria-labelledby="by-source-heading"><thead><tr><th scope="col" class="sticky">Modelo</th><th scope="col" class="number"><a href="https://huggingface.co/spaces/Datadog/BOOM">BOOM</a></th><th scope="col" class="number"><a href="https://huggingface.co/spaces/autogluon/fev-bench">CREF</a></th><th scope="col" class="number"><a href="https://huggingface.co/spaces/autogluon/fev-bench">fev-bench</a></th><th scope="col" class="number"><a href="https://huggingface.co/spaces/Salesforce/GIFT-Eval">GIFT-Eval</a> *</th><th scope="col" class="number"><a href="https://impermanent.timecopilot.dev/">Impermanent</a></th><th scope="col" class="number"><a href="https://huggingface.co/spaces/Real-TSF/TIME-leaderboard">TIME</a></th><th scope="col" class="number"><a href="https://ts-arena.live/">TS-Arena</a></th></tr></thead>
+<tbody>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/Salesforce/moirai-2.0-R-small">Moirai-2.0-R Small</a></th><td class="number">31,2</td><td class="number">30,0</td><td class="number">7,1</td><td class="number">33,6</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number">16,4</td><td class="number">65,9</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/Salesforce/moirai-1.1-R-base">Moirai-1.1-R Base</a></th><td class="number">50,0</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number">14,8</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number">0,0</td><td class="number">14,6</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/Salesforce/moirai-1.1-R-large">Moirai-1.1-R Large</a></th><td class="number">43,8</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number">17,2</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number">9,8</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/Salesforce/moirai-1.1-R-small">Moirai-1.1-R Small</a></th><td class="number">37,5</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number">7,3</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/Salesforce/moirai-1.0-R-large">Moirai-1.0-R Large</a></th><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number">80,0</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td></tr>
+</tbody></table></div>
+<p class="section-note">* Mantenido por la organización que desarrolla estos modelos.</p>
+<p class="section-note">Resultados obtenidos hasta el 2026-12-28. <a href="../about.html">Cómo funcionan las puntuaciones</a>. <a href="../leaderboard.html">Leaderboard completo</a>.</p>
+      </div>
+      </section>
+
+      <section class="panel is-wide" aria-labelledby="models-heading">
+      <h2 id="models-heading">Características de los modelos</h2>
+      <div class="panel-body">
+      <div class="table-scroll"><table id="models" aria-labelledby="models-heading"><thead><tr><th scope="col" class="sticky">Modelo<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Organización<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" aria-sort="descending">Lanzamiento<span aria-hidden="true">&nbsp;▼</span></th><th scope="col">Tarea principal<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Parámetros<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" class="center">Pesos abiertos<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Arquitectura<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Datos de entrenamiento<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Qué es diferente, según sus autores</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/Salesforce/moirai-2.0-R-small">Moirai-2.0-R Small</a></th><td>Salesforce AI Research</td><td><time datetime="2025-08-06">2025-08-06</time></td><td>Pronóstico</td><td>11,4M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sí</span></span></td><td>Transformer, solo decoder<span class="cell-detail">Patches de 16 pasos, varios patches pronosticados juntos, salida cuantílica</span></td><td>Reales y sintéticos<span class="cell-detail">36 millones de series, 295 mil millones de observaciones: GIFT-Eval, mezclas, KernelSynth sintético, Salesforce</span></td><td>Los autores dicen que un diseño más simple, con una red decoder-only, un solo tamaño de patch y pérdida cuantílica, es más preciso, el doble de rápido y treinta veces más pequeño que Moirai 1.0-Large.</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/Salesforce/moirai-moe-1.0-R-base">Moirai-MoE-1.0-R</a></th><td>Salesforce AI Research</td><td><time datetime="2024-11-01">2024-11-01</time></td><td>Pronóstico</td><td>117M, 935M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sí</span></span></td><td>Transformer, solo decoder<span class="cell-detail">Mezcla de 32 expertos (2 activos), patches de 16, atención entre variables</span></td><td>Solo reales<span class="cell-detail">LOTSA: 27,6 mil millones de observaciones de nueve dominios</span></td><td>Los autores dicen que una mezcla de expertos permite que el modelo se especialice token a token a partir de los datos, en lugar de usar capas separadas para cada frecuencia.</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/Salesforce/moirai-1.1-R-large">Moirai-1.1-R</a></th><td>Salesforce AI Research</td><td><time datetime="2024-06-14">2024-06-14</time></td><td>Pronóstico</td><td>13,8M, 91,4M, 311M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sí</span></span></td><td>Transformer, solo encoder<span class="cell-detail">Encoder enmascarado, varios tamaños de patch, atención entre variables, mezcla de distribuciones</span></td><td><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">No indicado</span></span></td><td>Su model card informa de un error cerca de un 20% menor que el de Moirai-1.0-R en series de baja frecuencia, como datos anuales y trimestrales, en 40 conjuntos de datos.</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/Salesforce/moirai-1.0-R-large">Moirai-1.0-R</a></th><td>Salesforce AI Research</td><td><time datetime="2024-02-11">2024-02-11</time></td><td>Pronóstico</td><td>13,8M, 91,4M, 311M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sí</span></span></td><td>Transformer, solo encoder<span class="cell-detail">Encoder enmascarado, varios tamaños de patch, atención entre variables, mezcla de distribuciones</span></td><td>Solo reales<span class="cell-detail">LOTSA: 27,6 mil millones de observaciones de nueve dominios</span></td><td>Los autores presentan un modelo universal para cualquier frecuencia y cualquier número de variables, entrenado con LOTSA, un archivo abierto de más de 27 mil millones de observaciones que también publicaron.</td></tr>
+</tbody></table></div>
+      </div>
+      </section>
+
+      <section class="panel is-quiet" aria-labelledby="others-heading">
+      <h2 id="others-heading">Otros modelos principales</h2>
+      <ul class="release-list">
+<li><p class="release-name"><a href="../models/chronos.html">Chronos</a></p><p class="release-meta">Amazon</p><p>Lanzamiento más reciente: Chronos-3-Synth, <time datetime="2026-12-18">2026-12-18</time></p></li>
+<li><p class="release-name"><a href="../models/timesfm.html">TimesFM</a></p><p class="release-meta">Google Research</p><p>Lanzamiento más reciente: TimesFM-3, <time datetime="2026-08-24">2026-08-24</time></p></li>
+<li><p class="release-name"><a href="../models/toto.html">Toto</a></p><p class="release-meta">Datadog</p><p>Lanzamiento más reciente: Toto-2.0, <time datetime="2026-04-14">2026-04-14</time></p></li>
+<li><p class="release-name"><a href="../models/timestral.html">Timestral</a></p><p class="release-meta">Mistral AI</p><p>Lanzamiento más reciente: Timestral, <time datetime="2026-10-14">2026-10-14</time></p></li>
+<li><p class="release-name"><a href="../models/tirex.html">TiRex</a></p><p class="release-meta">NX-AI</p><p>Lanzamiento más reciente: TiRex-2 (fev-bench checkpoint), <time datetime="2026-06-25">2026-06-25</time></p></li>
+<li><p class="release-name"><a href="../models/t0.html">t0</a></p><p class="release-meta">The Forecasting Company</p><p>Lanzamiento más reciente: t0-gamma, <time datetime="2026-10-12">2026-10-12</time></p></li>
+<li><p class="release-name"><a href="../models/flowstate.html">FlowState</a></p><p class="release-meta">IBM Research</p><p>Lanzamiento más reciente: FlowState, <time datetime="2025-09-10">2025-09-10</time></p></li>
+<li><p class="release-name"><a href="../models/sundial.html">Sundial</a></p><p class="release-meta">Tsinghua University</p><p>Lanzamiento más reciente: Sundial Base 128M, <time datetime="2025-05-13">2025-05-13</time></p></li>
+<li><p class="release-name"><a href="../models/ttm.html">TTM</a></p><p class="release-meta">IBM Research</p><p>Lanzamiento más reciente: TTM-R3, <time datetime="2026-02-09">2026-02-09</time></p></li>
+      </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-support">
+        <a class="support-button" href="https://buymeacoffee.com/tsfmmonitor"><span>Invítame a un café <span aria-hidden="true">→</span></span></a>
+        <p>Apoya este sitio: las donaciones ayudan a mantenerlo en línea y gratuito.</p>
+      </div>
+      <p><!-- prerender:updated -->Última actualización <time datetime="2026-12-30">2026-12-30</time>.<!-- /prerender:updated --> Sitio mantenido por <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
+      <p>Las puntuaciones provienen de leaderboards públicos, citados en la <a href="../leaderboard.html#sources-heading">página del leaderboard</a>.</p>
+    </footer>
+  </body>
+</html>

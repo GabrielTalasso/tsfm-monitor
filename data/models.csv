@@ -10,7 +10,7 @@ chakrats-os-10m,ChakraTS-OS-10M,ChakraTS,YHat Labs,yhatlabs/ChakraTS-OS-10M,http
 charm,CHARM,,C3 AI,,https://huggingface.co/c3aiia3c/CHARM,no,2026-12-20,63300000,"model card, Model summary (~63.3M, of which the encoder ~59M)"
 chorustic,ChorusTIC,,"GDUT, Huawei Noah's Ark Lab and others",JTF2000/ChorusTIC,https://huggingface.co/JTF2000/ChorusTIC,yes,2026-12-20,,
 chronos-2,Chronos-2,Chronos,Amazon,amazon/chronos-2,https://huggingface.co/amazon/chronos-2,yes,2026-12-20,120000000,model card (120M)
-chronos-2-small,Chronos-2 Small,,Amazon,,https://huggingface.co/autogluon/chronos-2-small,yes,2026-12-30,28000000,model card (28M)
+chronos-2-small,Chronos-2 Small,Chronos,Amazon,,https://huggingface.co/autogluon/chronos-2-small,yes,2026-12-30,28000000,model card (28M)
 chronos-2-synth,Chronos-2-Synth,Chronos,Amazon,autogluon/chronos-2-synth,https://huggingface.co/autogluon/chronos-2-synth,yes,2026-12-30,118985888,number of parameters in the weights file (safetensors total)
 chronos-3-base,Chronos-3 Base,Chronos,Amazon,amazon/chronos-3-base,https://huggingface.co/amazon/chronos-3-base,yes,2026-12-20,473000000,"model card, table of sizes"
 chronos-3-large,Chronos-3 Large,Chronos,Amazon,amazon/chronos-3-large,https://huggingface.co/amazon/chronos-3-large,yes,2026-12-20,1500000000,"model card, table of sizes"
@@ -28,9 +28,9 @@ chronos-bolt-small,Chronos-Bolt Small,Chronos,Amazon,amazon/chronos-bolt-small,h
 chronos-bolt-tiny,Chronos-Bolt Tiny,Chronos,Amazon,amazon/chronos-bolt-tiny,https://huggingface.co/amazon/chronos-bolt-tiny,yes,2026-12-30,9000000,"model card, table of sizes"
 chronos-t5-base,Chronos-T5 Base,Chronos,Amazon,amazon/chronos-t5-base,https://huggingface.co/amazon/chronos-t5-base,yes,2026-12-20,200000000,"model card, table of sizes"
 chronos-t5-large,Chronos-T5 Large,Chronos,Amazon,amazon/chronos-t5-large,https://huggingface.co/amazon/chronos-t5-large,yes,2026-12-30,710000000,"model card, table of sizes"
-chronos-t5-mini,Chronos-T5 Mini,,Amazon,,https://huggingface.co/amazon/chronos-t5-tiny,yes,2026-12-30,20000000,"model card, table of sizes"
+chronos-t5-mini,Chronos-T5 Mini,Chronos,Amazon,,https://huggingface.co/amazon/chronos-t5-tiny,yes,2026-12-30,20000000,"model card, table of sizes"
 chronos-t5-small,Chronos-T5 Small,Chronos,Amazon,amazon/chronos-t5-small,https://huggingface.co/amazon/chronos-t5-small,yes,2026-12-30,46000000,"model card, table of sizes"
-chronos-t5-tiny,Chronos-T5 Tiny,,Amazon,,https://huggingface.co/amazon/chronos-t5-tiny,yes,2026-12-30,8000000,"model card, table of sizes"
+chronos-t5-tiny,Chronos-T5 Tiny,Chronos,Amazon,,https://huggingface.co/amazon/chronos-t5-tiny,yes,2026-12-30,8000000,"model card, table of sizes"
 ci-proto,ci-proto,ci-proto,Continuous Intelligence,ContinuousIntelligence/ci-proto,https://huggingface.co/ContinuousIntelligence/ci-proto,yes,2026-12-20,167190592,"config.json, parameters (model card: 167M)"
 cisco-tsm-1.0,Cisco Time Series Model 1.0,,Cisco,,https://huggingface.co/cisco-ai/cisco-time-series-model-1.0,yes,2026-12-30,250000000,model card (250M)
 cisco-tsm-1.0-preview,Cisco Time Series Model 1.0 Preview,,Cisco,,https://huggingface.co/cisco-ai/cisco-time-series-model-1.0-preview,yes,2026-12-30,500000000,"paper (""500M parameters in total"")"
@@ -90,8 +90,8 @@ moirai-1.1-r-base,Moirai-1.1-R Base,Moirai,Salesforce AI Research,Salesforce/moi
 moirai-1.1-r-large,Moirai-1.1-R Large,Moirai,Salesforce AI Research,Salesforce/moirai-1.1-R-large,https://huggingface.co/Salesforce/moirai-1.1-R-large,yes,2026-12-20,310970624,number of parameters in the weights file (safetensors total)
 moirai-1.1-r-small,Moirai-1.1-R Small,Moirai,Salesforce AI Research,Salesforce/moirai-1.1-R-small,https://huggingface.co/Salesforce/moirai-1.1-R-small,yes,2026-12-20,13827528,number of parameters in the weights file (safetensors total)
 moirai-2.0-r-small,Moirai-2.0-R Small,Moirai,Salesforce AI Research,Salesforce/moirai-2.0-R-small,https://huggingface.co/Salesforce/moirai-2.0-R-small,yes,2026-12-20,11400000,"paper, Table 1 (11.4M)"
-moirai-moe-1.0-r-base,Moirai-MoE-1.0-R Base,,Salesforce AI Research,,https://huggingface.co/Salesforce/moirai-moe-1.0-R-base,yes,2026-12-30,935000000,"paper, Table 1 (total parameters)"
-moirai-moe-1.0-r-small,Moirai-MoE-1.0-R Small,,Salesforce AI Research,,https://huggingface.co/Salesforce/moirai-moe-1.0-R-base,yes,2026-12-30,117000000,"paper, Table 1 (total parameters)"
+moirai-moe-1.0-r-base,Moirai-MoE-1.0-R Base,Moirai,Salesforce AI Research,,https://huggingface.co/Salesforce/moirai-moe-1.0-R-base,yes,2026-12-30,935000000,"paper, Table 1 (total parameters)"
+moirai-moe-1.0-r-small,Moirai-MoE-1.0-R Small,Moirai,Salesforce AI Research,,https://huggingface.co/Salesforce/moirai-moe-1.0-R-base,yes,2026-12-30,117000000,"paper, Table 1 (total parameters)"
 moment-1-base,MOMENT-1 Base,MOMENT,Auton Lab (Carnegie Mellon University),AutonLab/MOMENT-1-base,https://huggingface.co/AutonLab/MOMENT-1-base,yes,2026-12-20,125000000,"paper, Pre-training Setup (""approximately 125 (40, 385) million parameters"")"
 moment-1-large,MOMENT-1 Large,MOMENT,Auton Lab (Carnegie Mellon University),AutonLab/MOMENT-1-large,https://huggingface.co/AutonLab/MOMENT-1-large,yes,2026-12-30,385000000,"paper, Pre-training Setup (""approximately 125 (40, 385) million parameters"")"
 moment-1-small,MOMENT-1 Small,MOMENT,Auton Lab (Carnegie Mellon University),AutonLab/MOMENT-1-small,https://huggingface.co/AutonLab/MOMENT-1-small,yes,2026-12-30,40000000,"paper, Pre-training Setup (""approximately 125 (40, 385) million parameters"")"

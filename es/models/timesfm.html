@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<!-- Written by pipeline/prerender.py. Do not edit by hand. -->
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TimesFM, modelos de series temporales: versiones y resultados | TSFM Monitor</title>
+    <meta name="description" content="TimesFM, modelos fundacionales de series temporales (Google Research): lanzamientos, tamaños, arquitectura, pesos abiertos y resultados en leaderboards públicos.">
+    <!-- prerender:head -->
+<link rel="canonical" href="https://tsfm-monitor.com/es/models/timesfm.html">
+<link rel="alternate" hreflang="en" href="https://tsfm-monitor.com/models/timesfm.html">
+<link rel="alternate" hreflang="pt-BR" href="https://tsfm-monitor.com/pt/models/timesfm.html">
+<link rel="alternate" hreflang="es" href="https://tsfm-monitor.com/es/models/timesfm.html">
+<link rel="alternate" hreflang="x-default" href="https://tsfm-monitor.com/models/timesfm.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TSFM Monitor">
+<meta property="og:title" content="TimesFM, modelos de series temporales: versiones y resultados | TSFM Monitor">
+<meta property="og:description" content="TimesFM, modelos fundacionales de series temporales (Google Research): lanzamientos, tamaños, arquitectura, pesos abiertos y resultados en leaderboards públicos.">
+<meta property="og:url" content="https://tsfm-monitor.com/es/models/timesfm.html">
+<meta property="og:image" content="https://tsfm-monitor.com/assets/icons/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Time Series Foundation Models Monitor: releases, performance, weights and news">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "TimesFM, modelos de series temporales: versiones y resultados | TSFM Monitor", "description": "TimesFM, modelos fundacionales de series temporales (Google Research): lanzamientos, tamaños, arquitectura, pesos abiertos y resultados en leaderboards públicos.", "inLanguage": "es", "dateModified": "2026-12-30", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "es", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://tsfm-monitor.com/es/"}, "url": "https://tsfm-monitor.com/es/models/timesfm.html"}</script>
+<!-- /prerender:head -->
+    <link rel="icon" href="../../favicon.ico" sizes="48x48">
+    <link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+    <link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-30i">
+    <script src="../../assets/js/theme.js?v=2026-12-30i"></script>
+    <script src="../../data/i18n/es.js?v=2026-12-30i" defer></script>
+    <script src="../../assets/js/analytics.js?v=2026-12-30i" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+
+    <header class="site-header">
+      <a class="site-name" href="../index.html">TSFM Monitor</a>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="../timeline.html">Cronología</a>
+        <a href="../leaderboard.html">Leaderboard</a>
+        <a href="../models.html">Modelos</a>
+        <a href="../news.html">Noticias</a>
+        <a href="../about.html">Acerca de</a>
+      </nav>
+      <nav class="lang-nav" aria-label="Idioma"><!-- prerender:languages -->
+<a href="../../models/timesfm.html" lang="en" hreflang="en" title="English">EN</a>
+<a href="../../pt/models/timesfm.html" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a>
+<a href="../models/timesfm.html" lang="es" hreflang="es" title="Español" aria-current="true">ES</a>
+<!-- /prerender:languages --></nav>
+    </header>
+
+    <main id="main">
+      <h1>TimesFM <span class="title-tagline">– Modelos fundacionales de series temporales (Google Research)</span></h1>
+      <p class="lead">Todos los lanzamientos de TimesFM seguidos por este sitio, con tamaños, arquitectura y resultados en leaderboards públicos.</p>
+
+      <section class="panel" aria-labelledby="releases-heading">
+      <h2 id="releases-heading">Lanzamientos</h2>
+      <ol class="release-list">
+<li><h3 class="release-name"><a href="https://huggingface.co/google/timesfm-3.0-pytorch">TimesFM-3</a></h3><p class="release-meta"><time datetime="2026-08-24">2026-08-24</time></p><p>La tercera versión del modelo de pronóstico preentrenado de Google Research, publicada con una licencia no comercial.</p></li>
+<li><h3 class="release-name"><a href="https://huggingface.co/google/timesfm-2.5-200m-pytorch">TimesFM-2.5 200M</a></h3><p class="release-meta"><time datetime="2025-09-02">2025-09-02</time></p><p>Una versión de 200M de parámetros del modelo de pronóstico preentrenado de Google Research.</p></li>
+<li><h3 class="release-name"><a href="https://huggingface.co/google/timesfm-2.0-500m-pytorch">TimesFM-2.0 500M</a></h3><p class="release-meta"><time datetime="2024-12-24">2024-12-24</time></p><p>Una versión de 500M de parámetros del modelo de pronóstico preentrenado de Google Research.</p></li>
+<li><h3 class="release-name"><a href="https://huggingface.co/google/timesfm-1.0-200m">TimesFM-1.0 200M</a></h3><p class="release-meta"><time datetime="2024-05-03">2024-05-03</time></p><p>Un modelo preentrenado, solo con decodificador, para el pronóstico de series temporales.</p><p><a href="https://arxiv.org/abs/2310.10688" aria-label="Artículo de TimesFM-1.0 200M">Artículo</a></p></li>
+      </ol>
+      </section>
+
+      <section class="panel" aria-labelledby="results-heading">
+      <h2 id="results-heading">Resultados en leaderboards públicos</h2>
+      <div class="panel-body">
+<h3 id="scores-heading">Puntuaciones por tarea</h3>
+<p>Puntuaciones de 0 a 100; cuanto más alta, mejor. Entre paréntesis, la posición entre todos los modelos del leaderboard.</p>
+<div class="table-scroll"><table aria-labelledby="scores-heading"><thead><tr><th scope="col" class="sticky">Modelo</th><th scope="col" class="number">Pronóstico</th><th scope="col" class="number">Detección de anomalías</th><th scope="col" class="number">Clasificación</th><th scope="col" class="number">General</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/google/timesfm-3.0-pytorch">TimesFM-3</a></th><td class="number">54,1 <span class="muted">(#32)</span></td><td class="number">15,8 <span class="muted">(#25)</span></td><td class="number">15,8 <span class="muted">(#22)</span></td><td class="number">28,6 <span class="muted">(#11)</span></td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/google/timesfm-2.5-200m-pytorch">TimesFM-2.5 200M</a></th><td class="number">41,5 <span class="muted">(#40)</span></td><td class="number">0,0 <span class="muted">(#29)</span></td><td class="number">0,0 <span class="muted">(#26)</span></td><td class="number">13,8 <span class="muted">(#12)</span></td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/google/timesfm-2.0-500m-pytorch">TimesFM-2.0 500M</a></th><td class="number">19,7 <span class="muted">(#58)</span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/google/timesfm-1.0-200m">TimesFM-1.0 200M</a></th><td class="number">3,0 <span class="muted">(#68)</span></td><td class="number">22,2 <span class="muted">(#23)</span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td></tr>
+</tbody></table></div>
+<h3 id="by-source-heading">Pronóstico, por leaderboard</h3>
+<p>La posición en cada leaderboard, entre los modelos fundacionales, de 100 (primero) a 0 (último).</p>
+<div class="table-scroll"><table aria-labelledby="by-source-heading"><thead><tr><th scope="col" class="sticky">Modelo</th><th scope="col" class="number"><a href="https://huggingface.co/spaces/Datadog/BOOM">BOOM</a></th><th scope="col" class="number"><a href="https://huggingface.co/spaces/Forgis/CAFE-leaderboard">CAFE (Forgis)</a></th><th scope="col" class="number"><a href="https://huggingface.co/spaces/autogluon/fev-bench">CREF</a></th><th scope="col" class="number"><a href="https://huggingface.co/spaces/autogluon/fev-bench">fev-bench</a></th><th scope="col" class="number"><a href="https://huggingface.co/spaces/Salesforce/GIFT-Eval">GIFT-Eval</a></th><th scope="col" class="number"><a href="https://impermanent.timecopilot.dev/">Impermanent</a></th><th scope="col" class="number"><a href="https://huggingface.co/spaces/Real-TSF/TIME-leaderboard">TIME</a></th><th scope="col" class="number"><a href="https://ts-arena.live/">TS-Arena</a></th></tr></thead>
+<tbody>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/google/timesfm-2.5-200m-pytorch">TimesFM-2.5 200M</a></th><td class="number">56,2</td><td class="number">0,0</td><td class="number">70,0</td><td class="number">32,1</td><td class="number">47,5</td><td class="number">40,0</td><td class="number">34,5</td><td class="number">51,2</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/google/timesfm-3.0-pytorch">TimesFM-3</a></th><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number">5,3</td><td class="number">20,0</td><td class="number">67,9</td><td class="number">86,1</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number">67,3</td><td class="number">78,0</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/google/timesfm-2.0-500m-pytorch">TimesFM-2.0 500M</a></th><td class="number">25,0</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number">9,8</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number">14,5</td><td class="number">29,3</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/google/timesfm-1.0-200m">TimesFM-1.0 200M</a></th><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number">2,5</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td><td class="number">3,6</td><td class="number"><span class="muted"><span aria-hidden="true">–</span><span class="visually-hidden">Sin resultado</span></span></td></tr>
+</tbody></table></div>
+
+<p class="section-note">Resultados obtenidos hasta el 2026-12-28. <a href="../about.html">Cómo funcionan las puntuaciones</a>. <a href="../leaderboard.html">Leaderboard completo</a>.</p>
+      </div>
+      </section>
+
+      <section class="panel is-wide" aria-labelledby="models-heading">
+      <h2 id="models-heading">Características de los modelos</h2>
+      <div class="panel-body">
+      <div class="table-scroll"><table id="models" aria-labelledby="models-heading"><thead><tr><th scope="col" class="sticky">Modelo<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Organización<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" aria-sort="descending">Lanzamiento<span aria-hidden="true">&nbsp;▼</span></th><th scope="col">Tarea principal<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Parámetros<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" class="center">Pesos abiertos<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Arquitectura<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Datos de entrenamiento<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Qué es diferente, según sus autores</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/google/timesfm-3.0-pytorch">TimesFM-3</a></th><td>Google Research</td><td><time datetime="2026-08-24">2026-08-24</time></td><td>Pronóstico</td><td>330M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sí</span></span></td><td>Transformer, solo decoder<span class="cell-detail">Patches de 32 pasos; alterna atención causal temporal y entre series</span></td><td>Reales y sintéticos<span class="cell-detail">Más de 1 billón de puntos, reales y sintéticos: GIFT-Eval Pretrain, Wikipedia, Google Trends</span></td><td>Se presenta como el primer TimesFM preentrenado para pronóstico multivariado: pronostica varias series a la vez, usa covariables pasadas y futuras conocidas, y completa todo el horizonte en una sola pasada.</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/google/timesfm-2.5-200m-pytorch">TimesFM-2.5 200M</a></th><td>Google Research</td><td><time datetime="2025-09-02">2025-09-02</time></td><td>Pronóstico</td><td>200M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sí</span></span></td><td>Transformer, solo decoder<span class="cell-detail">20 capas; patches de 32 pasos; módulo opcional de cuantiles (30M)</span></td><td>Reales y sintéticos<span class="cell-detail">GIFT-Eval Pretrain, visitas a Wikipedia, Google Trends, datos sintéticos y aumentados; cantidad no indicada</span></td><td>Los desarrolladores informan de menos parámetros que TimesFM-2.0 (200M frente a 500M), un contexto más largo, de hasta 16.000 pasos, y ninguna necesidad de indicar la frecuencia de la serie.</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/google/timesfm-2.0-500m-pytorch">TimesFM-2.0 500M</a></th><td>Google Research</td><td><time datetime="2024-12-24">2024-12-24</time></td><td>Pronóstico</td><td>500M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sí</span></span></td><td>Transformer, solo decoder<span class="cell-detail">50 capas; patches de entrada de 32 pasos y salida de 128</span></td><td>Reales y sintéticos<span class="cell-detail">Datos de TimesFM-1.0 (que incluyen series sintéticas) y datasets de LOTSA; cantidad no indicada</span></td><td>Su model card dice que lee hasta 2.048 pasos pasados, frente a 512 en TimesFM-1.0, y que se centra en pronósticos puntuales, con salidas de cuantiles experimentales y sin calibrar.</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/google/timesfm-1.0-200m">TimesFM-1.0 200M</a></th><td>Google Research</td><td><time datetime="2024-05-03">2024-05-03</time></td><td>Pronóstico</td><td>200M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sí</span></span></td><td>Transformer, solo decoder<span class="cell-detail">Patches de entrada de 32 pasos y de salida de 128</span></td><td>Reales y sintéticos<span class="cell-detail">Unos 381 mil millones de puntos, sobre todo visitas a Wikipedia; 6,1 mil millones sintéticos</span></td><td>Los autores informan de que un decoder preentrenado con patches de muchas series se acerca, en zero-shot, a modelos supervisados entrenados para cada dataset, con distintos historiales, horizontes y granularidades.</td></tr>
+</tbody></table></div>
+      </div>
+      </section>
+
+      <section class="panel is-quiet" aria-labelledby="others-heading">
+      <h2 id="others-heading">Otros modelos principales</h2>
+      <ul class="release-list">
+<li><p class="release-name"><a href="../models/chronos.html">Chronos</a></p><p class="release-meta">Amazon</p><p>Lanzamiento más reciente: Chronos-3-Synth, <time datetime="2026-12-18">2026-12-18</time></p></li>
+<li><p class="release-name"><a href="../models/toto.html">Toto</a></p><p class="release-meta">Datadog</p><p>Lanzamiento más reciente: Toto-2.0, <time datetime="2026-04-14">2026-04-14</time></p></li>
+<li><p class="release-name"><a href="../models/moirai.html">Moirai</a></p><p class="release-meta">Salesforce AI Research</p><p>Lanzamiento más reciente: Moirai-2.0-R Small, <time datetime="2025-08-06">2025-08-06</time></p></li>
+<li><p class="release-name"><a href="../models/timestral.html">Timestral</a></p><p class="release-meta">Mistral AI</p><p>Lanzamiento más reciente: Timestral, <time datetime="2026-10-14">2026-10-14</time></p></li>
+<li><p class="release-name"><a href="../models/tirex.html">TiRex</a></p><p class="release-meta">NX-AI</p><p>Lanzamiento más reciente: TiRex-2 (fev-bench checkpoint), <time datetime="2026-06-25">2026-06-25</time></p></li>
+<li><p class="release-name"><a href="../models/t0.html">t0</a></p><p class="release-meta">The Forecasting Company</p><p>Lanzamiento más reciente: t0-gamma, <time datetime="2026-10-12">2026-10-12</time></p></li>
+<li><p class="release-name"><a href="../models/flowstate.html">FlowState</a></p><p class="release-meta">IBM Research</p><p>Lanzamiento más reciente: FlowState, <time datetime="2025-09-10">2025-09-10</time></p></li>
+<li><p class="release-name"><a href="../models/sundial.html">Sundial</a></p><p class="release-meta">Tsinghua University</p><p>Lanzamiento más reciente: Sundial Base 128M, <time datetime="2025-05-13">2025-05-13</time></p></li>
+<li><p class="release-name"><a href="../models/ttm.html">TTM</a></p><p class="release-meta">IBM Research</p><p>Lanzamiento más reciente: TTM-R3, <time datetime="2026-02-09">2026-02-09</time></p></li>
+      </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-support">
+        <a class="support-button" href="https://buymeacoffee.com/tsfmmonitor"><span>Invítame a un café <span aria-hidden="true">→</span></span></a>
+        <p>Apoya este sitio: las donaciones ayudan a mantenerlo en línea y gratuito.</p>
+      </div>
+      <p><!-- prerender:updated -->Última actualización <time datetime="2026-12-30">2026-12-30</time>.<!-- /prerender:updated --> Sitio mantenido por <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
+      <p>Las puntuaciones provienen de leaderboards públicos, citados en la <a href="../leaderboard.html#sources-heading">página del leaderboard</a>.</p>
+    </footer>
+  </body>
+</html>

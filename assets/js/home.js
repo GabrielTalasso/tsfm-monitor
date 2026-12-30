@@ -1,4 +1,4 @@
-// Home page: the latest releases and the leaderboard summary.
+// Home page: the latest releases, the leaderboard summary and the main models.
 // The small chart is drawn by growth-chart.js.
 (function () {
   const PER_TASK = 5; // Models shown per task; ties at the last place are all shown.
@@ -88,4 +88,16 @@
     )
   );
   document.getElementById("timeline-preview").replaceChildren(...items);
+
+  // Main models: the boxes are in the HTML. The button switches between the first
+  // five and the other five (style.css hides the rest).
+  const mainModels = document.getElementById("main-models");
+  const moreModels = document.getElementById("more-models");
+  function showModels(second) {
+    mainModels.classList.toggle("is-second", second);
+    moreModels.textContent = second ? `← ${t("First models")}` : `${t("More models")} →`;
+  }
+  moreModels.addEventListener("click", () => showModels(!mainModels.classList.contains("is-second")));
+  showModels(false);
+  moreModels.hidden = false;
 })();
