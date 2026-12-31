@@ -88,16 +88,88 @@
     { id: "highlight", name: t("What is different, according to its authors"), fixed: true },
   ];
 
+  // Details of a cell, in a box beside it (maintainer request, 2026-12-31). Pointing at
+  // the button shows the box; a click or tap keeps it, and a second one, Escape or a
+  // click elsewhere closes it. Closed boxes stay in the page, hidden, so that search
+  // engines that run JavaScript also read them.
+  let details = null; // The open box: { holder, button, box, kept }
+
+  function closeDetails() {
+    if (!details) return;
+    details.box.hidden = true;
+    details.button.setAttribute("aria-expanded", "false");
+    details = null;
+  }
+
+  // The box is fixed to the window, because the table's scroll container would cut it.
+  // On the left of the button it leaves the rest of the column free; without room, below or above.
+  function placeDetails() {
+    const { button, box } = details;
+    const at = button.getBoundingClientRect();
+    const { width, height } = box.getBoundingClientRect();
+    const page = document.documentElement;
+    const within = (value, max) => Math.max(0, Math.min(value, max));
+    let left = at.left - width;
+    let top = within(at.top - 8, page.clientHeight - height);
+    if (left < 0) {
+      left = within(at.left, page.clientWidth - width);
+      top = at.bottom + height <= page.clientHeight || at.top < height ? at.bottom : at.top - height;
+    }
+    box.style.left = `${left}px`;
+    box.style.top = `${top}px`;
+  }
+
+  function withDetails(name, content, label) {
+    const button = el("button", { type: "button", class: "details-button", "aria-expanded": "false" }, name);
+    if (label) button.setAttribute("aria-label", label);
+    const box = el("span", { class: "details-box", hidden: "" }, el("span", {}, ...content));
+    const holder = el("span", { class: "details" }, button, box);
+    const show = (kept) => {
+      closeDetails();
+      box.hidden = false;
+      button.setAttribute("aria-expanded", "true");
+      details = { holder, button, box, kept };
+      placeDetails();
+    };
+    // Touch screens also send these events, just before the click.
+    holder.addEventListener("pointerenter", (event) => {
+      if (event.pointerType === "mouse" && !details?.kept) show(false);
+    });
+    holder.addEventListener("pointerleave", (event) => {
+      if (event.pointerType === "mouse" && details?.holder === holder && !details.kept) closeDetails();
+    });
+    button.addEventListener("click", () => {
+      if (details?.holder !== holder) show(true);
+      else if (details.kept) closeDetails();
+      else details.kept = true;
+    });
+    return holder;
+  }
+
+  for (const type of ["click", "focusin"]) {
+    document.addEventListener(type, (event) => {
+      if (details && !details.holder.contains(event.target)) closeDetails();
+    });
+  }
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !details) return;
+    if (details.box.contains(document.activeElement)) details.button.focus();
+    closeDetails();
+  });
+  // "true": also hears the table's own sideways scroll.
+  window.addEventListener("scroll", () => details && placeDetails(), true);
+  window.addEventListener("resize", () => details && placeDetails());
+
   function cells(row) {
     const none = () => missing(NOT_STATED);
-    // A short value, then its details in gray. With details only, there is no first line.
-    const twoLines = (value, detail) =>
-      el(
-        "td",
-        {},
-        ...(value !== null || detail === null ? [value ?? none()] : []),
-        ...(detail === null ? [] : [el("span", { class: "cell-detail" }, detail)])
-      );
+    // The main value only. Its details, if any, open on it.
+    const summary = (value, detail) =>
+      el("td", {}, detail === null ? (value ?? none()) : withDetails(value ?? t("Details"), [detail]));
+    const highlight = () => {
+      const text = [el("span", {}, row.highlight)];
+      if (row.url) text.push(el("a", { href: row.url, "aria-label": t("Official page for {name}", { name: row.name }) }, t("Official page")));
+      return withDetails(t("Read more"), text, t("Read more about {name}", { name: row.name }));
+    };
     return [
       el("th", { scope: "row", class: "sticky" }, row.url ? el("a", { href: row.url }, row.name) : row.name),
       el("td", {}, row.organization ?? none()),
@@ -106,9 +178,9 @@
       el("td", {}, row.domainName ?? none()),
       el("td", {}, row.parameters.length ? row.parameters.map(formatSize).join(", ") : none()),
       el("td", { class: "center" }, weights(row.open_weights)),
-      twoLines(row.architectureName, row.detail),
-      twoLines(row.trainingMix, row.trainingData),
-      el("td", {}, row.highlight ?? none()),
+      summary(row.architectureName, row.detail),
+      summary(row.trainingMix, row.trainingData),
+      el("td", {}, row.highlight === null ? none() : highlight()),
     ];
   }
 
@@ -245,6 +317,7 @@
   }
 
   function renderBody() {
+    closeDetails();
     for (const column of columns.filter((c) => !c.fixed)) {
       const sorted = column.id === sort.column;
       // Every arrow takes the same space, so columns keep their width.
@@ -254,10 +327,10 @@
     }
     const found = visibleRows().sort(compareRows);
     const limited = !expanded && found.length > ROW_LIMIT;
-    const shown = limited ? found.slice(0, ROW_LIMIT) : found;
     table.tBodies[0].replaceChildren(
-      ...(shown.length
-        ? shown.map((row) => el("tr", {}, ...cells(row)))
+      ...(found.length
+        ? // Rows over the limit are hidden, not left out: search engines read them.
+          found.map((row, i) => el("tr", limited && i >= ROW_LIMIT ? { hidden: "" } : {}, ...cells(row)))
         : [el("tr", {}, el("td", { colspan: String(columns.length) }, t("No model matches these filters.")))])
     );
     const filtered = search.value.trim() !== "" || selects.some((s) => s.control.value !== "");

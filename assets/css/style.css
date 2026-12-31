@@ -136,6 +136,13 @@ h1 {
   font-size: var(--size-text);
 }
 
+/* The month after "Latest releases", smaller than the heading. */
+.heading-link .heading-note {
+  color: inherit;
+  font-family: var(--font);
+  font-size: var(--size-text);
+}
+
 h2 {
   margin-top: var(--space-xl);
   font-size: var(--size-heading);
@@ -259,6 +266,47 @@ button {
 .theme-toggle:hover {
   text-decoration: underline;
   text-underline-offset: 0.2em;
+}
+
+/* Small screens: one line with the site name and a "Menu" button, added by theme.js,
+   that shows the rest (maintainer request, 2026-12-31). Without JavaScript, all shows. */
+.menu-toggle {
+  display: none;
+  font-family: var(--font-display);
+  font-size: var(--size-display);
+  white-space: nowrap;
+}
+
+@media (max-width: 40rem) {
+  .menu-toggle {
+    display: block;
+  }
+
+  /* Larger areas to tap. */
+  .js .site-header :is(.menu-toggle, .theme-toggle, a) {
+    padding: var(--space-s) 0;
+  }
+
+  .js .site-header {
+    align-items: center;
+    padding: var(--space-s) 0;
+  }
+
+  .js .site-header:not(.is-open) > :is(.site-nav, .lang-nav, .theme-toggle) {
+    display: none;
+  }
+
+  .js .site-nav {
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+    border-top: 1px solid var(--color-rule);
+    border-bottom: 1px solid var(--color-rule);
+  }
+
+  .js .lang-nav {
+    gap: var(--space-m);
+  }
 }
 
 main {
@@ -542,6 +590,20 @@ thead th[aria-sort] {
   text-align: center;
 }
 
+/* Rows in two slightly different grays, easier to follow (maintainer request,
+   2026-12-31): the leaderboard and the Models page. */
+.is-striped tbody tr:nth-child(even) > * {
+  background: var(--color-surface);
+}
+
+.is-striped :is(th, td):first-child {
+  padding-left: var(--space-s);
+}
+
+.is-striped :is(th, td):last-child {
+  padding-right: var(--space-s);
+}
+
 thead button:hover {
   text-decoration: underline;
   text-underline-offset: 0.2em;
@@ -598,7 +660,8 @@ thead button:focus-visible {
 
 /* Columns, in order: model, organization, date, task, domain, size, open weights,
    architecture, training data, what is different. Slightly smaller text, so that
-   every column fits a laptop screen. */
+   every column fits a laptop screen. The Models page shows the details of the last
+   three on request (.is-compact); the family pages show them in the table. */
 #models {
   font-size: 0.875rem;
 }
@@ -627,6 +690,15 @@ thead button:focus-visible {
   min-width: 20rem;
 }
 
+/* A button of two lines would align by its last one. */
+#models.is-compact tbody > tr > * {
+  vertical-align: top;
+}
+
+#models.is-compact :is(td, th):is(:nth-child(8), :nth-child(9), :nth-child(10)) {
+  min-width: 8.5rem;
+}
+
 #models thead th {
   vertical-align: bottom;
 }
@@ -635,6 +707,49 @@ thead button:focus-visible {
 .cell-detail {
   display: block;
   color: var(--color-muted);
+}
+
+/* The full texts in the HTML are for readers without JavaScript; models.js draws the
+   buttons below instead. */
+.js .is-compact :is(.cell-detail, .cell-text) {
+  display: none;
+}
+
+.details {
+  display: inline-block;
+}
+
+/* A dotted line: there is more to read here. */
+.details-button {
+  text-decoration: underline dotted;
+  text-underline-offset: 0.25em;
+}
+
+.details-button:hover,
+.details-button[aria-expanded="true"] {
+  color: var(--color-accent);
+  text-decoration-style: solid;
+}
+
+/* models.js sets the place. The space around the box is part of it, so the pointer can
+   move from the button to the box without closing it. */
+.details-box {
+  position: fixed;
+  z-index: 5;
+  width: min(26rem, 100vw);
+  padding: var(--space-s);
+}
+
+.details-box > span {
+  display: block;
+  padding: var(--space-m);
+  border: 1px solid var(--color-accent);
+  background: var(--color-box);
+}
+
+.details-box a {
+  display: table; /* On its own line, as wide as its text. */
+  margin-top: var(--space-s);
 }
 
 /* Small screens. Keep this width in step with SMALL_SCREEN in leaderboard.js. */
@@ -882,6 +997,16 @@ thead button:focus-visible {
   margin-bottom: var(--space-s);
   fill: currentColor;
   shape-rendering: crispEdges;
+}
+
+/* After the subtitle of the timeline page. */
+.tagline-icon {
+  display: inline-block;
+  width: 33px;
+  height: 33px;
+  fill: currentColor;
+  shape-rendering: crispEdges;
+  vertical-align: -5px;
 }
 
 h1 .domain-icon {

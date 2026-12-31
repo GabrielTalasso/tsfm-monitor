@@ -27,11 +27,11 @@
     <link rel="icon" href="../../favicon.ico" sizes="48x48">
     <link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
     <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
-    <link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-31">
-    <script src="../../assets/js/theme.js?v=2026-12-31"></script>
-    <script src="../../data/i18n/es.js?v=2026-12-31" defer></script>
-    <script src="../../assets/js/links.js?v=2026-12-31" defer></script>
-    <script src="../../assets/js/analytics.js?v=2026-12-31" defer></script>
+    <link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-31c">
+    <script src="../../assets/js/theme.js?v=2026-12-31c"></script>
+    <script src="../../data/i18n/es.js?v=2026-12-31c" defer></script>
+    <script src="../../assets/js/links.js?v=2026-12-31c" defer></script>
+    <script src="../../assets/js/analytics.js?v=2026-12-31c" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -94,7 +94,7 @@
       <div class="panel-body">
       <div class="table-scroll"><table id="models" aria-labelledby="models-heading"><thead><tr><th scope="col" class="sticky">Modelo<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Organización<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" aria-sort="descending">Lanzamiento<span aria-hidden="true">&nbsp;▼</span></th><th scope="col">Tarea principal<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Dominio<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Parámetros<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" class="center">Pesos abiertos<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Arquitectura<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Datos de entrenamiento<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Qué es diferente, según sus autores</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="sticky"><a href="https://huggingface.co/mistralai/Timestral-209M">Timestral</a></th><td>Mistral AI</td><td><time datetime="2026-10-14">2026-10-14</time></td><td>Pronóstico</td><td>General</td><td>5M, 28M, 123M, 209M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sí</span></span></td><td>Transformer, solo encoder<span class="cell-detail">Atención causal temporal y atención entre series; patches de 32 pasos</span></td><td>Reales y sintéticos<span class="cell-detail">Preentrenamiento solo con series sintéticas; posentrenamiento con datos reales y sintéticos; cantidad no indicada</span></td><td>Los autores proponen separar los tokens de predicción del historial codificado: cada valor pasado sirve de objetivo y de contexto. El preentrenamiento usa solo series sintéticas; los datos reales entran en el posentrenamiento.</td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/mistralai/Timestral-209M">Timestral</a></th><td>Mistral AI</td><td><time datetime="2026-10-14">2026-10-14</time></td><td>Pronóstico</td><td>General</td><td>5M, 28M, 123M, 209M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sí</span></span></td><td>Transformer, solo encoder<span class="cell-detail">Atención causal temporal y atención entre series; patches de 32 pasos</span></td><td>Reales y sintéticos<span class="cell-detail">Preentrenamiento solo con series sintéticas; posentrenamiento con datos reales y sintéticos; cantidad no indicada</span></td><td><span class="cell-text">Los autores proponen separar los tokens de predicción del historial codificado: cada valor pasado sirve de objetivo y de contexto. El preentrenamiento usa solo series sintéticas; los datos reales entran en el posentrenamiento.</span></td></tr>
 </tbody></table></div>
       </div>
       </section>

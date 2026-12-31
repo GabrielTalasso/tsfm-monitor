@@ -81,6 +81,25 @@ TIMELINE_CARDS = 10
 NEWS_LABELS = {"model": "Model", "paper": "Paper", "benchmark": "Benchmark", "dataset": "Dataset",
                "leaderboard": "Leaderboard"}
 
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+          "November", "December"]
+
+# After the subtitle of the timeline page, "Models are reaching escape velocity" (maintainer
+# request, 2026-12-31): a planet with a ring, on the same 11 x 11 grid as the other icons.
+PLANET = [
+    "........###",
+    "...####...#",
+    "..######.#.",
+    ".######.##.",
+    ".#####.###.",
+    ".####.####.",
+    ".###.#####.",
+    ".##.######.",
+    ".#.######..",
+    "#...####...",
+    "###........",
+]
+
 # The language being written, its translations and the texts that have none. Set by main().
 language = "en"
 translations: dict[str, str] = {}
@@ -103,8 +122,8 @@ def t_name(name: str) -> str:
 
 
 def script_texts() -> list[str]:
-    """Every literal text that the page scripts pass to t(), and the theme button."""
-    texts = ["Dark mode", "Organization not stated"]
+    """Every literal text that the page scripts pass to t(), and the header buttons."""
+    texts = ["Dark mode", "Menu", "Organization not stated"]
     for path in sorted((ROOT / "assets" / "js").glob("*.js")):
         texts += [json.loads(s) for s in re.findall(r'\bt\(("(?:[^"\\]|\\.)*")', path.read_text())]
     return texts
@@ -190,6 +209,13 @@ def home_releases(timeline: dict) -> str:
     return "\n".join(items)
 
 
+def home_month(timeline: dict) -> str:
+    """The month of the releases shown; the first and the last one when they span several."""
+    dates = [m["date"] for m in newest_first(timeline["models"])[:HOME_RELEASES]]
+    months = [t(MONTHS[int(d[5:7]) - 1]) for d in (dates[-1], dates[0])]
+    return months[0] if dates[-1][:7] == dates[0][:7] else "–".join(months)
+
+
 def home_leaderboard(board: dict) -> str:
     tables = []
     for view in [{"id": "overall", "name": "Overall"}, *board["tasks"]]:
@@ -223,11 +249,11 @@ def main_models(families: list[dict], leave_out: str = "") -> str:
     return "\n".join(items)
 
 
-def pixel_icon(pixels: list[str]) -> str:
+def pixel_icon(pixels: list[str], css_class: str = "domain-icon") -> str:
     """An 11 x 11 icon in the text color, as pixelIcon() in assets/js/news.js."""
     rects = "".join(f'<rect x="{run.start()}" y="{y}" width="{len(run[0])}" height="1"/>'
                     for y, row in enumerate(pixels) for run in re.finditer("#+", row))
-    return f'<svg class="domain-icon" viewBox="0 0 11 11" aria-hidden="true" focusable="false">{rects}</svg>'
+    return f'<svg class="{css_class}" viewBox="0 0 11 11" aria-hidden="true" focusable="false">{rects}</svg>'
 
 
 def main_domains(domains: list[dict], leave_out: str = "") -> str:
@@ -368,7 +394,8 @@ def format_size(value: int) -> str:
 
 
 def models_table(features: dict) -> str:
-    """Every release, newest first. Those without a date go last."""
+    """Every release, newest first. Those without a date go last. All the details are in the
+    HTML; on the Models page, models.js shows the longer ones on request instead."""
     none = missing(t("Not stated"))
     text = lambda value: escape(t(value)) if value else none
 
@@ -398,7 +425,7 @@ def models_table(features: dict) -> str:
             f'<td>{text(m["domain"])}</td>'
             f'<td>{", ".join(map(format_size, m["parameters"])) or none}</td><td class="center">{open_weights}</td>'
             f'{two_lines(m["architecture"], m["architecture_detail"])}{two_lines(m["training_mix"], m["training_data"])}'
-            f'<td>{text(m["highlight"])}</td></tr>')
+            f'<td>{f"""<span class="cell-text">{text(m["highlight"])}</span>""" if m["highlight"] else none}</td></tr>')
     return f"<thead><tr>{head}</tr></thead>\n<tbody>\n" + "\n".join(rows) + "\n</tbody>"
 
 
@@ -683,9 +710,11 @@ def write_pages(code: str, board: dict, timeline: dict, features: dict, news: di
     untranslated.clear()
     blocks = {
         "index": {"timeline": home_timeline(timeline), "releases": home_releases(timeline),
+                  "month": home_month(timeline),
                   "leaderboard": home_leaderboard(board), "main-models": main_models(families),
                   "main-domains": main_domains(domains)},
-        "timeline": {"cards": timeline_cards(timeline), "count": str(len(timeline["models"]))},
+        "timeline": {"cards": timeline_cards(timeline), "count": str(len(timeline["models"])),
+                     "icon": pixel_icon(PLANET, "tagline-icon")},
         "leaderboard": {"summary": leaderboard_summary(board), "table": leaderboard_table(board), "tasks": leaderboard_tasks(board),
                         "sources": leaderboard_sources(board)},
         "models": {"table": models_table(features), "model-sources": model_sources()},
