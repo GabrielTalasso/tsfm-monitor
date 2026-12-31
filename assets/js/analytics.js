@@ -1,13 +1,27 @@
-// Visit counts with Google Analytics, only for readers who accept.
-// Nothing is requested from Google, and no cookie is set, before the reader
-// presses "Accept". The answer is saved in the browser, and the "Cookie
-// settings" button in the footer changes it at any time.
+// Visit counts with two services.
+//
+// Cloudflare Web Analytics counts every visit. It sets no cookies and saves
+// nothing in the browser, so the reader is not asked.
+//
+// Google Analytics counts only readers who accept. Nothing is requested from
+// Google, and no cookie is set, before the reader presses "Accept". The answer
+// is saved in the browser, and the "Cookie settings" button in the footer
+// changes it at any time.
 
 (function () {
   const CONTAINER = "GTM-M4BWD5ZM"; // Google Tag Manager; it loads the property below.
   const PROPERTY = "G-G5S28E76NB"; // Google Analytics.
+  const CLOUDFLARE_TOKEN = "2c5297559948438c8a4e3eacacc6c060"; // Public: it only names the site.
   const PUBLIC_HOST = "tsfm-monitor.com"; // Local previews are never counted.
   const KEY = "tsfm-analytics";
+
+  if (location.hostname === PUBLIC_HOST) {
+    const beacon = document.createElement("script");
+    beacon.type = "module";
+    beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    beacon.dataset.cfBeacon = JSON.stringify({ token: CLOUDFLARE_TOKEN });
+    document.head.append(beacon);
+  }
 
   // Not every page loads common.js.
   const t = (text) => (window.TRANSLATIONS || {})[text] || text;
