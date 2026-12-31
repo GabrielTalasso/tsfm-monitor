@@ -4,8 +4,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Industry and physical systems: Time Series Foundation Models | TSFM Monitor</title>
-    <meta name="description" content="Industry and physical systems: how time series foundation models are used in this field, why they matter there, and the models built for it.">
+    <title>Time Series Foundation Models for Industry and physical systems | TSFM Monitor</title>
+    <meta name="description" content="How time series foundation models are used in industry and physical systems, why they matter there, and the models built for this field.">
     <!-- prerender:head -->
 <link rel="canonical" href="https://tsfm-monitor.com/domains/industry.html">
 <link rel="alternate" hreflang="en" href="https://tsfm-monitor.com/domains/industry.html">
@@ -14,23 +14,23 @@
 <link rel="alternate" hreflang="x-default" href="https://tsfm-monitor.com/domains/industry.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TSFM Monitor">
-<meta property="og:title" content="Industry and physical systems: Time Series Foundation Models | TSFM Monitor">
-<meta property="og:description" content="Industry and physical systems: how time series foundation models are used in this field, why they matter there, and the models built for it.">
+<meta property="og:title" content="Time Series Foundation Models for Industry and physical systems | TSFM Monitor">
+<meta property="og:description" content="How time series foundation models are used in industry and physical systems, why they matter there, and the models built for this field.">
 <meta property="og:url" content="https://tsfm-monitor.com/domains/industry.html">
 <meta property="og:image" content="https://tsfm-monitor.com/assets/icons/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Time Series Foundation Models Monitor: releases, performance, weights and news">
+<meta property="og:image:alt" content="Time Series Foundation Models Monitor, with releases, performance, weights and news">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Industry and physical systems: Time Series Foundation Models | TSFM Monitor", "description": "Industry and physical systems: how time series foundation models are used in this field, why they matter there, and the models built for it.", "inLanguage": "en", "dateModified": "2026-12-31", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "en", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://tsfm-monitor.com/"}, "url": "https://tsfm-monitor.com/domains/industry.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Time Series Foundation Models for Industry and physical systems | TSFM Monitor", "description": "How time series foundation models are used in industry and physical systems, why they matter there, and the models built for this field.", "inLanguage": "en", "dateModified": "2026-12-31", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "en", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://tsfm-monitor.com/"}, "url": "https://tsfm-monitor.com/domains/industry.html"}</script>
 <!-- /prerender:head -->
     <link rel="icon" href="../favicon.ico" sizes="48x48">
     <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
     <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-    <link rel="stylesheet" href="../assets/css/style.css?v=2026-12-31c">
-    <script src="../assets/js/theme.js?v=2026-12-31c"></script>
-    <script src="../assets/js/links.js?v=2026-12-31c" defer></script>
-    <script src="../assets/js/analytics.js?v=2026-12-31c" defer></script>
+    <link rel="stylesheet" href="../assets/css/style.css?v=2026-12-31e">
+    <script src="../assets/js/theme.js?v=2026-12-31e"></script>
+    <script src="../assets/js/links.js?v=2026-12-31e" defer></script>
+    <script src="../assets/js/analytics.js?v=2026-12-31e" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -55,7 +55,7 @@
       <h1><svg class="domain-icon" viewBox="0 0 11 11" aria-hidden="true" focusable="false"><rect x="4" y="0" width="3" height="1"/><rect x="1" y="1" width="2" height="1"/><rect x="4" y="1" width="3" height="1"/><rect x="8" y="1" width="2" height="1"/><rect x="1" y="2" width="9" height="1"/><rect x="2" y="3" width="2" height="1"/><rect x="7" y="3" width="2" height="1"/><rect x="0" y="4" width="3" height="1"/><rect x="8" y="4" width="3" height="1"/><rect x="0" y="5" width="3" height="1"/><rect x="8" y="5" width="3" height="1"/><rect x="0" y="6" width="3" height="1"/><rect x="8" y="6" width="3" height="1"/><rect x="2" y="7" width="2" height="1"/><rect x="7" y="7" width="2" height="1"/><rect x="1" y="8" width="9" height="1"/><rect x="1" y="9" width="2" height="1"/><rect x="4" y="9" width="3" height="1"/><rect x="8" y="9" width="2" height="1"/><rect x="4" y="10" width="3" height="1"/></svg> Industry and physical systems <span class="title-tagline">– Models by domain</span></h1>
 <p>These models read sensor signals, such as the vibration of a machine. They help to tell how a machine is working, whether it is moving away from normal operation and whether a failure is coming, so that maintenance can be planned. One of them also simulates what happens in a plant when a setting changes.</p>
 <p>Machines follow physical rules, such as inertia and heat, so, some authors say, a model has to capture how the system behaves, not only extend past values. Labeled examples of failures are few, and a model trained on one machine often fails on another. A model trained once on varied data can be reused on new machines.</p>
-<p class="section-note">Sources: <a href="https://arxiv.org/abs/2612.23735">Saturn</a>, <a href="https://arxiv.org/abs/2609.20535">FreqCondNorm</a>, <a href="https://github.com/software-competence-center-hagenberg/PCFM">PCFM</a>.</p>
+<p class="section-note">This text is based on <a href="https://arxiv.org/abs/2612.23735">Saturn</a>, <a href="https://arxiv.org/abs/2609.20535">FreqCondNorm</a> and <a href="https://github.com/software-competence-center-hagenberg/PCFM">PCFM</a>.</p>
 
       <section class="panel" aria-labelledby="releases-heading">
       <h2 id="releases-heading">Models built for this domain</h2>
@@ -63,7 +63,7 @@
 <li><h3 class="release-name"><a href="https://huggingface.co/Gruzver/Kabosu-0.6M">Kabosu-0.6M</a></h3><p class="release-meta"><time datetime="2026-12-17">2026-12-17</time></p><p>A tiny encoder (0.6M parameters) for recordings of physical systems with any number of sensors.</p></li>
 <li><h3 class="release-name"><a href="https://github.com/thedatumorg/TSB-AD/commit/627337fdf9ab8471c5521dd741ba009ab2088926">TopoVoid-0.2B-Acoustic</a></h3><p class="release-meta"><time datetime="2026-12-10">2026-12-10</time></p><p>An anomaly detector submitted to the TSB-AD benchmark as a pretrained model; it is released only as compiled files with encrypted weights, and no paper was found.</p></li>
 <li><h3 class="release-name"><a href="https://huggingface.co/Forgis/saturn-20m">Saturn</a></h3><p class="release-meta"><time datetime="2026-12-04">2026-12-04</time></p><p>Three small models (1M to 20M parameters) that turn a recording of a physical system, such as machine sensors, into a representation used for classification, anomaly detection and event prediction.</p><p><a href="https://arxiv.org/abs/2612.23735" aria-label="Paper for Saturn">Paper</a></p></li>
-<li><h3 class="release-name"><a href="https://arxiv.org/abs/2609.20535">FreqCondNorm</a></h3><p class="release-meta"><time datetime="2026-09-17">2026-09-17</time></p><p>A model for machine maintenance: it finds faults from vibration and other sensor signals.</p><p><a href="https://arxiv.org/abs/2609.20535" aria-label="Paper for FreqCondNorm">Paper</a></p></li>
+<li><h3 class="release-name"><a href="https://arxiv.org/abs/2609.20535">FreqCondNorm</a></h3><p class="release-meta"><time datetime="2026-09-17">2026-09-17</time></p><p>A model for machine maintenance that finds faults from vibration and other sensor signals.</p><p><a href="https://arxiv.org/abs/2609.20535" aria-label="Paper for FreqCondNorm">Paper</a></p></li>
 <li><h3 class="release-name"><a href="https://huggingface.co/software-competence-center-hagenberg/PCFM">PCFM</a></h3><p class="release-meta"><time datetime="2026-08-26">2026-08-26</time></p><p>A forecasting model for systems with many related variables, such as industrial plants, that can also simulate interventions.</p></li>
 <li class="is-general"><h3 class="release-name"><a href="../models.html">General models <span aria-hidden="true">→</span></a></h3><p class="release-meta">163 models</p><p>Models made for series of any domain, which can also be used in this one.</p></li>
       </ol>
@@ -83,7 +83,7 @@
     <footer class="site-footer">
       <div class="footer-support">
         <a class="support-button" href="https://buymeacoffee.com/tsfmmonitor"><span>Buy me a coffee <span aria-hidden="true">→</span></span></a>
-        <p>Support this site: donations help keep it running and free to use.</p>
+        <p>Donations help keep this site running and free to use.</p>
       </div>
       <p><!-- prerender:updated -->Last updated <time datetime="2026-12-31">2026-12-31</time>.<!-- /prerender:updated --> Maintained by <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
       <p>Scores come from public leaderboards, credited on the <a href="../leaderboard.html#sources-heading">leaderboard page</a>.</p>

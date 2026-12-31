@@ -19,21 +19,21 @@
 <meta property="og:image" content="https://tsfm-monitor.com/assets/icons/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Time Series Foundation Models Monitor: releases, performance, weights and news">
+<meta property="og:image:alt" content="Time Series Foundation Models Monitor, with releases, performance, weights and news">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Leaderboard de modelos fundacionais de séries temporais | TSFM Monitor", "description": "Pontuações de modelos fundacionais de séries temporais (TSFMs) em previsão, detecção de anomalias e classificação, combinadas de leaderboards públicos.", "inLanguage": "pt-BR", "dateModified": "2026-12-31", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "pt-BR", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://tsfm-monitor.com/pt/"}, "url": "https://tsfm-monitor.com/pt/leaderboard.html"}</script>
 <!-- /prerender:head -->
     <link rel="icon" href="../favicon.ico" sizes="48x48">
     <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
     <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-    <link rel="stylesheet" href="../assets/css/style.css?v=2026-12-31c">
-    <script src="../assets/js/theme.js?v=2026-12-31c"></script>
-    <script src="../data/i18n/pt.js?v=2026-12-31c" defer></script>
-    <script src="../data/leaderboard.js?v=2026-12-31c" defer></script>
-    <script src="../assets/js/common.js?v=2026-12-31c" defer></script>
-    <script src="../assets/js/leaderboard.js?v=2026-12-31c" defer></script>
-    <script src="../assets/js/links.js?v=2026-12-31c" defer></script>
-    <script src="../assets/js/analytics.js?v=2026-12-31c" defer></script>
+    <link rel="stylesheet" href="../assets/css/style.css?v=2026-12-31e">
+    <script src="../assets/js/theme.js?v=2026-12-31e"></script>
+    <script src="../data/i18n/pt.js?v=2026-12-31e" defer></script>
+    <script src="../data/leaderboard.js?v=2026-12-31e" defer></script>
+    <script src="../assets/js/common.js?v=2026-12-31e" defer></script>
+    <script src="../assets/js/leaderboard.js?v=2026-12-31e" defer></script>
+    <script src="../assets/js/links.js?v=2026-12-31e" defer></script>
+    <script src="../assets/js/analytics.js?v=2026-12-31e" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Pular para o conteúdo</a>
@@ -58,7 +58,7 @@
       <h1>Leaderboard <span class="title-tagline">– Modelos fundacionais de séries temporais</span></h1>
       <p class="lead">Resultados de modelos fundacionais de séries temporais (TSFMs) em leaderboards públicos, combinados por tarefa. Pontuações de 0 a 100; quanto maior, melhor.</p>
       <!-- prerender:summary -->
-<p>Em primeiro lugar em <time datetime="2026-12-28">2026-12-28</time>: <a href="https://huggingface.co/amazon/chronos-3-large">Chronos-3 Large</a> em previsão, <a href="https://huggingface.co/c3aiia3c/CHARM">CHARM</a> e <a href="https://huggingface.co/Gruzver/Kabosu-0.6M">Kabosu-0.6M</a> em detecção de anomalias, <a href="https://huggingface.co/JTF2000/ChorusTIC">ChorusTIC</a> e <a href="https://huggingface.co/ContinuousIntelligence/ci-proto">ci-proto</a> em classificação e <a href="https://huggingface.co/ContinuousIntelligence/ci-proto">ci-proto</a> no geral.</p>
+<p>Em <time datetime="2026-12-28">2026-12-28</time>, os primeiros lugares eram <a href="https://huggingface.co/amazon/chronos-3-large">Chronos-3 Large</a> em previsão, <a href="https://huggingface.co/c3aiia3c/CHARM">CHARM</a> e <a href="https://huggingface.co/Gruzver/Kabosu-0.6M">Kabosu-0.6M</a> em detecção de anomalias, <a href="https://huggingface.co/JTF2000/ChorusTIC">ChorusTIC</a> e <a href="https://huggingface.co/ContinuousIntelligence/ci-proto">ci-proto</a> em classificação e <a href="https://huggingface.co/ContinuousIntelligence/ci-proto">ci-proto</a> no geral.</p>
 <!-- /prerender:summary -->
       <noscript><p>Sem JavaScript, não é possível ordenar a tabela; o ranking de cada tarefa está abaixo dela.</p></noscript>
 
@@ -175,15 +175,13 @@
       </div>
       <p class="more"><button type="button" id="show-all" class="show-all" aria-controls="leaderboard" hidden></button></p>
       <p class="section-note">
-        – sem resultado (não é zero). Fontes: leaderboards que embasam as pontuações. Em previsão, um
-        modelo precisa de duas fontes para ter posição; nas outras tarefas, de uma. Pesos abertos:
-        √ publicados, ? não verificado; algumas licenças proíbem o uso comercial.
+        Um traço (–) significa sem resultado, não zero. A coluna Fontes conta os leaderboards que embasam as pontuações. Em previsão, um modelo precisa de duas fontes para ter posição; nas outras tarefas, de uma. Em Pesos abertos, √ significa publicados e ? significa não verificado. Algumas licenças proíbem o uso comercial.
       </p>
       </section>
 
       <!-- prerender:tasks -->
 <section id="forecasting" class="panel is-wide static-only" aria-labelledby="forecasting-heading">
-<h2 id="forecasting-heading">Ranking: Previsão</h2>
+<h2 id="forecasting-heading">Ranking de Previsão</h2>
 <div class="panel-body">
 <p>Prever valores futuros de uma série a partir do seu passado.</p>
 <div class="table-scroll"><table aria-labelledby="forecasting-heading"><thead><tr><th scope="col" class="number">Posição</th><th scope="col">Modelo</th><th scope="col">Organização</th><th scope="col" class="center">Pesos abertos</th><th scope="col" class="number">Previsão</th><th scope="col" class="number">Fontes</th></tr></thead>
@@ -261,7 +259,7 @@
 </div>
 </section>
 <section id="anomaly_detection" class="panel is-wide static-only" aria-labelledby="anomaly_detection-heading">
-<h2 id="anomaly_detection-heading">Ranking: Detecção de anomalias</h2>
+<h2 id="anomaly_detection-heading">Ranking de Detecção de anomalias</h2>
 <div class="panel-body">
 <p>Encontrar pontos ou períodos que fogem do padrão habitual de uma série.</p>
 <div class="table-scroll"><table aria-labelledby="anomaly_detection-heading"><thead><tr><th scope="col" class="number">Posição</th><th scope="col">Modelo</th><th scope="col">Organização</th><th scope="col" class="center">Pesos abertos</th><th scope="col" class="number">Detecção de anomalias</th><th scope="col" class="number">Fontes</th></tr></thead>
@@ -300,7 +298,7 @@
 </div>
 </section>
 <section id="classification" class="panel is-wide static-only" aria-labelledby="classification-heading">
-<h2 id="classification-heading">Ranking: Classificação</h2>
+<h2 id="classification-heading">Ranking de Classificação</h2>
 <div class="panel-body">
 <p>Atribuir uma série inteira a uma categoria de um conjunto.</p>
 <div class="table-scroll"><table aria-labelledby="classification-heading"><thead><tr><th scope="col" class="number">Posição</th><th scope="col">Modelo</th><th scope="col">Organização</th><th scope="col" class="center">Pesos abertos</th><th scope="col" class="number">Classificação</th><th scope="col" class="number">Fontes</th></tr></thead>
@@ -371,9 +369,9 @@
     <footer class="site-footer">
       <div class="footer-support">
         <a class="support-button" href="https://buymeacoffee.com/tsfmmonitor"><span>Me pague um café <span aria-hidden="true">→</span></span></a>
-        <p>Apoie este site: as doações ajudam a mantê-lo no ar e gratuito.</p>
+        <p>As doações ajudam a manter este site no ar e gratuito.</p>
       </div>
-      <p><!-- prerender:updated -->Última atualização: <time datetime="2026-12-31">2026-12-31</time>.<!-- /prerender:updated --> Mantido por <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
+      <p><!-- prerender:updated -->Última atualização em <time datetime="2026-12-31">2026-12-31</time>.<!-- /prerender:updated --> Mantido por <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
       <p>As pontuações vêm de leaderboards públicos, creditados na <a href="leaderboard.html#sources-heading">página do leaderboard</a>.</p>
     </footer>
   </body>

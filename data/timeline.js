@@ -569,7 +569,7 @@ window.TIMELINE_DATA = {
       "name": "TTM-R1",
       "organization": "IBM Research",
       "date": "2024-04-05",
-      "purpose": "Tiny Time Mixers: small pretrained models for zero-shot and few-shot forecasting of multivariate series.",
+      "purpose": "Small pretrained models (Tiny Time Mixers) for zero-shot and few-shot forecasting of multivariate series.",
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-ttm-r1",
       "on_leaderboard": true,
       "links": {
@@ -1878,7 +1878,7 @@ window.TIMELINE_DATA = {
       "name": "SOTER",
       "organization": "Zhejiang University, Shanghai Innovation Institute, Fudan University and others",
       "date": "2026-09-09",
-      "purpose": "A model for signals from wearable sensors, such as heart and sleep recordings: forecasting, classification and filling in missing values.",
+      "purpose": "Forecasts, classifies and fills in missing values in signals from wearable sensors, such as heart and sleep recordings.",
       "url": "https://huggingface.co/SII-fkchen/SOTER",
       "on_leaderboard": false,
       "links": {
@@ -1900,7 +1900,7 @@ window.TIMELINE_DATA = {
       "name": "Chronicle",
       "organization": "InertialAI and Queen's University",
       "date": "2026-07-08",
-      "purpose": "A model for text and time series together: forecasting, classification and language understanding.",
+      "purpose": "A model for text and time series together, for forecasting, classification and language understanding.",
       "url": "https://huggingface.co/InertialAI/Chronicle",
       "on_leaderboard": false,
       "links": {
@@ -1922,7 +1922,7 @@ window.TIMELINE_DATA = {
       "name": "ChatTime",
       "organization": "Beijing University of Posts and Telecommunications, Pengcheng Laboratory and China Unicom",
       "date": "2024-07-08",
-      "purpose": "A language model adapted to time series: zero-shot forecasting, forecasting guided by text, and answers to questions about series.",
+      "purpose": "A language model adapted to time series, for zero-shot forecasting, forecasting guided by text, and answers to questions about series.",
       "url": "https://huggingface.co/ChengsenWang/ChatTime-1-7B-Chat",
       "on_leaderboard": false,
       "links": {
@@ -1988,7 +1988,7 @@ window.TIMELINE_DATA = {
       "name": "FreqCondNorm",
       "organization": "CentraleSupélec, Université Paris-Saclay",
       "date": "2026-09-17",
-      "purpose": "A model for machine maintenance: it finds faults from vibration and other sensor signals.",
+      "purpose": "A model for machine maintenance that finds faults from vibration and other sensor signals.",
       "url": "https://arxiv.org/abs/2609.20535",
       "on_leaderboard": false,
       "links": {

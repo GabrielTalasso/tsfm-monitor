@@ -39,7 +39,7 @@ window.NEWS_DATA = {
       "date": "2026-10-09",
       "date_source": "Hugging Face Space and dataset creation (arXiv v1 of the paper: 2026-10-13)",
       "title": "GIFT-Eval-CTX",
-      "description": "Salesforce tests whether forecasts improve when the method is told what will change: 10,000 cases from 20 datasets. Salesforce also builds Moirai, which is ranked on it.",
+      "description": "Salesforce tests whether forecasts improve when the method is told what will change, in 10,000 cases from 20 datasets. Salesforce also builds Moirai, which is ranked on it.",
       "url": "https://huggingface.co/spaces/Salesforce/GIFT-Eval-CTX",
       "retrieved": "2026-12-30"
     },
@@ -210,7 +210,7 @@ window.NEWS_DATA = {
       "date": "2026-12-04",
       "date_source": "Hugging Face dataset creation",
       "title": "CAFE 1.0 data",
-      "description": "The processed data of the CAFE benchmark: 46 datasets from physical systems (19 classification, 12 anomaly, 15 event forecasting), 5.7 GB. Licenses vary by dataset.",
+      "description": "The processed data of the CAFE benchmark, with 46 datasets from physical systems (19 classification, 12 anomaly, 15 event forecasting), 5.7 GB. Licenses vary by dataset.",
       "url": "https://huggingface.co/datasets/Forgis/CAFE",
       "retrieved": "2026-12-23"
     },
@@ -218,7 +218,7 @@ window.NEWS_DATA = {
       "type": "paper",
       "date": "2026-09-17",
       "date_source": "OpenReview submission record created",
-      "title": "ICLR 2027 submission: Forecast or Recall? TimeCanary",
+      "title": "Forecast or Recall? TimeCanary (ICLR 2027 submission)",
       "description": "Attributes training-data memorization in time series foundation models. The decision, released 2026-12-16, was not confirmed here.",
       "url": "https://openreview.net/forum?id=Gl8Neaqweo",
       "retrieved": "2026-12-23"
@@ -227,7 +227,7 @@ window.NEWS_DATA = {
       "type": "paper",
       "date": "2026-09-17",
       "date_source": "OpenReview submission record created",
-      "title": "ICLR 2027 submission: Tabby-Pretrain",
+      "title": "Tabby-Pretrain (ICLR 2027 submission)",
       "description": "A recipe for continuable pretraining of time series foundation models. The decision, released 2026-12-16, was not confirmed here.",
       "url": "https://openreview.net/forum?id=d2lCxYVA94",
       "retrieved": "2026-12-23"
@@ -236,7 +236,7 @@ window.NEWS_DATA = {
       "type": "paper",
       "date": "2026-09-17",
       "date_source": "OpenReview submission record created",
-      "title": "ICLR 2027 submission: Can TSFMs serve as simulators for process control?",
+      "title": "Can TSFMs serve as simulators for process control? (ICLR 2027 submission)",
       "description": "Submitted to the datasets and benchmarks area. The decision, released 2026-12-16, was not confirmed here.",
       "url": "https://openreview.net/forum?id=Ne9IvjOtbY",
       "retrieved": "2026-12-23"
@@ -245,7 +245,7 @@ window.NEWS_DATA = {
       "type": "paper",
       "date": "2026-09-16",
       "date_source": "OpenReview submission record created",
-      "title": "ICLR 2027 submission: TSFMAudit",
+      "title": "TSFMAudit (ICLR 2027 submission)",
       "description": "Audits forecasting foundation models for data contamination, when evaluation data was seen in pretraining. The decision, released 2026-12-16, was not confirmed here.",
       "url": "https://openreview.net/forum?id=XXW67VWVM2",
       "retrieved": "2026-12-23"

@@ -48,7 +48,7 @@
   const forecast =
     window.FORECAST_DATA && window.FORECAST_DATA.history_end === lastMonth ? window.FORECAST_DATA.months : [];
   const forecastText = (month) =>
-    t("{month}, Chronos-3 forecast: {median} ({low}-{high})", { ...month, month: monthLabel(month.month) });
+    t("{month}, Chronos-3 forecast of {median} ({low}-{high})", { ...month, month: monthLabel(month.month) });
 
   // The selection, shared by the dots and the months. Pointing at a model shows
   // it; a click keeps it, so the pointer can reach the links; a second click or
@@ -100,10 +100,10 @@
         { class: "details-links" },
         model.url
           ? el("li", {}, el("a", { href: model.url, "aria-label": t("Official page for {name}", { name: model.name }) }, t("Official page")))
-          : el("li", {}, `${t("Official page")}: `, missing(t("Not available"))),
+          : el("li", {}, `${t("Official page")} `, missing(t("Not available"))),
         paper
           ? el("li", {}, el("a", { href: paper, "aria-label": t("Paper for {name}", { name: model.name }) }, t("Paper")))
-          : el("li", {}, `${t("Paper")}: `, missing(t("Not available"))),
+          : el("li", {}, `${t("Paper")} `, missing(t("Not available"))),
         listed(model)
           ? el("li", {}, el("a", { href: "leaderboard.html" }, t("On the leaderboard")))
           : el("li", { class: "muted" }, t("Not on the leaderboard"))

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Acerca de TSFM Monitor: cómo funcionan las puntuaciones</title>
+    <title>Acerca de TSFM Monitor y cómo funcionan las puntuaciones</title>
     <meta name="description" content="Qué es TSFM Monitor, cómo funcionan las puntuaciones y quién mantiene el sitio.">
     <!-- prerender:head -->
 <link rel="canonical" href="https://tsfm-monitor.com/es/about.html">
@@ -13,24 +13,24 @@
 <link rel="alternate" hreflang="x-default" href="https://tsfm-monitor.com/about.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TSFM Monitor">
-<meta property="og:title" content="Acerca de TSFM Monitor: cómo funcionan las puntuaciones">
+<meta property="og:title" content="Acerca de TSFM Monitor y cómo funcionan las puntuaciones">
 <meta property="og:description" content="Qué es TSFM Monitor, cómo funcionan las puntuaciones y quién mantiene el sitio.">
 <meta property="og:url" content="https://tsfm-monitor.com/es/about.html">
 <meta property="og:image" content="https://tsfm-monitor.com/assets/icons/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Time Series Foundation Models Monitor: releases, performance, weights and news">
+<meta property="og:image:alt" content="Time Series Foundation Models Monitor, with releases, performance, weights and news">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "name": "Acerca de TSFM Monitor: cómo funcionan las puntuaciones", "description": "Qué es TSFM Monitor, cómo funcionan las puntuaciones y quién mantiene el sitio.", "inLanguage": "es", "dateModified": "2026-12-31", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "es", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://tsfm-monitor.com/es/"}, "url": "https://tsfm-monitor.com/es/about.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "name": "Acerca de TSFM Monitor y cómo funcionan las puntuaciones", "description": "Qué es TSFM Monitor, cómo funcionan las puntuaciones y quién mantiene el sitio.", "inLanguage": "es", "dateModified": "2026-12-31", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "es", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://tsfm-monitor.com/es/"}, "url": "https://tsfm-monitor.com/es/about.html"}</script>
 <!-- /prerender:head -->
     <link rel="icon" href="../favicon.ico" sizes="48x48">
     <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
     <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-    <link rel="stylesheet" href="../assets/css/style.css?v=2026-12-31c">
-    <script src="../assets/js/theme.js?v=2026-12-31c"></script>
-    <script src="../data/i18n/es.js?v=2026-12-31c" defer></script>
-    <script src="../assets/js/links.js?v=2026-12-31c" defer></script>
-    <script src="../assets/js/analytics.js?v=2026-12-31c" defer></script>
+    <link rel="stylesheet" href="../assets/css/style.css?v=2026-12-31e">
+    <script src="../assets/js/theme.js?v=2026-12-31e"></script>
+    <script src="../data/i18n/es.js?v=2026-12-31e" defer></script>
+    <script src="../assets/js/links.js?v=2026-12-31e" defer></script>
+    <script src="../assets/js/analytics.js?v=2026-12-31e" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -54,21 +54,19 @@
     <main id="main">
       <h1>Acerca de</h1>
       <p class="lead">
-        TSFM Monitor sigue los modelos fundacionales de series temporales (time series
-        foundation models, TSFM): qué modelos existen, para qué sirve cada uno y cómo se
-        comparan. Estos modelos son importantes porque un solo modelo preentrenado se puede aplicar a muchos
-        tipos de datos, como ventas, consumo de energía o lecturas de sensores, a menudo sin entrenar
-        un modelo nuevo para cada caso. También son una tendencia en rápido crecimiento: los publican
-        grandes empresas y universidades, y la mayoría de los modelos de nuestra cronología salieron
-        en los últimos doce meses. Este sitio reúne los lanzamientos y resultados que, de otro modo,
-        están dispersos en artículos, páginas de modelos y distintos leaderboards.
+        Las series temporales están en todas partes, desde las ventas y el consumo de energía hasta el
+        clima y la salud. Los modelos fundacionales de series temporales (time series foundation models,
+        TSFM) aprenden de grandes colecciones de datos y luego se pueden usar en muchos problemas, a
+        menudo sin entrenar un modelo nuevo para cada uno. El campo crece rápido y es difícil seguirlo
+        todo. <strong class="site-mark">TSFM Monitor</strong> existe para que cualquier persona pueda seguir, entender y comparar estos
+        modelos con más facilidad.
       </p>
 
       <section class="panel" aria-labelledby="scores-heading">
       <h2 id="scores-heading">Cómo funcionan las puntuaciones</h2>
       <div class="panel-body">
       <p>
-        Los leaderboards públicos evalúan estos modelos en tres tareas: pronóstico de valores futuros,
+        Los leaderboards públicos evalúan estos modelos en tres tareas, que son pronóstico (estimar valores futuros),
         detección de anomalías (encontrar puntos inusuales) y clasificación (asignar series a
         categorías). En cada tarea, la puntuación de un modelo, de 0 a 100, muestra qué posición ocupa
         en los leaderboards que lo evaluaron. El crédito de cada resultado pertenece a esos
@@ -107,8 +105,7 @@
         Soy Gabriel Talasso y mantengo TSFM Monitor. Hago un doctorado en ciencias de la computación en
         la Universidad Estatal de Campinas (Unicamp), Brasil, y trabajo con modelos fundacionales y
         series temporales, especialmente en detección de anomalías. Intento seguir los nuevos modelos
-        y leaderboards y actualizar el sitio cada semana. Mis contactos:
-        <a href="https://gabrieltalasso.github.io/">sitio web personal</a> y
+        y leaderboards y actualizar el sitio cada semana. Puedes encontrarme en mi <a href="https://gabrieltalasso.github.io/">sitio web personal</a> y en
         <a href="https://www.linkedin.com/in/gabriel-ukstin-talasso/">LinkedIn</a>.
       </p>
       </div>
@@ -141,7 +138,7 @@
     <footer class="site-footer">
       <div class="footer-support">
         <a class="support-button" href="https://buymeacoffee.com/tsfmmonitor"><span>Invítame a un café <span aria-hidden="true">→</span></span></a>
-        <p>Apoya este sitio: las donaciones ayudan a mantenerlo en línea y gratuito.</p>
+        <p>Las donaciones ayudan a mantener este sitio en línea y gratuito.</p>
       </div>
       <p><!-- prerender:updated -->Última actualización <time datetime="2026-12-31">2026-12-31</time>.<!-- /prerender:updated --> Sitio mantenido por <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
       <p>Las puntuaciones provienen de leaderboards públicos, citados en la <a href="leaderboard.html#sources-heading">página del leaderboard</a>.</p>

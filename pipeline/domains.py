@@ -15,7 +15,7 @@ DOMAIN_PAGES = [
         "short": "Prices, risk and economic indicators.",
         "text": [
             "These models forecast prices, trading volume and how strongly prices move, as well as economic indicators such as inflation. The forecasts support decisions on what to invest in, how much risk to take and when to trade.",
-            "Market data are hard to forecast: they are noisy, have sudden jumps and differ from one market to another. Some authors of these models say that general models see few series of this kind in training. Others say that one predicted value is not enough, because risk depends on the whole range of possible outcomes.",
+            "Market data are hard to forecast because they are noisy, have sudden jumps and differ from one market to another. Some authors of these models say that general models see few series of this kind in training. Others say that one predicted value is not enough, because risk depends on the whole range of possible outcomes.",
         ],
         "sources": [("KiT", "https://arxiv.org/abs/2609.34507"), ("Kronos", "https://arxiv.org/abs/2508.02739"),
                     ("EXAONE Forecast for Finance", "https://arxiv.org/abs/2609.04239"), ("MacroCast", "https://arxiv.org/abs/2606.28670")],
@@ -63,7 +63,7 @@ DOMAIN_PAGES = [
         "short": "Heart, brain and other body signals.",
         "text": [
             "These models read signals from the body, such as heart (ECG) and brain (EEG) recordings, vital signs and data from wearable devices. Their authors present them for tasks such as predicting organ failure, detecting seizures and filling in missing readings, so that care can start earlier.",
-            "Medical data are hard to work with: measurements come at irregular times and have gaps, few examples are labeled, and privacy rules limit the exchange of data between institutions. A model already trained on large public collections can help where there is little local data.",
+            "Medical data are hard to work with. Measurements come at irregular times and have gaps, few examples are labeled, and privacy rules limit the exchange of data between institutions. A model already trained on large public collections can help where there is little local data.",
         ],
         "sources": [("MIRA", "https://arxiv.org/abs/2506.07584"), ("SOTER", "https://arxiv.org/abs/2609.16804"),
                     ("TSPFN", "https://arxiv.org/abs/2608.31013")],

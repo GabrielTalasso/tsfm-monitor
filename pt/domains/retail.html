@@ -4,8 +4,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Demanda e varejo: modelos fundacionais de séries temporais | TSFM Monitor</title>
-    <meta name="description" content="Demanda e varejo: como os modelos fundacionais de séries temporais são usados nesta área, por que são importantes e quais modelos foram feitos para ela.">
+    <title>Modelos fundacionais de séries temporais para Demanda e varejo | TSFM Monitor</title>
+    <meta name="description" content="Como os modelos fundacionais de séries temporais são usados em demanda e varejo, por que são importantes e quais modelos foram feitos para esta área.">
     <!-- prerender:head -->
 <link rel="canonical" href="https://tsfm-monitor.com/pt/domains/retail.html">
 <link rel="alternate" hreflang="en" href="https://tsfm-monitor.com/domains/retail.html">
@@ -14,24 +14,24 @@
 <link rel="alternate" hreflang="x-default" href="https://tsfm-monitor.com/domains/retail.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TSFM Monitor">
-<meta property="og:title" content="Demanda e varejo: modelos fundacionais de séries temporais | TSFM Monitor">
-<meta property="og:description" content="Demanda e varejo: como os modelos fundacionais de séries temporais são usados nesta área, por que são importantes e quais modelos foram feitos para ela.">
+<meta property="og:title" content="Modelos fundacionais de séries temporais para Demanda e varejo | TSFM Monitor">
+<meta property="og:description" content="Como os modelos fundacionais de séries temporais são usados em demanda e varejo, por que são importantes e quais modelos foram feitos para esta área.">
 <meta property="og:url" content="https://tsfm-monitor.com/pt/domains/retail.html">
 <meta property="og:image" content="https://tsfm-monitor.com/assets/icons/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Time Series Foundation Models Monitor: releases, performance, weights and news">
+<meta property="og:image:alt" content="Time Series Foundation Models Monitor, with releases, performance, weights and news">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Demanda e varejo: modelos fundacionais de séries temporais | TSFM Monitor", "description": "Demanda e varejo: como os modelos fundacionais de séries temporais são usados nesta área, por que são importantes e quais modelos foram feitos para ela.", "inLanguage": "pt-BR", "dateModified": "2026-12-31", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "pt-BR", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://tsfm-monitor.com/pt/"}, "url": "https://tsfm-monitor.com/pt/domains/retail.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Modelos fundacionais de séries temporais para Demanda e varejo | TSFM Monitor", "description": "Como os modelos fundacionais de séries temporais são usados em demanda e varejo, por que são importantes e quais modelos foram feitos para esta área.", "inLanguage": "pt-BR", "dateModified": "2026-12-31", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "pt-BR", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://tsfm-monitor.com/pt/"}, "url": "https://tsfm-monitor.com/pt/domains/retail.html"}</script>
 <!-- /prerender:head -->
     <link rel="icon" href="../../favicon.ico" sizes="48x48">
     <link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
     <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
-    <link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-31c">
-    <script src="../../assets/js/theme.js?v=2026-12-31c"></script>
-    <script src="../../data/i18n/pt.js?v=2026-12-31c" defer></script>
-    <script src="../../assets/js/links.js?v=2026-12-31c" defer></script>
-    <script src="../../assets/js/analytics.js?v=2026-12-31c" defer></script>
+    <link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-31e">
+    <script src="../../assets/js/theme.js?v=2026-12-31e"></script>
+    <script src="../../data/i18n/pt.js?v=2026-12-31e" defer></script>
+    <script src="../../assets/js/links.js?v=2026-12-31e" defer></script>
+    <script src="../../assets/js/analytics.js?v=2026-12-31e" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Pular para o conteúdo</a>
@@ -56,7 +56,7 @@
       <h1><svg class="domain-icon" viewBox="0 0 11 11" aria-hidden="true" focusable="false"><rect x="0" y="0" width="2" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="1" y="2" width="10" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="5" y="3" width="1" height="1"/><rect x="7" y="3" width="1" height="1"/><rect x="9" y="3" width="2" height="1"/><rect x="1" y="4" width="10" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="2" y="6" width="9" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="2" y="8" width="8" height="1"/><rect x="3" y="9" width="2" height="1"/><rect x="7" y="9" width="2" height="1"/><rect x="3" y="10" width="2" height="1"/><rect x="7" y="10" width="2" height="1"/></svg> Demanda e varejo <span class="title-tagline">– Modelos por domínio</span></h1>
 <p>Estes modelos preveem quanto de um produto ou serviço será necessário. A previsão decide o que uma organização mantém em estoque, quantas pessoas escala e o que envia. Uma previsão baixa demais deixa clientes sem o produto, e uma alta demais desperdiça recursos.</p>
 <p>Séries de demanda costumam ser curtas e ficar em zero na maior parte do tempo, e promoções, feriados ou prateleiras vazias as mudam por razões que os números não mostram. Os autores do EXAONE Forecast for Demand dizem que os modelos gerais veem poucas séries assim no treino.</p>
-<p class="section-note">Fontes: <a href="https://arxiv.org/abs/2609.30880">EXAONE Forecast for Demand</a>, <a href="https://huggingface.co/forecast-intelligence-labs/IJON-0.0">IJON-0.0</a>.</p>
+<p class="section-note">Este texto se baseia em <a href="https://arxiv.org/abs/2609.30880">EXAONE Forecast for Demand</a> e <a href="https://huggingface.co/forecast-intelligence-labs/IJON-0.0">IJON-0.0</a>.</p>
 
       <section class="panel" aria-labelledby="releases-heading">
       <h2 id="releases-heading">Modelos feitos para este domínio</h2>
@@ -81,9 +81,9 @@
     <footer class="site-footer">
       <div class="footer-support">
         <a class="support-button" href="https://buymeacoffee.com/tsfmmonitor"><span>Me pague um café <span aria-hidden="true">→</span></span></a>
-        <p>Apoie este site: as doações ajudam a mantê-lo no ar e gratuito.</p>
+        <p>As doações ajudam a manter este site no ar e gratuito.</p>
       </div>
-      <p><!-- prerender:updated -->Última atualização: <time datetime="2026-12-31">2026-12-31</time>.<!-- /prerender:updated --> Mantido por <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
+      <p><!-- prerender:updated -->Última atualização em <time datetime="2026-12-31">2026-12-31</time>.<!-- /prerender:updated --> Mantido por <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
       <p>As pontuações vêm de leaderboards públicos, creditados na <a href="../leaderboard.html#sources-heading">página do leaderboard</a>.</p>
     </footer>
   </body>

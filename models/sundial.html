@@ -4,8 +4,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Sundial Time Series Models: Versions, Sizes and Results | TSFM Monitor</title>
-    <meta name="description" content="Sundial, time series foundation models by Tsinghua University: releases, sizes, architecture, open weights and results on public leaderboards.">
+    <title>Sundial Time Series Models, Sizes and Results | TSFM Monitor</title>
+    <meta name="description" content="Sundial, time series foundation models by Tsinghua University, with releases, sizes, architecture, open weights and results on public leaderboards.">
     <!-- prerender:head -->
 <link rel="canonical" href="https://tsfm-monitor.com/models/sundial.html">
 <link rel="alternate" hreflang="en" href="https://tsfm-monitor.com/models/sundial.html">
@@ -14,23 +14,23 @@
 <link rel="alternate" hreflang="x-default" href="https://tsfm-monitor.com/models/sundial.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TSFM Monitor">
-<meta property="og:title" content="Sundial Time Series Models: Versions, Sizes and Results | TSFM Monitor">
-<meta property="og:description" content="Sundial, time series foundation models by Tsinghua University: releases, sizes, architecture, open weights and results on public leaderboards.">
+<meta property="og:title" content="Sundial Time Series Models, Sizes and Results | TSFM Monitor">
+<meta property="og:description" content="Sundial, time series foundation models by Tsinghua University, with releases, sizes, architecture, open weights and results on public leaderboards.">
 <meta property="og:url" content="https://tsfm-monitor.com/models/sundial.html">
 <meta property="og:image" content="https://tsfm-monitor.com/assets/icons/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Time Series Foundation Models Monitor: releases, performance, weights and news">
+<meta property="og:image:alt" content="Time Series Foundation Models Monitor, with releases, performance, weights and news">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Sundial Time Series Models: Versions, Sizes and Results | TSFM Monitor", "description": "Sundial, time series foundation models by Tsinghua University: releases, sizes, architecture, open weights and results on public leaderboards.", "inLanguage": "en", "dateModified": "2026-12-31", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "en", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://tsfm-monitor.com/"}, "url": "https://tsfm-monitor.com/models/sundial.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Sundial Time Series Models, Sizes and Results | TSFM Monitor", "description": "Sundial, time series foundation models by Tsinghua University, with releases, sizes, architecture, open weights and results on public leaderboards.", "inLanguage": "en", "dateModified": "2026-12-31", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "en", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://tsfm-monitor.com/"}, "url": "https://tsfm-monitor.com/models/sundial.html"}</script>
 <!-- /prerender:head -->
     <link rel="icon" href="../favicon.ico" sizes="48x48">
     <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
     <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-    <link rel="stylesheet" href="../assets/css/style.css?v=2026-12-31c">
-    <script src="../assets/js/theme.js?v=2026-12-31c"></script>
-    <script src="../assets/js/links.js?v=2026-12-31c" defer></script>
-    <script src="../assets/js/analytics.js?v=2026-12-31c" defer></script>
+    <link rel="stylesheet" href="../assets/css/style.css?v=2026-12-31e">
+    <script src="../assets/js/theme.js?v=2026-12-31e"></script>
+    <script src="../assets/js/links.js?v=2026-12-31e" defer></script>
+    <script src="../assets/js/analytics.js?v=2026-12-31e" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -87,7 +87,7 @@
       <div class="panel-body">
       <div class="table-scroll"><table id="models" aria-labelledby="models-heading"><thead><tr><th scope="col" class="sticky">Model<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Organization<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" aria-sort="descending">Released<span aria-hidden="true">&nbsp;▼</span></th><th scope="col">Primary task<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Domain<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Parameters<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" class="center">Open weights<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Architecture<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Training data<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">What is different, according to its authors</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="sticky"><a href="https://huggingface.co/thuml/sundial-base-128m">Sundial Base 128M</a></th><td>Tsinghua University</td><td><time datetime="2025-05-13">2025-05-13</time></td><td>Forecasting</td><td>General</td><td>128M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Yes</span></span></td><td>Transformer, decoder-only<span class="cell-detail">12 layers, 16-step patches, flow-matching output head (TimeFlow Loss)</span></td><td>Real and synthetic<span class="cell-detail">TimeBench: 1.032T time points, 99.95% real (mostly ERA5 weather data) and 0.05% synthetic</span></td><td><span class="cell-text">Presented as a generative model: it learns the distribution of the next patch by flow matching, without turning values into discrete tokens or assuming a distribution, and samples several possible futures.</span></td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/thuml/sundial-base-128m">Sundial Base 128M</a></th><td>Tsinghua University</td><td><time datetime="2025-05-13">2025-05-13</time></td><td>Forecasting</td><td>General</td><td>128M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Yes</span></span></td><td>Transformer, decoder-only<span class="cell-detail">12 layers, 16-step patches, flow-matching output head (TimeFlow Loss)</span></td><td>Real and synthetic<span class="cell-detail">TimeBench, 1.032T time points, 99.95% real (mostly ERA5 weather data) and 0.05% synthetic</span></td><td><span class="cell-text">Presented as a generative model that learns the distribution of the next patch by flow matching, without turning values into discrete tokens or assuming a distribution, and samples several possible futures.</span></td></tr>
 </tbody></table></div>
       </div>
       </section>
@@ -95,15 +95,15 @@
       <section class="panel is-quiet" aria-labelledby="others-heading">
       <h2 id="others-heading">Other main models</h2>
       <ul class="release-list">
-<li><p class="release-name"><a href="../models/chronos.html">Chronos</a></p><p class="release-meta">Amazon</p><p>Latest release: Chronos-3-Synth, <time datetime="2026-12-18">2026-12-18</time></p></li>
-<li><p class="release-name"><a href="../models/timesfm.html">TimesFM</a></p><p class="release-meta">Google Research</p><p>Latest release: TimesFM-3, <time datetime="2026-08-24">2026-08-24</time></p></li>
-<li><p class="release-name"><a href="../models/toto.html">Toto</a></p><p class="release-meta">Datadog</p><p>Latest release: Toto-2.0, <time datetime="2026-04-14">2026-04-14</time></p></li>
-<li><p class="release-name"><a href="../models/moirai.html">Moirai</a></p><p class="release-meta">Salesforce AI Research</p><p>Latest release: Moirai-2.0-R Small, <time datetime="2025-08-06">2025-08-06</time></p></li>
-<li><p class="release-name"><a href="../models/timestral.html">Timestral</a></p><p class="release-meta">Mistral AI</p><p>Latest release: Timestral, <time datetime="2026-10-14">2026-10-14</time></p></li>
-<li><p class="release-name"><a href="../models/tirex.html">TiRex</a></p><p class="release-meta">NX-AI</p><p>Latest release: TiRex-2 (fev-bench checkpoint), <time datetime="2026-06-25">2026-06-25</time></p></li>
-<li><p class="release-name"><a href="../models/t0.html">t0</a></p><p class="release-meta">The Forecasting Company</p><p>Latest release: t0-gamma, <time datetime="2026-10-12">2026-10-12</time></p></li>
-<li><p class="release-name"><a href="../models/flowstate.html">FlowState</a></p><p class="release-meta">IBM Research</p><p>Latest release: FlowState r1.1, <time datetime="2026-03-16">2026-03-16</time></p></li>
-<li><p class="release-name"><a href="../models/ttm.html">TTM</a></p><p class="release-meta">IBM Research</p><p>Latest release: TTM-R3, <time datetime="2026-02-09">2026-02-09</time></p></li>
+<li><p class="release-name"><a href="../models/chronos.html">Chronos</a></p><p class="release-meta">Amazon</p><p>The latest release is Chronos-3-Synth, from <time datetime="2026-12-18">2026-12-18</time>.</p></li>
+<li><p class="release-name"><a href="../models/timesfm.html">TimesFM</a></p><p class="release-meta">Google Research</p><p>The latest release is TimesFM-3, from <time datetime="2026-08-24">2026-08-24</time>.</p></li>
+<li><p class="release-name"><a href="../models/toto.html">Toto</a></p><p class="release-meta">Datadog</p><p>The latest release is Toto-2.0, from <time datetime="2026-04-14">2026-04-14</time>.</p></li>
+<li><p class="release-name"><a href="../models/moirai.html">Moirai</a></p><p class="release-meta">Salesforce AI Research</p><p>The latest release is Moirai-2.0-R Small, from <time datetime="2025-08-06">2025-08-06</time>.</p></li>
+<li><p class="release-name"><a href="../models/timestral.html">Timestral</a></p><p class="release-meta">Mistral AI</p><p>The latest release is Timestral, from <time datetime="2026-10-14">2026-10-14</time>.</p></li>
+<li><p class="release-name"><a href="../models/tirex.html">TiRex</a></p><p class="release-meta">NX-AI</p><p>The latest release is TiRex-2 (fev-bench checkpoint), from <time datetime="2026-06-25">2026-06-25</time>.</p></li>
+<li><p class="release-name"><a href="../models/t0.html">t0</a></p><p class="release-meta">The Forecasting Company</p><p>The latest release is t0-gamma, from <time datetime="2026-10-12">2026-10-12</time>.</p></li>
+<li><p class="release-name"><a href="../models/flowstate.html">FlowState</a></p><p class="release-meta">IBM Research</p><p>The latest release is FlowState r1.1, from <time datetime="2026-03-16">2026-03-16</time>.</p></li>
+<li><p class="release-name"><a href="../models/ttm.html">TTM</a></p><p class="release-meta">IBM Research</p><p>The latest release is TTM-R3, from <time datetime="2026-02-09">2026-02-09</time>.</p></li>
       </ul>
       </section>
     </main>
@@ -111,7 +111,7 @@
     <footer class="site-footer">
       <div class="footer-support">
         <a class="support-button" href="https://buymeacoffee.com/tsfmmonitor"><span>Buy me a coffee <span aria-hidden="true">→</span></span></a>
-        <p>Support this site: donations help keep it running and free to use.</p>
+        <p>Donations help keep this site running and free to use.</p>
       </div>
       <p><!-- prerender:updated -->Last updated <time datetime="2026-12-31">2026-12-31</time>.<!-- /prerender:updated --> Maintained by <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
       <p>Scores come from public leaderboards, credited on the <a href="../leaderboard.html#sources-heading">leaderboard page</a>.</p>

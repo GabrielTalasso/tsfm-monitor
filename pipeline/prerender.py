@@ -45,7 +45,7 @@ SITE_NAME = "TSFM Monitor"
 # Shown next to a shared link on social networks; the same picture, in English, for every page.
 SHARE_IMAGE = "assets/icons/share.png"
 SHARE_IMAGE_SIZE = (1200, 630)
-SHARE_IMAGE_TEXT = "Time Series Foundation Models Monitor: releases, performance, weights and news"
+SHARE_IMAGE_TEXT = "Time Series Foundation Models Monitor, with releases, performance, weights and news"
 MAINTAINER = {
     "@type": "Person",
     "name": "Gabriel Talasso",
@@ -193,7 +193,7 @@ def home_timeline(timeline: dict) -> str:
     items = []
     for m in newest_first(timeline["models"]):
         organization = f' · {escape(t_name(m["organization"]))}' if m["organization"] else ""
-        items.append(f'<li>{link(m["url"], m["name"])} ({time_tag(m["date"])}{organization}): '
+        items.append(f'<li>{link(m["url"], m["name"])} ({time_tag(m["date"])}{organization}). '
                      f'{escape(t(m["purpose"]))}</li>')
     return '<ul class="static-only">\n' + "\n".join(items) + "\n</ul>"
 
@@ -245,7 +245,7 @@ def main_models(families: list[dict], leave_out: str = "") -> str:
         items.append(
             f'<li><p class="release-name"><a href="models/{f["id"]}.html">{escape(f["family"])}</a></p>'
             f'<p class="release-meta">{escape(t_name(f["organization"]))}</p>'
-            f'<p>{escape(t("Latest release:"))} {escape(latest["name"])}, {time_tag(latest["date"])}</p></li>')
+            f'<p>{t("The latest release is {name}, from {date}.", name=escape(latest["name"]), date=time_tag(latest["date"]))}</p></li>')
     return "\n".join(items)
 
 
@@ -331,7 +331,7 @@ def leaderboard_summary(board: dict) -> str:
                         key=lambda m: name_key(m["name"]))
         first[view] = f" {t('and')} ".join(link(m["url"], m["name"]) for m in models)
     date = max(s["retrieved"] for s in board["sources"])
-    return "<p>" + t("In first place on {date}: {forecasting} in forecasting, {anomaly_detection} in anomaly detection, "
+    return "<p>" + t("On {date}, first place was held by {forecasting} in forecasting, {anomaly_detection} in anomaly detection, "
                      "{classification} in classification, and {overall} overall.", date=time_tag(date), **first) + "</p>"
 
 
@@ -546,8 +546,8 @@ def family_page(family: dict, families: list[dict], board: dict, updated: str) -
       </ul>
       </section>
     </main>"""
-    title = text("{name} Time Series Models: Versions, Sizes and Results") + f" | {SITE_NAME}"
-    description = text("{name}, time series foundation models by {organization}: releases, sizes, architecture, open weights and results on public leaderboards.")
+    title = text("{name} Time Series Models, Sizes and Results") + f" | {SITE_NAME}"
+    description = text("{name}, time series foundation models by {organization}, with releases, sizes, architecture, open weights and results on public leaderboards.")
     return whole_page(page, title, description, main, updated)
 
 
@@ -585,11 +585,13 @@ def domain_page(domain: dict, domains: list[dict], general: int, updated: str) -
     """The whole page. The last box of the models links to the Models page, for the general models."""
     text = lambda template, **more: escape(t(template, name=t(domain["name"]), **more))
     paragraphs = "\n".join(f"<p>{text(p)}</p>" for p in domain["text"])
-    sources = ", ".join(link(url, name) for name, url in domain["sources"])
+    links = [link(url, name) for name, url in domain["sources"]]
+    sources = f'{", ".join(links[:-1])} {t("and")} {links[-1]}'
+    field = t(domain["name"])
     main = f"""<main id="main">
       <h1>{pixel_icon(domain["pixels"])} {text(domain["name"])} <span class="title-tagline">– {text("Models by domain")}</span></h1>
 {paragraphs}
-<p class="section-note">{text("Sources:")} {sources}.</p>
+<p class="section-note">{t("This text is based on {sources}.", sources=sources)}</p>
 
       <section class="panel" aria-labelledby="releases-heading">
       <h2 id="releases-heading">{text("Models built for this domain")}</h2>
@@ -606,8 +608,9 @@ def domain_page(domain: dict, domains: list[dict], general: int, updated: str) -
       </ul>
       </section>
     </main>"""
-    title = text("{name}: Time Series Foundation Models") + f" | {SITE_NAME}"
-    description = text("{name}: how time series foundation models are used in this field, why they matter there, and the models built for it.")
+    title = text("Time Series Foundation Models for {name}") + f" | {SITE_NAME}"
+    description = text("How time series foundation models are used in {field}, why they matter there, and the models built for this field.",
+                       field=field[0].lower() + field[1:])
     return whole_page(f"domains/{domain['id']}", title, description, main, updated)
 
 

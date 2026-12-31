@@ -491,6 +491,53 @@ main > .panel,
   border-top: 1px solid var(--color-line);
 }
 
+/* What the columns mean, closed until the reader opens it (maintainer request,
+   2026-12-31). "[+]" and "[-]" as on the menu button. */
+.table-notes {
+  padding: var(--space-m) var(--panel-pad);
+  border-top: 1px solid var(--color-line);
+}
+
+.table-notes summary {
+  width: fit-content;
+  color: var(--color-accent);
+  font-family: var(--font-display);
+  font-size: var(--size-display);
+  list-style: none;
+  cursor: pointer;
+}
+
+.table-notes summary::-webkit-details-marker {
+  display: none;
+}
+
+.table-notes summary::before {
+  content: "[+] ";
+}
+
+.table-notes[open] summary::before {
+  content: "[-] ";
+}
+
+.table-notes summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.table-notes dl {
+  margin: 0;
+  max-width: var(--width-text);
+}
+
+.table-notes dt {
+  margin-top: var(--space-m);
+}
+
+.table-notes dd {
+  margin: 0;
+  color: var(--color-muted);
+}
+
 /* Subjects inside a box, on the family pages. */
 .panel-body h3 {
   margin-top: var(--space-l);
@@ -500,6 +547,17 @@ main > .panel,
 /* The sentence under a page title. */
 .lead {
   font-size: 1.125rem;
+}
+
+/* The site's name in the first text of the About page (maintainer request, 2026-12-31).
+   The text font has no bold, so it stands out by font, size and color. */
+.site-mark {
+  color: var(--color-accent);
+  font-family: var(--font-display);
+  font-size: var(--size-heading);
+  font-weight: normal;
+  line-height: 1;
+  white-space: nowrap;
 }
 
 /* Leaderboard */

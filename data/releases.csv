@@ -50,7 +50,7 @@ Moirai-1.1-R,2024-06-14,Hugging Face repository creation,moirai-1.1-r-large,2402
 Chronos-Bolt,2024-11-25,Hugging Face repository creation,chronos-bolt-base,2403.07815,Pretrained models for zero-shot forecasting based on the T5 encoder-decoder architecture.,chronos-bolt-small chronos-bolt-base chronos-bolt-tiny chronos-bolt-mini
 Sundial Base 128M,2025-05-13,Hugging Face repository creation,sundial-base-128m,2502.00816,"The 128M-parameter base model of Sundial, a family of pretrained forecasting models.",sundial-base-128m
 Time-MoE,2024-09-21,Hugging Face repository creation,time-moe-200m,2409.16040,"Forecasting models with a mixture-of-experts design, which runs only part of the model for each input.",time-moe-50m time-moe-200m
-TTM-R1,2024-04-05,Hugging Face repository creation,ttm-r1,2401.03955,Tiny Time Mixers: small pretrained models for zero-shot and few-shot forecasting of multivariate series.,ttm-r1
+TTM-R1,2024-04-05,Hugging Face repository creation,ttm-r1,2401.03955,Small pretrained models (Tiny Time Mixers) for zero-shot and few-shot forecasting of multivariate series.,ttm-r1
 TTM-R2,2024-10-08,Hugging Face repository creation,ttm-r2,2401.03955,"Second release of Tiny Time Mixers, small pretrained models for zero-shot and few-shot forecasting.",ttm-r2
 Toto-Open-Base-1.0,2025-04-30,Hugging Face repository creation,toto-open-base-1.0,2505.14766,"A forecasting model built for observability data, such as metrics from computer systems.",toto-open-base-1.0
 LiteSpecFormer,2026-03-22,Hugging Face repository creation,litespecformer,,A small model for zero-shot prediction of wireless spectrum use.,litespecformer
@@ -170,17 +170,17 @@ KiT,2026-10-02,Hugging Face repository creation,kit-l,2609.34507,"A family of mo
 MacroCast,2026-06-25,Hugging Face repository creation,macrocast,2606.28670,"A small model for real-time forecasting of monthly macroeconomic indicators, with a version for each year of available data.",macrocast
 WindFM,2025-09-05,Hugging Face repository creation,windfm,2509.06311,"A small model for zero-shot probabilistic forecasting of wind power, using weather variables.",windfm
 OutageDiT,2026-09-01,arXiv v1,outagedit,2609.01896,A model that forecasts power outages by county for the next seven days and generates possible scenarios.,outagedit
-SOTER,2026-09-09,Hugging Face repository creation,soter,2609.16804,"A model for signals from wearable sensors, such as heart and sleep recordings: forecasting, classification and filling in missing values.",soter
+SOTER,2026-09-09,Hugging Face repository creation,soter,2609.16804,"Forecasts, classifies and fills in missing values in signals from wearable sensors, such as heart and sleep recordings.",soter
 TSPFN,2026-08-31,arXiv v1,tspfn,2608.31013,"A model that classifies physiological series, such as heart and brain signals, from a small set of labeled examples.",tspfn
-Chronicle,2026-07-08,Hugging Face repository creation,chronicle,2605.20268,"A model for text and time series together: forecasting, classification and language understanding.",chronicle
+Chronicle,2026-07-08,Hugging Face repository creation,chronicle,2605.20268,"A model for text and time series together, for forecasting, classification and language understanding.",chronicle
 TimeBraid,2026-09-25,Hugging Face repository creation,timebraid-2.5b,2609.29792,"A family of models that answers questions about time series in words and forecasts them, with or without text context.",timebraid-1.2b timebraid-2.5b timebraid-6.7b
-ChatTime,2024-07-08,Hugging Face repository creation,chattime-1-7b-chat,2412.11376,"A language model adapted to time series: zero-shot forecasting, forecasting guided by text, and answers to questions about series.",chattime-1-7b-base chattime-1-7b-chat
+ChatTime,2024-07-08,Hugging Face repository creation,chattime-1-7b-chat,2412.11376,"A language model adapted to time series, for zero-shot forecasting, forecasting guided by text, and answers to questions about series.",chattime-1-7b-base chattime-1-7b-chat
 FlowState r1.1,2026-03-16,Hugging Face commit that adds version r1.1,granite-flowstate-r1.1,2508.05287,"Second version of FlowState, a forecasting model that adapts to any sampling rate.",flowstate-r1.1 granite-flowstate-r1.1
 TTM-R2.1,2025-01-31,Hugging Face commit that adds version r2.1,ttm-r2.1,2401.03955,"Update of TTM-R2, small pretrained forecasting models, that adds support for daily and weekly series.",ttm-r2.1
 TimesFM-ICF,2024-10-31,arXiv v1,timesfm-icf,2410.24087,"A version of TimesFM that also reads related series, given as examples, when it forecasts.",timesfm-icf
 TimesFM-Fin,2024-08-02,Hugging Face repository creation,timesfm-fin,2412.09880,"TimesFM 1.0 trained further on market prices, to predict the prices of stocks, currencies and cryptocurrencies.",timesfm-fin
 TailDART,2026-10-12,GitHub commit that adds the model to its repository,taildart,2611.09176,"A small model that forecasts the returns of financial assets, such as stocks, with fast responses.",taildart
-FreqCondNorm,2026-09-17,arXiv v1,freqcondnorm,2609.20535,A model for machine maintenance: it finds faults from vibration and other sensor signals.,freqcondnorm
+FreqCondNorm,2026-09-17,arXiv v1,freqcondnorm,2609.20535,A model for machine maintenance that finds faults from vibration and other sensor signals.,freqcondnorm
 TimeOmni-VL,2026-05-21,Hugging Face repository creation,timeomni-vl,2602.17149,"A vision and language model that answers questions about series, forecasts them and fills gaps, by working on images of the series.",timeomni-vl
 Migas 1.5,2026-03-07,Hugging Face repository creation,migas-1.5,,"A forecasting model that also reads text, such as news, made mainly for financial and economic series.",migas-1.5
 TimeOmni-o1,2026-10-09,GitHub repository creation,timeomni-o1,2611.12902,"A model that joins Chronos-2 and a language model, to answer questions about series and forecast them with the help of text.",timeomni-o1

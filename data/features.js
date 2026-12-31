@@ -132,7 +132,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Not autoregressive; outputs several quantiles in one pass",
       "training_mix": "Only synthetic",
       "training_points": null,
-      "training_data": "Synthetic only: procedurally generated series; amount not stated",
+      "training_data": "Only synthetic, procedurally generated series; amount not stated",
       "training_amount": false,
       "highlight": "Its model card says it was trained only on synthetic series, on a single-GPU budget, and that it forecasts the full horizon in one pass.",
       "on_leaderboard": false
@@ -236,7 +236,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Mixture of 8 experts, continuous-time rotary encoding, neural ODE extrapolation",
       "training_mix": null,
       "training_points": null,
-      "training_data": "Original MIRA: over 454B time points of public medical data; for this update, amount not stated",
+      "training_data": "Over 454B time points of public medical data for the original MIRA; for this update, amount not stated",
       "training_amount": false,
       "highlight": "Presented as a continuous-time model that forecasts both regular and irregularly sampled series, with optional calendar timestamps and a neural ODE that extends the forecast to arbitrary future times.",
       "on_leaderboard": false
@@ -338,9 +338,9 @@ window.FEATURES_DATA = {
       "architecture_detail": "Two frozen encoders; patches of 16; reference memory; gated adapters",
       "training_mix": "Only synthetic",
       "training_points": null,
-      "training_data": "Synthetic: about 1M examples; frozen base model also pretrained on synthetic series",
+      "training_data": "About 1M synthetic examples; frozen base model also pretrained on synthetic series",
       "training_amount": true,
-      "highlight": "The paper presents counterfactual supervision: each training series is paired with two references that imply different normal rules, so the model has to use the reference to tell what is anomalous.",
+      "highlight": "The paper presents counterfactual supervision. Each training series is paired with two references that imply different normal rules, so the model has to use the reference to tell what is anomalous.",
       "on_leaderboard": true
     },
     {
@@ -530,7 +530,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": "GIFT-Eval pretrain and training sets, Chronos corpus, 15M multimodal samples built from them",
       "training_amount": true,
-      "highlight": "The authors separate two kinds of extra information: views derived from the series, whose evolution the model learns to predict, and external information, used by retrieving similar past cases without updating the model.",
+      "highlight": "The authors separate two kinds of extra information. The model learns to predict the evolution of views derived from the series, and uses external information by retrieving similar past cases, without being updated.",
       "on_leaderboard": true
     },
     {
@@ -572,7 +572,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Transformer encoder and patch decoder with four experts; patches of 16",
       "training_mix": "Real and synthetic",
       "training_points": null,
-      "training_data": "About 72.5M series: real ones from Chronos, GIFT-Eval Pretrain and UCR, plus synthetic and mixed series",
+      "training_data": "About 72.5M series, with real ones from Chronos, GIFT-Eval Pretrain and UCR, plus synthetic and mixed series",
       "training_amount": true,
       "highlight": "The authors say it infers the task from input-output examples given with the query, without updating its parameters, where earlier models rely on implicit position or on a fixed task.",
       "on_leaderboard": true
@@ -592,9 +592,9 @@ window.FEATURES_DATA = {
       "architecture_detail": "Alternates causal attention over time and across series; patches of 32",
       "training_mix": "Real and synthetic",
       "training_points": 150610000000,
-      "training_data": "About 151B steps: 24.9B real (GIFT-Eval Pretrain), the rest synthetic or mixed",
+      "training_data": "About 151B steps, 24.9B of them real (GIFT-Eval Pretrain), the rest synthetic or mixed",
       "training_amount": true,
-      "highlight": "Presented as designed to forecast with context: it uses past and known-future covariates without retraining, after pretraining on synthetic series built so that covariates influence the target.",
+      "highlight": "Presented as designed to forecast with context. It uses past and known-future covariates without retraining, after pretraining on synthetic series built so that covariates influence the target.",
       "on_leaderboard": true
     },
     {
@@ -675,7 +675,7 @@ window.FEATURES_DATA = {
       "training_points": 311720000000,
       "training_data": "311.7B real time points (GIFT-Eval-Pretrain+, BLAST) and 48M synthetic samples",
       "training_amount": true,
-      "highlight": "The authors keep a standard architecture and focus on data and training: real and synthetic series, supervision of intermediate layers, and an open recipe that others can repeat.",
+      "highlight": "The authors keep a standard architecture and focus on data and training, with real and synthetic series, supervision of intermediate layers, and an open recipe that others can repeat.",
       "on_leaderboard": true
     },
     {
@@ -693,7 +693,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "xLSTM with sLSTM blocks, 32-step patches, quantile output",
       "training_mix": "Real and synthetic",
       "training_points": null,
-      "training_data": "47.5M series: 30M mixed from Chronos data, 15M synthetic, 2.5M from GIFT-Eval-Pretrain",
+      "training_data": "47.5M series, with 30M mixed from Chronos data, 15M synthetic and 2.5M from GIFT-Eval-Pretrain",
       "training_amount": true,
       "highlight": "The authors use a recurrent network (xLSTM) instead of a transformer because it keeps track of a state over time, which they say matters for long horizons.",
       "on_leaderboard": true
@@ -715,7 +715,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": "Chronos data, part of GIFT-Eval-Pretrain and synthetic series, amount not stated",
       "training_amount": false,
-      "highlight": "Its model card lists two changes from TiRex 1.0: long period normalization, applied only at inference, and pretraining data without the overlaps with the GIFT-Eval test set.",
+      "highlight": "Its model card lists two changes from TiRex 1.0, which are long period normalization, applied only at inference, and pretraining data without the overlaps with the GIFT-Eval test set.",
       "on_leaderboard": true
     },
     {
@@ -733,7 +733,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "12 xLSTM blocks for time, attention across variates, 32-step patches, 9 quantiles",
       "training_mix": "Real and synthetic",
       "training_points": null,
-      "training_data": "About 47.5M series: 30M from Chronos, 15M synthetic, 2.5M from GIFT-Eval-Pretrain",
+      "training_data": "About 47.5M series, with 30M from Chronos, 15M synthetic and 2.5M from GIFT-Eval-Pretrain",
       "training_amount": true,
       "highlight": "The authors say its recurrent design updates forecasts at constant cost as new data arrive, while using future-known covariates and keeping target series strictly causal.",
       "on_leaderboard": true
@@ -753,9 +753,9 @@ window.FEATURES_DATA = {
       "architecture_detail": "Patches of 32 steps; alternates causal attention over time and across series",
       "training_mix": "Real and synthetic",
       "training_points": 1000000000000,
-      "training_data": "More than 1T time points, real and synthetic: GIFT-Eval Pretrain, Wikipedia page views, Google Trends",
+      "training_data": "More than 1T time points, real and synthetic, including GIFT-Eval Pretrain, Wikipedia page views and Google Trends",
       "training_amount": true,
-      "highlight": "Presented as the first TimesFM pretrained for multivariate forecasting: it forecasts several series together, uses past and known-future covariates, and fills the whole horizon in one pass.",
+      "highlight": "Presented as the first TimesFM pretrained for multivariate forecasting. It forecasts several series together, uses past and known-future covariates, and fills the whole horizon in one pass.",
       "on_leaderboard": true
     },
     {
@@ -873,7 +873,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Alternates causal attention blocks and recurrent RWKV-7 blocks; patches of 16",
       "training_mix": "Real and synthetic",
       "training_points": null,
-      "training_data": "About 86.7M sequences: 43.7M real (GIFT-Eval Pretrain, Chronos, Code15) and 43M synthetic",
+      "training_data": "About 86.7M sequences, 43.7M real (GIFT-Eval Pretrain, Chronos, Code15) and 43M synthetic",
       "training_amount": true,
       "highlight": "The authors report that a purely recurrent RWKV-7 model loses historical information over long horizons, and that alternating it with attention, which reads past values directly, reduces the problem.",
       "on_leaderboard": true
@@ -890,7 +890,7 @@ window.FEATURES_DATA = {
       ],
       "open_weights": true,
       "architecture": "Transformer",
-      "architecture_detail": "Fine-tuned TabPFN-3 regressor: three-stage tabular transformer, 24 main layers",
+      "architecture_detail": "Fine-tuned TabPFN-3 regressor, a three-stage tabular transformer with 24 main layers",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Synthetic tables (TabPFN-3), then fine-tuning on synthetic time series, amount not stated",
@@ -913,7 +913,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Built on TabPFN-v2, a tabular transformer with alternating row and feature attention",
       "training_mix": "Only synthetic",
       "training_points": null,
-      "training_data": "Base model: TabPFN-v2, trained only on synthetic tables; no time series, amount not stated",
+      "training_data": "Base model TabPFN-v2, trained only on synthetic tables; no time series, amount not stated",
       "training_amount": false,
       "highlight": "The authors treat forecasting as a regression on a table of calendar and seasonal features, so a tabular model can forecast without any pretraining on time series.",
       "on_leaderboard": true
@@ -975,9 +975,9 @@ window.FEATURES_DATA = {
       "architecture_detail": "Mixture of experts, 0.75B parameters active per token; patch size 16",
       "training_mix": "Real and synthetic",
       "training_points": 1032000000000,
-      "training_data": "TimeBench: 1.032T time points, real series (including Chronos and LOTSA data) and synthetic signals",
+      "training_data": "TimeBench, 1.032T time points, real series (including Chronos and LOTSA data) and synthetic signals",
       "training_amount": true,
-      "highlight": "The authors propose serial-token prediction: extra blocks compute the forecast step by step inside the network, to avoid repeated rolling inference and the build-up of errors over long horizons.",
+      "highlight": "The authors propose serial-token prediction, in which extra blocks compute the forecast step by step inside the network, to avoid repeated rolling inference and the build-up of errors over long horizons.",
       "on_leaderboard": true
     },
     {
@@ -995,7 +995,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Patches of 16 steps, several patches predicted at once, quantile output",
       "training_mix": "Real and synthetic",
       "training_points": 295000000000,
-      "training_data": "36M series, about 295B observations: GIFT-Eval, Chronos mixtures, synthetic KernelSynth (1M series), Salesforce data",
+      "training_data": "36M series with about 295B observations, from GIFT-Eval, Chronos mixtures, synthetic KernelSynth (1M series) and Salesforce data",
       "training_amount": true,
       "highlight": "The authors say a simpler design, with a decoder-only network, one patch size and quantile loss, is more accurate, twice as fast and thirty times smaller than Moirai 1.0-Large.",
       "on_leaderboard": true
@@ -1060,9 +1060,9 @@ window.FEATURES_DATA = {
       "architecture_detail": "12 layers, 16-step patches, flow-matching output head (TimeFlow Loss)",
       "training_mix": "Real and synthetic",
       "training_points": 1032000000000,
-      "training_data": "TimeBench: 1.032T time points, 99.95% real (mostly ERA5 weather data) and 0.05% synthetic",
+      "training_data": "TimeBench, 1.032T time points, 99.95% real (mostly ERA5 weather data) and 0.05% synthetic",
       "training_amount": true,
-      "highlight": "Presented as a generative model: it learns the distribution of the next patch by flow matching, without turning values into discrete tokens or assuming a distribution, and samples several possible futures.",
+      "highlight": "Presented as a generative model that learns the distribution of the next patch by flow matching, without turning values into discrete tokens or assuming a distribution, and samples several possible futures.",
       "on_leaderboard": true
     },
     {
@@ -1081,7 +1081,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Mixture of 8 experts, 2 active; one token per time point",
       "training_mix": "Real and synthetic",
       "training_points": 309090000000,
-      "training_data": "Time-300B: 309B time points in 48.2M series, 3% synthetic",
+      "training_data": "Time-300B, 309B time points in 48.2M series, 3% synthetic",
       "training_amount": true,
       "highlight": "Presented as a sparse mixture-of-experts design that activates only part of the network for each prediction, so the model can grow without a matching rise in inference cost.",
       "on_leaderboard": true
@@ -1098,12 +1098,12 @@ window.FEATURES_DATA = {
       ],
       "open_weights": true,
       "architecture": "MLP or mixer",
-      "architecture_detail": "TSMixer blocks: MLP layers with gated attention, adaptive patching",
+      "architecture_detail": "TSMixer blocks (MLP layers with gated attention), adaptive patching",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "250M real samples from public datasets of the Monash repository",
       "training_amount": true,
-      "highlight": "Presented as the first \"tiny\" pretrained forecasting models, with under 1M parameters: small models, each for one context and forecast length, that also run on a laptop.",
+      "highlight": "Presented as the first \"tiny\" pretrained forecasting models, with under 1M parameters. Each one is made for one context and forecast length, and they also run on a laptop.",
       "on_leaderboard": true
     },
     {
@@ -1141,7 +1141,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Attention over time and across series; patches of 64; Student-T mixture output",
       "training_mix": "Real and synthetic",
       "training_points": 2360000000000,
-      "training_data": "About 2.36T points: 43% Datadog internal metrics, about 33% synthetic, the rest public datasets",
+      "training_data": "About 2.36T points, 43% Datadog internal metrics, about 33% synthetic, the rest public datasets",
       "training_amount": true,
       "highlight": "Presented as designed for observability data, which its authors describe as high-dimensional, sparse and non-stationary, and trained partly on about 1 trillion points of the company's own telemetry.",
       "on_leaderboard": true
@@ -1161,7 +1161,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Patches of 16, each channel forecast separately, 11 quantiles",
       "training_mix": "Real and synthetic",
       "training_points": 18000000000,
-      "training_data": "18B time points: measured, augmented and synthetic wireless spectra, plus 67 public time series collections",
+      "training_data": "18B time points from measured, augmented and synthetic wireless spectra, plus 67 public time series collections",
       "training_amount": true,
       "highlight": "Presented as the first lightweight foundation model for wireless spectrum prediction; it forecasts in sliding steps and uses a correlation-based loss to limit the accumulation of errors.",
       "on_leaderboard": true
@@ -1181,9 +1181,9 @@ window.FEATURES_DATA = {
       "architecture_detail": "Dilated causal convolutions with shared weights; encoder and decoder; 48-step output",
       "training_mix": "Real and synthetic",
       "training_points": 549850000000,
-      "training_data": "About 549.85B points: GIFT-Eval pretraining data, LOTSA, Chronos, BOOM, FEV, synthetic TinyCast data",
+      "training_data": "About 549.85B points from GIFT-Eval pretraining data, LOTSA, Chronos, BOOM, FEV and synthetic TinyCast data",
       "training_amount": true,
-      "highlight": "The paper presents weight sharing across time scales: one block is reused at every scale, so the size does not grow with the number of scales.",
+      "highlight": "The paper presents weight sharing across time scales. One block is reused at every scale, so the size does not grow with the number of scales.",
       "on_leaderboard": true
     },
     {
@@ -1221,7 +1221,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Convolutional input layer, patches of 16, channel descriptions as input, quantile decoder",
       "training_mix": null,
       "training_points": null,
-      "training_data": "Version in the paper: public sensor datasets; for the served version, amount not stated",
+      "training_data": "Public sensor datasets for the version in the paper; for the served version, amount not stated",
       "training_amount": false,
       "highlight": "The authors feed text descriptions of each channel to the model and train it to predict representations of hidden segments (JEPA) instead of raw values, to reduce sensitivity to sensor noise.",
       "on_leaderboard": true
@@ -1241,9 +1241,9 @@ window.FEATURES_DATA = {
       "architecture_detail": "Standard Transformer, 8 layers, patches of 16; separate univariate and multivariate checkpoints",
       "training_mix": "Only synthetic",
       "training_points": 2500000000,
-      "training_data": "Synthetic only: 2.5B data points from the authors' generator",
+      "training_data": "Only synthetic, 2.5B data points from the authors' generator",
       "training_amount": true,
-      "highlight": "The authors propose Relative Context Discrepancy: the model learns to detect anomalies by comparing a pattern with its surrounding context, instead of relying on reconstruction error.",
+      "highlight": "The authors propose Relative Context Discrepancy, in which the model learns to detect anomalies by comparing a pattern with its surrounding context, instead of relying on reconstruction error.",
       "on_leaderboard": true
     },
     {
@@ -1282,7 +1282,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "T5-style encoder, patches of 8 steps, masked reconstruction, lightweight task heads",
       "training_mix": "Real and synthetic",
       "training_points": 1230000000,
-      "training_data": "Time Series Pile: 13M series, 1.23B timestamps from public datasets, some of them synthetic",
+      "training_data": "Time Series Pile, 13M series with 1.23B timestamps from public datasets, some of them synthetic",
       "training_amount": true,
       "highlight": "The authors present one model family for forecasting, classification, anomaly detection and imputation, usable with few or no task-specific examples and tunable on the user's own data.",
       "on_leaderboard": true
@@ -1344,9 +1344,9 @@ window.FEATURES_DATA = {
       "architecture_detail": "Attention over time and channels, then in-context classifier over labeled examples",
       "training_mix": "Only synthetic",
       "training_points": null,
-      "training_data": "Synthetic labeled classification tasks generated during training: 6,000 steps of 36 tasks each",
+      "training_data": "Synthetic labeled classification tasks generated during training, in 6,000 steps of 36 tasks each",
       "training_amount": true,
-      "highlight": "Presented as built for classification from the start: it learns only from synthetic labeled tasks and handles any number of channels, with no classifier to train on the target data.",
+      "highlight": "Presented as built for classification from the start. It learns only from synthetic labeled tasks and handles any number of channels, with no classifier to train on the target data.",
       "on_leaderboard": true
     },
     {
@@ -1419,7 +1419,7 @@ window.FEATURES_DATA = {
       "parameters": [],
       "open_weights": true,
       "architecture": "Transformer",
-      "architecture_detail": "Tabular model: attention over columns, then rows, then a 12-layer in-context transformer",
+      "architecture_detail": "Tabular model with attention over columns, then rows, then a 12-layer in-context transformer",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "About 83M synthetic tables, plus further training on newer synthetic tables; no time series",
@@ -1437,7 +1437,7 @@ window.FEATURES_DATA = {
       "parameters": [],
       "open_weights": true,
       "architecture": "Transformer",
-      "architecture_detail": "Tabular model: column, row and in-context stages; attention scaled to table size",
+      "architecture_detail": "Tabular model with column, row and in-context stages; attention scaled to table size",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "About 35M synthetic tables from the authors' generator; no time series",
@@ -1478,7 +1478,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Three blocks, patches of 16, attention across all sensors, 32 learned filters",
       "training_mix": "Only synthetic",
       "training_points": null,
-      "training_data": "Generated data only: 85% synthetic series and 15% robot simulations, amount not stated",
+      "training_data": "Only generated data, 85% synthetic series and 15% robot simulations, amount not stated",
       "training_amount": false,
       "highlight": "Presented as a very small encoder trained in minutes on a laptop, without labels, only on synthetic signals and robot simulations, and compared by its author with models up to 34 times larger.",
       "on_leaderboard": true
@@ -1498,9 +1498,9 @@ window.FEATURES_DATA = {
       "architecture_detail": "Encoder over patches of 16; predictor with cross-attention to the context",
       "training_mix": "Real and synthetic",
       "training_points": 15850000000,
-      "training_data": "15.85B observations: LOTSA plus a synthetic generator; split not stated",
+      "training_data": "15.85B observations from LOTSA plus a synthetic generator; split not stated",
       "training_amount": true,
-      "highlight": "Its model card says it generates nothing: it gives a low energy to a future that is plausible for the context, and can turn a point forecaster into a probabilistic one without training.",
+      "highlight": "Its model card says it generates nothing. It gives a low energy to a future that is plausible for the context, and can turn a point forecaster into a probabilistic one without training.",
       "on_leaderboard": true
     },
     {
@@ -1518,7 +1518,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Frozen MOMENT-1-large encoder, trained forecasting head, optional retrieval of similar windows",
       "training_mix": "Real and synthetic",
       "training_points": null,
-      "training_data": "3M data points from the Monash archive for the forecasting head; base model: MOMENT",
+      "training_data": "3M data points from the Monash archive for the forecasting head; the base model is MOMENT",
       "training_amount": true,
       "highlight": "Its model card presents a mode (DARR) that finds similar patterns in historical data and combines them with the model's direct forecast.",
       "on_leaderboard": true
@@ -1598,7 +1598,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "T5-style encoder, patches of 8 steps, masked reconstruction, lightweight task heads",
       "training_mix": "Real and synthetic",
       "training_points": 1230000000,
-      "training_data": "Time Series Pile: 13M series, 1.23B timestamps from public datasets, some of them synthetic",
+      "training_data": "Time Series Pile, 13M series with 1.23B timestamps from public datasets, some of them synthetic",
       "training_amount": true,
       "highlight": "The authors present one model family for forecasting, classification, anomaly detection and imputation, usable with few or no task-specific examples and tunable on the user's own data.",
       "on_leaderboard": false
@@ -1618,7 +1618,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Patches of 32 steps, latent state fed back for long horizons",
       "training_mix": "Real and synthetic",
       "training_points": null,
-      "training_data": "4.2M series: GIFT-Eval, Chronos mixtures of real series and synthetic KernelSynth (20% of training)",
+      "training_data": "4.2M series from GIFT-Eval, Chronos mixtures of real series and synthetic KernelSynth (20% of training)",
       "training_amount": true,
       "highlight": "Its model card says that, for long forecasts, it rolls the transformer's latent state forward instead of feeding its predicted quantiles back into the network.",
       "on_leaderboard": false
@@ -1640,7 +1640,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Masked encoder, several patch sizes, attention across variates, mixture distribution output",
       "training_mix": "Only real",
       "training_points": 27646462733,
-      "training_data": "LOTSA: 27.6B observations from nine domains",
+      "training_data": "LOTSA, 27.6B observations from nine domains",
       "training_amount": true,
       "highlight": "The authors present one universal model for any frequency and any number of variables, trained on LOTSA, an open archive of over 27 billion observations that they also published.",
       "on_leaderboard": false
@@ -1664,7 +1664,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": null,
       "training_amount": false,
-      "highlight": "Its developer presents three sizes with the same capabilities: joint forecasts of related series, past and known-future covariates, and up to 16,336 past steps as context.",
+      "highlight": "Its developer presents three sizes with the same capabilities, which are joint forecasts of related series, past and known-future covariates, and up to 16,336 past steps as context.",
       "on_leaderboard": true
     },
     {
@@ -1763,7 +1763,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": "About 40M synthetic series, then 30M real series (GIFT-Eval-Pretrain, Chronos)",
       "training_amount": true,
-      "highlight": "Its model card highlights a long context at moderate size, and training in two stages: about 40 million synthetic series first, then about 30 million real ones.",
+      "highlight": "Its model card highlights a long context at moderate size, and training in two stages, with about 40 million synthetic series first and then about 30 million real ones.",
       "on_leaderboard": false
     },
     {
@@ -1881,9 +1881,9 @@ window.FEATURES_DATA = {
       "architecture_detail": "Image masked autoencoder (ViT) from ImageNet; nine quantile heads",
       "training_mix": "Only real",
       "training_points": 231000000000,
-      "training_data": "LOTSA: more than 231B observations from several domains; starts from ImageNet weights",
+      "training_data": "LOTSA, more than 231B observations from several domains; starts from ImageNet weights",
       "training_amount": true,
-      "highlight": "The authors continue the pretraining of an image model on time series: several series become parts of one color image, and forecasting becomes filling in the missing part of the image.",
+      "highlight": "The authors continue the pretraining of an image model on time series. Several series become parts of one color image, and forecasting becomes filling in the missing part of the image.",
       "on_leaderboard": false
     },
     {
@@ -1923,7 +1923,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": "Fine-tuning on private business series; base model Chronos-2 used real and synthetic series, amount not stated",
       "training_amount": false,
-      "highlight": "Its submission to the TIME benchmark describes it as Chronos-2 adapted with a small private collection of business series: weekly demand and industrial sensor readings.",
+      "highlight": "Its submission to the TIME benchmark describes it as Chronos-2 adapted with a small private collection of business series, with weekly demand and industrial sensor readings.",
       "on_leaderboard": false
     },
     {
@@ -1966,7 +1966,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": "70 real datasets (GIFT-Eval pretrain, Chronos, Quito) plus synthetic series, amount not stated",
       "training_amount": false,
-      "highlight": "The authors focus on training rather than architecture: their ORBIT method controls how datasets, context lengths and horizons are sampled, and a training objective aligns shallow layers with deep ones.",
+      "highlight": "The authors focus on training rather than architecture. Their ORBIT method controls how datasets, context lengths and horizons are sampled, and a training objective aligns shallow layers with deep ones.",
       "on_leaderboard": false
     },
     {
@@ -2004,7 +2004,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Patches of 8; non-causal attention within blocks, causal attention between blocks",
       "training_mix": "Real and synthetic",
       "training_points": 325000000000,
-      "training_data": "325B time points: LOTSA, part of the Chronos datasets and synthetic series",
+      "training_data": "325B time points from LOTSA, part of the Chronos datasets and synthetic series",
       "training_amount": true,
       "highlight": "The authors replace standard attention with attention inside and between blocks of patches (HIBA), arranged in a hierarchy, to capture patterns at several time scales.",
       "on_leaderboard": false
@@ -2026,7 +2026,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": "Further training on real series (GiftEvalPretrain); base model Chronos-2 used real and synthetic series, amount not stated",
       "training_amount": false,
-      "highlight": "Presented as a smaller replacement for Chronos-2: 16.35% fewer parameters, loaded with the standard Chronos library and no custom code.",
+      "highlight": "Presented as a smaller replacement for Chronos-2, with 16.35% fewer parameters, loaded with the standard Chronos library and no custom code.",
       "on_leaderboard": false
     },
     {
@@ -2046,7 +2046,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": "Further training on real series (GiftEvalPretrain); base model Chronos-2 used real and synthetic series, amount not stated",
       "training_amount": false,
-      "highlight": "Presented as Chronos-2 with further training on part of a public corpus: same architecture, no added parameters, and usable in place of the original weights.",
+      "highlight": "Presented as Chronos-2 with further training on part of a public corpus. It has the same architecture and no added parameters, and can be used in place of the original weights.",
       "on_leaderboard": false
     },
     {
@@ -2066,7 +2066,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": "Further training on real series (GiftEvalPretrain); base model TimesFM-2.5 used real and synthetic series, amount not stated",
       "training_amount": false,
-      "highlight": "Presented as TimesFM 2.5 with further training on part of a public corpus: same architecture, no added parameters, and usable in place of the original weights.",
+      "highlight": "Presented as TimesFM 2.5 with further training on part of a public corpus. It has the same architecture and no added parameters, and can be used in place of the original weights.",
       "on_leaderboard": false
     },
     {
@@ -2086,7 +2086,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": "Further training on real series (GiftEvalPretrain); base model TiRex-2 used real and synthetic series, amount not stated",
       "training_amount": false,
-      "highlight": "Presented as TiRex-2 with further training on part of a public corpus: same architecture, no added parameters, and usable in place of the original weights.",
+      "highlight": "Presented as TiRex-2 with further training on part of a public corpus. It has the same architecture and no added parameters, and can be used in place of the original weights.",
       "on_leaderboard": false
     },
     {
@@ -2126,7 +2126,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": "Part of the Chronos datasets and GIFT-Eval pretrain, plus proprietary synthetic data, amount not stated",
       "training_amount": false,
-      "highlight": "Its page highlights direct decoding: each pass of the decoder returns a whole block of future points at several quantiles, instead of one step at a time.",
+      "highlight": "Its page highlights direct decoding, in which each pass of the decoder returns a whole block of future points at several quantiles, instead of one step at a time.",
       "on_leaderboard": false
     },
     {
@@ -2164,7 +2164,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "One token per time step, U-shaped, five time scales, 12 layers",
       "training_mix": "Real and synthetic",
       "training_points": 300000000000,
-      "training_data": "About 300B observations: Chronos datasets, GiftEvalPretrain and synthetic series (10% of sampled sequences)",
+      "training_data": "About 300B observations from Chronos datasets, GiftEvalPretrain and synthetic series (10% of sampled sequences)",
       "training_amount": true,
       "highlight": "Presented as the first model to forecast, fill in missing values, detect anomalies and classify without tuning for any of these tasks, by training with several kinds of masking.",
       "on_leaderboard": false
@@ -2280,7 +2280,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "24 layers, patch size 16, attention across series only in last layer",
       "training_mix": "Real and synthetic",
       "training_points": 2011770000000,
-      "training_data": "About 2T observations: 24.5B real, the rest synthetic or augmented (CKD-GP and other generators)",
+      "training_data": "About 2T observations, 24.5B of them real, the rest synthetic or augmented (CKD-GP and other generators)",
       "training_amount": true,
       "highlight": "The authors present a generator (CKD-GP) that makes Gaussian-process training series quickly at large scale, attention across series only in the last layer, and a softmax adapted to long contexts.",
       "on_leaderboard": false
@@ -2342,7 +2342,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Causal, point-wise input without patching, multi-quantile head, six layers",
       "training_mix": "Real and synthetic",
       "training_points": 173401568755,
-      "training_data": "173.4B observations: about 109B real (Chronos corpus, GIFT-Eval-Pretrain), 64.4B synthetic (CauKer)",
+      "training_data": "173.4B observations, about 109B real (Chronos corpus, GIFT-Eval-Pretrain) and 64.4B synthetic (CauKer)",
       "training_amount": true,
       "highlight": "The authors present pretraining that predicts how the model's internal representations evolve, instead of only future values, to obtain more structured and coherent representations.",
       "on_leaderboard": false
@@ -2444,7 +2444,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Temporal transformer blocks interleaved with graph message passing, patch size 32",
       "training_mix": "Real and synthetic",
       "training_points": 103000000000,
-      "training_data": "103B time points in 12.8M samples with causal graphs: synthetic generators, GIFT-Eval-Pretrain and TSMixup",
+      "training_data": "103B time points in 12.8M samples with causal graphs, from synthetic generators, GIFT-Eval-Pretrain and TSMixup",
       "training_amount": true,
       "highlight": "The author presents a model that accepts a causal graph with delays between variables as input at inference, and answers what-if questions about interventions without fine-tuning.",
       "on_leaderboard": false
@@ -2464,9 +2464,9 @@ window.FEATURES_DATA = {
       "architecture_detail": "Reads series as table rows; up to 9,984 past steps; 19 quantiles",
       "training_mix": "Only synthetic",
       "training_points": null,
-      "training_data": "Synthetic only: about 3.6M generated tables",
+      "training_data": "Only synthetic, about 3.6M generated tables",
       "training_amount": true,
-      "highlight": "Its model card presents one design for time series and tables: a series is a table whose rows are time steps. It was trained only on synthetic data and does not read column names.",
+      "highlight": "Its model card presents one design for time series and tables, in which a series is a table whose rows are time steps. It was trained only on synthetic data and does not read column names.",
       "on_leaderboard": false
     },
     {
@@ -2484,7 +2484,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Linear RNN (GatedDeltaProduct), 10 layers with state-weaving; no patching; quantile output",
       "training_mix": "Only synthetic",
       "training_points": null,
-      "training_data": "Synthetic only: about 10M generated series of up to 2,048 steps",
+      "training_data": "Only synthetic, about 10M generated series of up to 2,048 steps",
       "training_amount": true,
       "highlight": "The authors present a linear RNN trained only on synthetic data. It passes the state between layers (state-weaving) to use the whole sequence, and trains in parallel without patches or windows.",
       "on_leaderboard": false
@@ -2524,7 +2524,7 @@ window.FEATURES_DATA = {
       "training_points": 13300000000,
       "training_data": "13.3B points of public and synthetic series; split not stated",
       "training_amount": true,
-      "highlight": "Its model card presents the sampling rate as part of the model: a layer with no learned weights (RateIN) picks, at inference, the rates at which to read the past of the series.",
+      "highlight": "Its model card presents the sampling rate as part of the model. A layer with no learned weights (RateIN) picks, at inference, the rates at which to read the past of the series.",
       "on_leaderboard": false
     },
     {
@@ -2542,7 +2542,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Six S4D blocks; one token per step; cross-attention in quantile head",
       "training_mix": "Real and synthetic",
       "training_points": 15850000000,
-      "training_data": "15.85B observations: LOTSA subsets, four Chronos datasets and synthetic series",
+      "training_data": "15.85B observations from LOTSA subsets, four Chronos datasets and synthetic series",
       "training_amount": true,
       "highlight": "Its model card says the sampling interval can be set at inference, so the same weights run a series at any rate, and that it forecasts any horizon in one pass.",
       "on_leaderboard": false
@@ -2675,7 +2675,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Dilated CNN encoder, patches of 5, adaptive bottlenecks, two decoders",
       "training_mix": null,
       "training_points": 400000000,
-      "training_data": "About 400M time points: Monash series, also with injected anomalies, and 12 anomaly detection datasets",
+      "training_data": "About 400M time points from Monash series, also with injected anomalies, and 12 anomaly detection datasets",
       "training_amount": true,
       "highlight": "The authors say it detects anomalies in new datasets without training on them, choosing a bottleneck size for each series and learning from normal and abnormal data with two decoders.",
       "on_leaderboard": false
@@ -2756,7 +2756,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Mixture of 32 experts (2 active), patches of 16, attention across variates",
       "training_mix": "Only real",
       "training_points": 27646462733,
-      "training_data": "LOTSA: 27.6B observations from nine domains",
+      "training_data": "LOTSA, 27.6B observations from nine domains",
       "training_amount": true,
       "highlight": "The authors say a mixture of experts lets the model specialize token by token from the data, instead of using separate layers for each data frequency.",
       "on_leaderboard": false
@@ -2898,7 +2898,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "50 layers, patches of 32, fine and coarse contexts read together",
       "training_mix": "Real and synthetic",
       "training_points": 300000000000,
-      "training_data": "Over 300B data points: half system monitoring, a third GIFT-Eval and Chronos data, 15% synthetic",
+      "training_data": "Over 300B data points, half system monitoring, a third GIFT-Eval and Chronos data, 15% synthetic",
       "training_amount": true,
       "highlight": "The authors let the model read recent data at full resolution together with a longer history at a coarser one, to make efficient use of long contexts.",
       "on_leaderboard": false
@@ -3034,7 +3034,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Dilated convolutions in a learned time-frequency domain, encoder-only, complementary masks",
       "training_mix": "Only real",
       "training_points": 408000000,
-      "training_data": "About 408M time points: a subset of the Monash repository, with injected anomalies",
+      "training_data": "About 408M time points from a subset of the Monash repository, with injected anomalies",
       "training_amount": true,
       "highlight": "The authors rotate each series into a learned mix of time and frequency, chosen from the data, where they say normal and abnormal signals are easier to separate.",
       "on_leaderboard": false
@@ -3094,7 +3094,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Text and image encoders (Qwen-0.5B, ViT), patches of 48, mixture of experts",
       "training_mix": "Only real",
       "training_points": 1000000000,
-      "training_data": "MM-TS: about 1B time points from six domains, with plots, generated descriptions and news",
+      "training_data": "MM-TS, about 1B time points from six domains, with plots, generated descriptions and news",
       "training_amount": true,
       "highlight": "The authors match text with slow trends in a series and images with its fast changes, and use both time and frequency information to choose which part of the model handles each token.",
       "on_leaderboard": false
@@ -3156,7 +3156,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "6 layers, patches of 16; separate symbol encoder used in pretraining",
       "training_mix": "Only synthetic",
       "training_points": 50000000000,
-      "training_data": "50B synthetic time points: 40M series, each paired with the formula that generated it",
+      "training_data": "50B synthetic time points in 40M series, each paired with the formula that generated it",
       "training_amount": true,
       "highlight": "The authors generate each training series from a random mathematical formula and teach the model to match series and formula, as an answer to scarce and unbalanced real data.",
       "on_leaderboard": false
@@ -3278,7 +3278,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Mixture of 8 experts, 2 active; 12 layers, patches of 8",
       "training_mix": "Real and synthetic",
       "training_points": 98000000000,
-      "training_data": "About 98B time points: Time-300B, filtered and balanced (with synthetic data), plus UTSD sensor data",
+      "training_data": "About 98B time points from Time-300B, filtered and balanced (with synthetic data), plus UTSD sensor data",
       "training_amount": true,
       "highlight": "The authors process value tokens and wavelet tokens in two parallel paths that share the choice of experts; they present the results as preliminary.",
       "on_leaderboard": false
@@ -3298,7 +3298,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "Mixture of experts, adaptive patch sizes, all future segments in parallel",
       "training_mix": "Only real",
       "training_points": 321000000000,
-      "training_data": "BLAST: 321B observations, mostly climate and weather data, plus energy and over 300 public datasets",
+      "training_data": "BLAST, 321B observations, mostly climate and weather data, plus energy and over 300 public datasets",
       "training_amount": true,
       "highlight": "The authors say it avoids the errors that build up when a model forecasts step by step, and uses several experts per segment so that different possible futures are not averaged into one.",
       "on_leaderboard": false
@@ -3338,7 +3338,7 @@ window.FEATURES_DATA = {
       "architecture_detail": "12 layers, as BERT Base; patches of 4 to 36",
       "training_mix": "Only real",
       "training_points": 260000000000,
-      "training_data": "260B time points: mainly LOTSA, plus the UEA archive",
+      "training_data": "260B time points, mainly from LOTSA, plus the UEA archive",
       "training_amount": true,
       "highlight": "The authors treat a multivariate series like a document whose sentences are its variables, and train the model as BERT is trained, adding a task that spots a replaced variable.",
       "on_leaderboard": false
@@ -3585,7 +3585,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": "1M series slices from Monash and TFB, then 100,000 instruction samples, some of them synthetic",
       "training_amount": true,
-      "highlight": "The authors treat time series as a foreign language: values become words of a language model, which then reads and writes both text and series.",
+      "highlight": "The authors treat time series as a foreign language. Values become words of a language model, which then reads and writes both text and series.",
       "on_leaderboard": false
     },
     {
@@ -3605,7 +3605,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": "Adds synthetic series made with the CauKer method to the training data, amount not stated",
       "training_amount": false,
-      "highlight": "Its model card lists the changes from version 1.0: synthetic training data, a context twice as long (4,096 steps), a gated state space layer and about twice the parameters.",
+      "highlight": "Its model card lists the changes from version 1.0, which are synthetic training data, a context twice as long (4,096 steps), a gated state space layer and about twice the parameters.",
       "on_leaderboard": true
     },
     {
@@ -3739,7 +3739,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": null,
       "training_amount": false,
-      "highlight": "The authors say that the forecast responds to the text: changing the story, for example a cut in oil production, changes the predicted values.",
+      "highlight": "The authors say that the forecast responds to the text. Changing the story, for example a cut in oil production, changes the predicted values.",
       "on_leaderboard": false
     },
     {
@@ -3757,7 +3757,7 @@ window.FEATURES_DATA = {
       "training_points": null,
       "training_data": "573,653 samples of real and synthetic series with text and written reasoning, from 12 domains",
       "training_amount": true,
-      "highlight": "The authors pass information both ways: the language model reads the series through the forecasting model, and its reasoning then guides the forecast.",
+      "highlight": "The authors pass information both ways. The language model reads the series through the forecasting model, and its reasoning then guides the forecast.",
       "on_leaderboard": false
     },
     {
