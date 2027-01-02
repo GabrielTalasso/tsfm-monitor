@@ -124,31 +124,65 @@
   // the button shows the box; a click or tap keeps it, and a second one, Escape or a
   // click elsewhere closes it. Closed boxes stay in the page, hidden, so that search
   // engines that run JavaScript also read them.
-  let details = null; // The open box: { holder, button, box, kept }
+  let details = null; // The open box: { holder, button, box, kept, onRight }
 
   function closeDetails() {
     if (!details) return;
     details.box.hidden = true;
-    details.button.setAttribute("aria-expanded", "false");
+    if (details.button.hasAttribute("aria-expanded")) details.button.setAttribute("aria-expanded", "false");
     details = null;
   }
 
   // The box is fixed to the window, because the table's scroll container would cut it.
-  // On the left of the button it leaves the rest of the column free; without room, below or above.
+  // On the left of the button it leaves the rest of the column free; a name has its box on
+  // the right of its cell, for the same reason. Without room, below or above.
   function placeDetails() {
-    const { button, box } = details;
-    const at = button.getBoundingClientRect();
+    const { holder, button, box, onRight } = details;
+    const at = (onRight ? holder : button).getBoundingClientRect();
     const { width, height } = box.getBoundingClientRect();
     const page = document.documentElement;
     const within = (value, max) => Math.max(0, Math.min(value, max));
-    let left = at.left - width;
+    let left = onRight ? at.right : at.left - width;
     let top = within(at.top - 8, page.clientHeight - height);
-    if (left < 0) {
+    if (onRight ? left + width > page.clientWidth : left < 0) {
       left = within(at.left, page.clientWidth - width);
       top = at.bottom + height <= page.clientHeight || at.top < height ? at.bottom : at.top - height;
     }
     box.style.left = `${left}px`;
     box.style.top = `${top}px`;
+  }
+
+  function openDetails(next) {
+    closeDetails();
+    details = next;
+    details.box.hidden = false;
+    placeDetails();
+  }
+
+  function showOnHover(holder, show) {
+    // Touch screens also send these events, just before the click.
+    holder.addEventListener("pointerenter", (event) => {
+      if (event.pointerType === "mouse" && !details?.kept) show();
+    });
+    holder.addEventListener("pointerleave", (event) => {
+      if (event.pointerType === "mouse" && details?.holder === holder && !details.kept) closeDetails();
+    });
+  }
+
+  // The name of a model: a link to its official page. Pointing at its cell, or reaching the
+  // link with the keyboard, shows the same details as the timeline (maintainer request, 2027-01-02).
+  function nameCell(row) {
+    if (!row.url) return el("th", { scope: "row", class: "sticky" }, row.name);
+    const button = el("a", { href: row.url }, row.name);
+    const box = el("div", { class: "details-box", hidden: "" }, el("div", {}, ...modelDetails(row)));
+    const holder = el("th", { scope: "row", class: "sticky" }, button, box);
+    const show = () => openDetails({ holder, button, box, kept: false, onRight: true });
+    showOnHover(holder, show);
+    button.addEventListener("focus", () => {
+      // Not after a click or a tap, which opens the page.
+      if (button.matches(":focus-visible") && details?.holder !== holder) show();
+    });
+    return holder;
   }
 
   function withDetails(name, content, label) {
@@ -157,19 +191,10 @@
     const box = el("span", { class: "details-box", hidden: "" }, el("span", {}, ...content));
     const holder = el("span", { class: "details" }, button, box);
     const show = (kept) => {
-      closeDetails();
-      box.hidden = false;
+      openDetails({ holder, button, box, kept });
       button.setAttribute("aria-expanded", "true");
-      details = { holder, button, box, kept };
-      placeDetails();
     };
-    // Touch screens also send these events, just before the click.
-    holder.addEventListener("pointerenter", (event) => {
-      if (event.pointerType === "mouse" && !details?.kept) show(false);
-    });
-    holder.addEventListener("pointerleave", (event) => {
-      if (event.pointerType === "mouse" && details?.holder === holder && !details.kept) closeDetails();
-    });
+    showOnHover(holder, () => show(false));
     button.addEventListener("click", () => {
       if (details?.holder !== holder) show(true);
       else if (details.kept) closeDetails();
@@ -203,7 +228,7 @@
       return withDetails(t("Read more"), text, t("Read more about {name}", { name: row.name }));
     };
     return [
-      el("th", { scope: "row", class: "sticky" }, row.url ? el("a", { href: row.url }, row.name) : row.name),
+      nameCell(row),
       el("td", {}, row.organization ?? none()),
       el("td", {}, row.date === null ? none() : el("time", { datetime: row.date }, row.date)),
       el("td", {}, row.primaryTask ?? none()),

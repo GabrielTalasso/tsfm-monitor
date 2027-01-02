@@ -68,6 +68,10 @@ window.FEATURES_DATA = {
       "organization": "Guanqiao Chen",
       "url": "https://huggingface.co/chenguanqiao55/TydFlow-1.0",
       "date": "2026-12-27",
+      "purpose": "A family of pretrained models in four sizes, from 18.9M to 315.7M parameters, for probabilistic forecasting of one or several series.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -107,6 +111,10 @@ window.FEATURES_DATA = {
       "organization": "Yvann Vincent",
       "url": "https://huggingface.co/IUseAMouse/TimeSSM-2",
       "date": "2026-12-26",
+      "purpose": "A 9.6M-parameter zero-shot forecasting model that reads a series together with related series and covariates.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -143,6 +151,10 @@ window.FEATURES_DATA = {
       "organization": "gredio",
       "url": "https://huggingface.co/gredio/goia-ts-anomalies-nano-v0",
       "date": "2026-12-22",
+      "purpose": "A 1.2M-parameter model that finds anomalies in single series, trained on synthetic signals and real data.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Anomaly detection",
       "domain": "General",
       "parameters": [
@@ -179,6 +191,10 @@ window.FEATURES_DATA = {
       "organization": "Forecast Intelligence Labs",
       "url": "https://huggingface.co/forecast-intelligence-labs/IJON-0.0",
       "date": "2026-12-22",
+      "purpose": "A proprietary model that forecasts non-negative demand in retail and manufacturing, with a range of likely values.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "Demand and retail",
       "parameters": [],
@@ -211,6 +227,10 @@ window.FEATURES_DATA = {
       "organization": "Theylor Machado",
       "url": "https://huggingface.co/theylor999/Utopia-1.0-Base",
       "date": "2026-12-19",
+      "purpose": "A zero-shot forecasting model; its author says it was trained only on synthetic series.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -248,6 +268,10 @@ window.FEATURES_DATA = {
       "organization": "LITIS",
       "url": "https://huggingface.co/vilhess/PatchFM-2",
       "date": "2026-12-17",
+      "purpose": "The second version of PatchFM, a zero-shot forecasting model.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -284,6 +308,10 @@ window.FEATURES_DATA = {
       "organization": "Amazon",
       "url": "https://huggingface.co/amazon/chronos-3-synth-large",
       "date": "2026-12-18",
+      "purpose": "Versions of the five Chronos-3 sizes trained only on synthetic series, with no real-world data.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -324,6 +352,10 @@ window.FEATURES_DATA = {
       "organization": "NIO (per its model card)",
       "url": "https://huggingface.co/ytuing/NiTSFM",
       "date": "2026-12-18",
+      "purpose": "A forecasting model of about 300M parameters; its model card says NIO developed it and that weights are not yet available.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -360,6 +392,10 @@ window.FEATURES_DATA = {
       "organization": "Shandong University and others",
       "url": "https://huggingface.co/EINK/MiMS-Mix-128M",
       "date": "2026-12-18",
+      "purpose": "A 128M-parameter forecasting model, pretrained with a masking method its authors propose (MiMS).",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.30136"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -397,6 +433,10 @@ window.FEATURES_DATA = {
       "organization": "Microsoft",
       "url": "https://huggingface.co/MIRA-Mode/MIRA-1215",
       "date": "2026-12-15",
+      "purpose": "An update of MIRA, a model first built for medical data, that forecasts series sampled at regular or irregular times.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2506.07584"
+      },
       "primary_task": "Forecasting",
       "domain": "Health",
       "parameters": [
@@ -433,6 +473,10 @@ window.FEATURES_DATA = {
       "organization": "Tsinghua University, Huawei and Datadog",
       "url": "https://huggingface.co/yyyang0/VETime_tsb-ad",
       "date": "2026-12-13",
+      "purpose": "Checkpoints of VETime, an anomaly detector that reads a series both as values and as an image, published for the TSB-AD benchmark.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.16681"
+      },
       "primary_task": "Anomaly detection",
       "domain": "General",
       "parameters": [
@@ -469,6 +513,10 @@ window.FEATURES_DATA = {
       "organization": "EDF Lab",
       "url": "https://huggingface.co/taharnbl/TS-ICL",
       "date": "2026-12-08",
+      "purpose": "The second version of TS-ICL, a 39M-parameter model for forecasting, filling in missing values and classification.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.13610"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -508,6 +556,10 @@ window.FEATURES_DATA = {
       "organization": "Forgis",
       "url": "https://huggingface.co/Forgis/saturn-20m",
       "date": "2026-12-04",
+      "purpose": "Three small models (1M to 20M parameters) that turn a recording of a physical system, such as machine sensors, into a representation used for classification, anomaly detection and event prediction.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.23735"
+      },
       "primary_task": "Representation learning",
       "domain": "Industry and physical systems",
       "parameters": [
@@ -546,6 +598,10 @@ window.FEATURES_DATA = {
       "organization": "LITIS, INSA Rouen Normandie",
       "url": "https://huggingface.co/vilhess/patch-anomaly-detector",
       "date": "2026-11-24",
+      "purpose": "An 8M-parameter model, pretrained only on synthetic series, that gives the probability that each point of a series is anomalous.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Anomaly detection",
       "domain": "General",
       "parameters": [
@@ -583,6 +639,10 @@ window.FEATURES_DATA = {
       "organization": "Tsinghua University and Huawei",
       "url": "https://huggingface.co/thu-sail-lab/Anlu",
       "date": "2026-11-19",
+      "purpose": "An anomaly detector that judges a series against a normal stretch of it given as a reference, without retraining.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.06180"
+      },
       "primary_task": "Anomaly detection",
       "domain": "General",
       "parameters": [
@@ -619,6 +679,10 @@ window.FEATURES_DATA = {
       "organization": "Amazon",
       "url": "https://huggingface.co/amazon/chronos-3-large",
       "date": "2026-11-27",
+      "purpose": "A family of pretrained forecasting models in five sizes for univariate, multivariate and covariate-informed forecasting, with optional steering by text.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -659,6 +723,10 @@ window.FEATURES_DATA = {
       "organization": "YHat Labs",
       "url": "https://huggingface.co/yhatlabs/ChakraTS",
       "date": "2026-10-02",
+      "purpose": "A probabilistic forecasting model served through an API; no weights are published.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [],
@@ -693,6 +761,10 @@ window.FEATURES_DATA = {
       "organization": "YHat Labs",
       "url": "https://huggingface.co/yhatlabs/ChakraTS-OS-10M",
       "date": "2026-11-20",
+      "purpose": "An open-weight forecasting model with 10.6M parameters that supports covariates and multivariate series.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -729,6 +801,10 @@ window.FEATURES_DATA = {
       "organization": "H2O.ai",
       "url": "https://huggingface.co/h2oai/timeh2o-v1",
       "date": "2026-10-11",
+      "purpose": "A pretrained foundation model for time series forecasting.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.13597"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -767,6 +843,10 @@ window.FEATURES_DATA = {
       "organization": "Continuous Intelligence",
       "url": "https://huggingface.co/ContinuousIntelligence/ci-proto",
       "date": "2026-11-11",
+      "purpose": "A forecasting model for univariate and multivariate series; its authors report a context window of more than 2 million time steps.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.16934"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -804,6 +884,10 @@ window.FEATURES_DATA = {
       "organization": "Zitra",
       "url": "https://huggingface.co/tomcupr/Zitra-Titan-3.5",
       "date": "2026-11-28",
+      "purpose": "Zero-shot forecasting models (Titan and Core) that predict future values and a range of likely outcomes.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -842,6 +926,10 @@ window.FEATURES_DATA = {
       "organization": "Mistral AI",
       "url": "https://huggingface.co/mistralai/Timestral-209M",
       "date": "2026-10-14",
+      "purpose": "A family of models in four sizes for zero-shot univariate and multivariate forecasting, with covariates and probabilistic output.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.37585"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -881,6 +969,10 @@ window.FEATURES_DATA = {
       "organization": "Abel AI Lab",
       "url": "https://huggingface.co/abel-lab/simons-297m",
       "date": "2026-10-29",
+      "purpose": "A family of models for probabilistic forecasting of univariate and multivariate series with known-future covariates.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -921,6 +1013,10 @@ window.FEATURES_DATA = {
       "organization": "ECNU & Huawei",
       "url": "https://huggingface.co/DecisionIntelligence/QiYao-M",
       "date": "2026-09-28",
+      "purpose": "A multimodal forecasting model that handles information that evolves with the series and external information in separate ways.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.34842"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -957,6 +1053,10 @@ window.FEATURES_DATA = {
       "organization": "Datadog",
       "url": "https://huggingface.co/Datadog/Toto-2.0-2.5B",
       "date": "2026-04-14",
+      "purpose": "A family of forecasting models in five sizes, from 4M to 2.5B parameters, built to study how accuracy changes with size.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.20119"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -997,6 +1097,10 @@ window.FEATURES_DATA = {
       "organization": "Walmart Labs",
       "url": "https://huggingface.co/anishsaha/iamtime-base-forecast",
       "date": "2026-09-25",
+      "purpose": "A model for time series tasks that are described by an instruction and examples given with the input.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2603.22586"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -1034,6 +1138,10 @@ window.FEATURES_DATA = {
       "organization": "The Forecasting Company",
       "url": "https://huggingface.co/theforecastingcompany/t0-alpha",
       "date": "2026-06-09",
+      "purpose": "First release of t0, a forecasting foundation model designed to use context alongside the series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.24559"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1070,6 +1178,10 @@ window.FEATURES_DATA = {
       "organization": "The Forecasting Company",
       "url": "https://huggingface.co/theforecastingcompany/t0-beta",
       "date": "2026-09-16",
+      "purpose": "Second release of t0, a forecasting foundation model designed to use context alongside the series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.24559"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1104,6 +1216,10 @@ window.FEATURES_DATA = {
       "organization": "The Forecasting Company",
       "url": "https://huggingface.co/theforecastingcompany/t0-gamma",
       "date": "2026-10-12",
+      "purpose": "Third release of t0, a forecasting foundation model designed to use context alongside the series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.24559"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1138,6 +1254,10 @@ window.FEATURES_DATA = {
       "organization": "Amazon",
       "url": "https://huggingface.co/amazon/chronos-2",
       "date": "2025-10-30",
+      "purpose": "Extends Chronos from single series to multivariate series and covariates.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.15821"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1174,6 +1294,10 @@ window.FEATURES_DATA = {
       "organization": "Huawei Noah's Ark Lab",
       "url": "https://huggingface.co/paris-noah/Tabby",
       "date": "2026-09-10",
+      "purpose": "An open pretraining recipe for forecasting models; Tabby adds a trained prompt to the frozen Tabby-Pretrain model.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.13956"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1212,6 +1336,10 @@ window.FEATURES_DATA = {
       "organization": "NX-AI",
       "url": "https://huggingface.co/NX-AI/TiRex",
       "date": "2025-05-26",
+      "purpose": "A zero-shot forecasting model for short and long horizons, built on in-context learning.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2505.23719"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1248,6 +1376,10 @@ window.FEATURES_DATA = {
       "organization": "NX-AI",
       "url": "https://huggingface.co/NX-AI/TiRex-1.1-gifteval",
       "date": "2025-10-06",
+      "purpose": "A TiRex 1.1 checkpoint whose pretraining data was cleaned of overlaps with the GIFT-Eval test set.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2505.23719"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1284,6 +1416,10 @@ window.FEATURES_DATA = {
       "organization": "NX-AI",
       "url": "https://huggingface.co/NX-AI/TiRex-2",
       "date": "2026-06-16",
+      "purpose": "Extends TiRex to multivariate series and streaming data.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.01204"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1321,6 +1457,10 @@ window.FEATURES_DATA = {
       "organization": "Google Research",
       "url": "https://huggingface.co/google/timesfm-3.0-pytorch",
       "date": "2026-08-24",
+      "purpose": "The third version of Google Research's pretrained forecasting model, released under a non-commercial license.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1357,6 +1497,10 @@ window.FEATURES_DATA = {
       "organization": "Google Research",
       "url": "https://huggingface.co/google/timesfm-2.5-200m-pytorch",
       "date": "2025-09-02",
+      "purpose": "A 200M-parameter version of Google Research's pretrained forecasting model.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1394,6 +1538,10 @@ window.FEATURES_DATA = {
       "organization": "Google Research",
       "url": "https://huggingface.co/google/timesfm-2.0-500m-pytorch",
       "date": "2024-12-24",
+      "purpose": "A 500M-parameter version of Google Research's pretrained forecasting model.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1431,6 +1579,10 @@ window.FEATURES_DATA = {
       "organization": "Google Research",
       "url": "https://huggingface.co/google/timesfm-1.0-200m",
       "date": "2024-05-03",
+      "purpose": "A decoder-only pretrained model for time series forecasting.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2310.10688"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1467,6 +1619,10 @@ window.FEATURES_DATA = {
       "organization": "Tafsut-FM",
       "url": "https://huggingface.co/Tafsut-FM/Tafsut-Synth",
       "date": "2026-11-29",
+      "purpose": "A forecasting model from the Tafsut project, which studies synthetic data, universality and transfer in forecasting.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.38847"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1503,6 +1659,10 @@ window.FEATURES_DATA = {
       "organization": "IBM Research",
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-flowstate-r1",
       "date": "2025-09-10",
+      "purpose": "A forecasting model that adapts to any sampling rate, combining a state space model encoder with a functional basis decoder.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2508.05287"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1539,6 +1699,10 @@ window.FEATURES_DATA = {
       "organization": "Guangdong University of Technology, Huawei Noah's Ark Lab and others",
       "url": "https://www.modelscope.cn/models/q935499957/HART-36M",
       "date": "2026-10-12",
+      "purpose": "A forecasting foundation model that combines attention layers with RWKV recurrent layers.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.12883"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1575,6 +1739,10 @@ window.FEATURES_DATA = {
       "organization": "Prior Labs",
       "url": "https://huggingface.co/Prior-Labs/tabpfn_3",
       "date": "2026-05-05",
+      "purpose": "A TabPFN-3 checkpoint fine-tuned for time series forecasting.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.13986"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1612,6 +1780,10 @@ window.FEATURES_DATA = {
       "organization": "Prior Labs",
       "url": "https://github.com/PriorLabs/tabpfn-time-series",
       "date": "2025-01-05",
+      "purpose": "Applies the tabular foundation model TabPFN-v2 to forecasting through lightweight feature engineering.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2501.02945"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1649,6 +1821,10 @@ window.FEATURES_DATA = {
       "organization": "IBM Research",
       "url": "https://huggingface.co/ibm-research/patchtst-fm-r1",
       "date": "2026-02-02",
+      "purpose": "A forecasting foundation model built on a generic patch-based transformer, studied as a strong baseline.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.06909"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1687,6 +1863,10 @@ window.FEATURES_DATA = {
       "organization": "ShanghaiTech University",
       "url": "https://huggingface.co/mldi-lab/kairos_50m",
       "date": "2025-09-30",
+      "purpose": "A family of small forecasting models (10M to 50M parameters) designed to adapt to series with different characteristics.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2509.25826"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1725,6 +1905,10 @@ window.FEATURES_DATA = {
       "organization": "Tsinghua University / ByteDance",
       "url": "https://huggingface.co/bytedance-research/Timer-S1",
       "date": "2026-04-09",
+      "purpose": "A billion-scale forecasting model that scales through serial computation.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2603.04791"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1761,6 +1945,10 @@ window.FEATURES_DATA = {
       "organization": "Salesforce AI Research",
       "url": "https://huggingface.co/Salesforce/moirai-2.0-R-small",
       "date": "2025-08-06",
+      "purpose": "The second version of Salesforce's Moirai forecasting model; its authors report that a simpler design works better.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2511.11698"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1798,6 +1986,10 @@ window.FEATURES_DATA = {
       "organization": "Salesforce AI Research",
       "url": "https://huggingface.co/Salesforce/moirai-1.1-R-large",
       "date": "2024-06-14",
+      "purpose": "An update of Moirai-1.0-R, a universal forecasting transformer; its authors report better accuracy on yearly and quarterly data.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2402.02592"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1836,6 +2028,10 @@ window.FEATURES_DATA = {
       "organization": "Amazon",
       "url": "https://huggingface.co/amazon/chronos-bolt-base",
       "date": "2024-11-25",
+      "purpose": "Pretrained models for zero-shot forecasting based on the T5 encoder-decoder architecture.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2403.07815"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1875,6 +2071,10 @@ window.FEATURES_DATA = {
       "organization": "Tsinghua University",
       "url": "https://huggingface.co/thuml/sundial-base-128m",
       "date": "2025-05-13",
+      "purpose": "The 128M-parameter base model of Sundial, a family of pretrained forecasting models.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2502.00816"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1911,6 +2111,10 @@ window.FEATURES_DATA = {
       "organization": "Princeton University, Squirrel Ai Learning, Griffith University and Xiaohongshu",
       "url": "https://huggingface.co/Maple728/TimeMoE-200M",
       "date": "2024-09-21",
+      "purpose": "Forecasting models with a mixture-of-experts design, which runs only part of the model for each input.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2409.16040"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1948,6 +2152,10 @@ window.FEATURES_DATA = {
       "organization": "IBM Research",
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-ttm-r1",
       "date": "2024-04-05",
+      "purpose": "Small pretrained models (Tiny Time Mixers) for zero-shot and few-shot forecasting of multivariate series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2401.03955"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -1985,6 +2193,10 @@ window.FEATURES_DATA = {
       "organization": "IBM Research",
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2",
       "date": "2024-10-08",
+      "purpose": "Second release of Tiny Time Mixers, small pretrained models for zero-shot and few-shot forecasting.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2401.03955"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -2022,6 +2234,10 @@ window.FEATURES_DATA = {
       "organization": "Datadog",
       "url": "https://huggingface.co/Datadog/Toto-Open-Base-1.0",
       "date": "2025-04-30",
+      "purpose": "A forecasting model built for observability data, such as metrics from computer systems.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2505.14766"
+      },
       "primary_task": "Forecasting",
       "domain": "IT monitoring",
       "parameters": [
@@ -2058,6 +2274,10 @@ window.FEATURES_DATA = {
       "organization": "FlowVortex (Xidian University)",
       "url": "https://huggingface.co/FlowVortex/LiteSpecFormer-1.0-36M",
       "date": "2026-03-22",
+      "purpose": "A small model for zero-shot prediction of wireless spectrum use.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "Telecommunications",
       "parameters": [
@@ -2094,6 +2314,10 @@ window.FEATURES_DATA = {
       "organization": "ztxtech",
       "url": "https://huggingface.co/ztxtech/fracast-0",
       "date": "2026-09-21",
+      "purpose": "An 85K-parameter forecasting model, small enough to load in a web page.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.32209"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -2130,6 +2354,10 @@ window.FEATURES_DATA = {
       "organization": "EDF Lab",
       "url": "https://huggingface.co/taharnbl/ts-icl",
       "date": "2026-06-14",
+      "purpose": "A time-indexed foundation model for time series that learns each task from examples given with the input (in-context learning).",
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.05878"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -2167,6 +2395,10 @@ window.FEATURES_DATA = {
       "organization": "C3 AI",
       "url": "https://huggingface.co/c3aiia3c/CHARM",
       "date": "2026-06-30",
+      "purpose": "A foundation model for multivariate time series from C3 AI, served through an API; it returns embeddings and zero-shot forecasts.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.31580"
+      },
       "primary_task": "Representation learning",
       "domain": "General",
       "parameters": [
@@ -2206,6 +2438,10 @@ window.FEATURES_DATA = {
       "organization": "Tsinghua University (SAIL)",
       "url": "https://huggingface.co/thu-sail-lab/Time-RCD",
       "date": "2025-10-18",
+      "purpose": "A model for zero-shot anomaly detection, pretrained on synthetic data.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2509.21190"
+      },
       "primary_task": "Anomaly detection",
       "domain": "General",
       "parameters": [
@@ -2242,6 +2478,10 @@ window.FEATURES_DATA = {
       "organization": "IBM Research",
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-tspulse-r1",
       "date": "2025-06-03",
+      "purpose": "Tiny pretrained models for fast time series analysis, including anomaly detection.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2505.13033"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -2280,6 +2520,10 @@ window.FEATURES_DATA = {
       "organization": "Auton Lab (Carnegie Mellon University)",
       "url": "https://huggingface.co/AutonLab/MOMENT-1-base",
       "date": "2024-10-10",
+      "purpose": "The small and base sizes of MOMENT, a family of open time series foundation models for several tasks.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2402.03885"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -2319,6 +2563,10 @@ window.FEATURES_DATA = {
       "organization": "Morgan Stanley & ServiceNow",
       "url": "https://huggingface.co/time-series-foundation-models/Lag-Llama",
       "date": "2024-02-07",
+      "purpose": "An early foundation model for probabilistic time series forecasting.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2310.08278"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -2356,6 +2604,10 @@ window.FEATURES_DATA = {
       "organization": "Amazon",
       "url": "https://huggingface.co/amazon/chronos-t5-base",
       "date": "2024-02-21",
+      "purpose": "The first Chronos models, which learn time series with a language model architecture (T5) for zero-shot probabilistic forecasting.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2403.07815"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -2396,6 +2648,10 @@ window.FEATURES_DATA = {
       "organization": "GDUT, Huawei Noah's Ark Lab and others",
       "url": "https://huggingface.co/JTF2000/ChorusTIC",
       "date": "2026-08-28",
+      "purpose": "A foundation model that classifies univariate and multivariate series from labeled examples given with the input, without training a classifier.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.24033"
+      },
       "primary_task": "Classification",
       "domain": "General",
       "parameters": [],
@@ -2430,6 +2686,10 @@ window.FEATURES_DATA = {
       "organization": "Huawei Noah's Ark Lab",
       "url": "https://huggingface.co/paris-noah/Mantis-8M",
       "date": "2024-10-04",
+      "purpose": "A lightweight foundation model for time series classification.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2502.15637"
+      },
       "primary_task": "Classification",
       "domain": "General",
       "parameters": [
@@ -2466,6 +2726,10 @@ window.FEATURES_DATA = {
       "organization": "Huawei Noah's Ark Lab",
       "url": "https://huggingface.co/paris-noah/MantisV2",
       "date": "2025-11-27",
+      "purpose": "The second version of Mantis; its authors use synthetic data and test-time strategies to improve classification without extra training.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.17868"
+      },
       "primary_task": "Classification",
       "domain": "General",
       "parameters": [
@@ -2502,6 +2766,10 @@ window.FEATURES_DATA = {
       "organization": "SCUT, A*STAR and Khalifa University",
       "url": "https://github.com/qianlima-lab/UniShape",
       "date": "2025-11-12",
+      "purpose": "A shape-aware foundation model for time series classification.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2601.06429"
+      },
       "primary_task": "Classification",
       "domain": "General",
       "parameters": [
@@ -2540,6 +2808,10 @@ window.FEATURES_DATA = {
       "organization": "Inria and ENS-PSL",
       "url": "https://huggingface.co/jingang/TabICL",
       "date": "2025-05-06",
+      "purpose": "A tabular foundation model that learns each task from labeled examples given with the input; TSC-FM applies it to time series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2502.05564"
+      },
       "primary_task": "Classification",
       "domain": "General",
       "parameters": [],
@@ -2572,6 +2844,10 @@ window.FEATURES_DATA = {
       "organization": "Inria and ENS-PSL",
       "url": "https://huggingface.co/jingang/TabICL",
       "date": "2026-02-12",
+      "purpose": "The second version of TabICL, a tabular foundation model that learns each task from labeled examples given with the input.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.11139"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [],
@@ -2608,6 +2884,10 @@ window.FEATURES_DATA = {
       "organization": "Microsoft Research and Peking University",
       "url": "https://github.com/microsoft/NuTime",
       "date": "2024-11-12",
+      "purpose": "A model pretrained with self-supervised learning on a large set of series, which embeds values at several numeric scales.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2310.07402"
+      },
       "primary_task": "Representation learning",
       "domain": "General",
       "parameters": [],
@@ -2642,6 +2922,10 @@ window.FEATURES_DATA = {
       "organization": "Gruzver Romario Phocco Cáceres",
       "url": "https://huggingface.co/Gruzver/Kabosu-0.6M",
       "date": "2026-12-17",
+      "purpose": "A tiny encoder (0.6M parameters) for recordings of physical systems with any number of sensors.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Representation learning",
       "domain": "Industry and physical systems",
       "parameters": [
@@ -2678,6 +2962,10 @@ window.FEATURES_DATA = {
       "organization": "Yvann Vincent",
       "url": "https://huggingface.co/IUseAMouse/TimeJEPA-EBM",
       "date": "2026-10-12",
+      "purpose": "A model that scores how plausible a candidate future is for a given context, rather than generating forecasts.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -2710,6 +2998,10 @@ window.FEATURES_DATA = {
       "organization": "NVIDIA",
       "url": "https://huggingface.co/nvidia/Kumo-Forecast",
       "date": "2026-04-07",
+      "purpose": "A forecasting model that combines MOMENT encoders and a trained forecasting head with retrieval of similar patterns from past data.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -2746,6 +3038,10 @@ window.FEATURES_DATA = {
       "organization": "TopoVoid (per its TSB-AD submission)",
       "url": "https://github.com/thedatumorg/TSB-AD/commit/627337fdf9ab8471c5521dd741ba009ab2088926",
       "date": "2026-12-10",
+      "purpose": "An anomaly detector submitted to the TSB-AD benchmark as a pretrained model; it is released only as compiled files with encrypted weights, and no paper was found.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Anomaly detection",
       "domain": "Industry and physical systems",
       "parameters": [
@@ -2780,6 +3076,10 @@ window.FEATURES_DATA = {
       "organization": "California Institute of Technology",
       "url": "https://github.com/SaberaTalukder/TOTEM",
       "date": "2024-02-27",
+      "purpose": "A generalist model that turns time series from many domains into discrete tokens learned by self-supervision, then uses these fixed tokens for several tasks.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2402.16412"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -2815,6 +3115,10 @@ window.FEATURES_DATA = {
       "organization": "Amazon",
       "url": "https://huggingface.co/autogluon/chronos-2-synth",
       "date": "2025-11-24",
+      "purpose": "A version of Chronos-2 trained only on synthetic series, for zero-shot univariate, multivariate and covariate-informed forecasting.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.15821"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -2851,6 +3155,10 @@ window.FEATURES_DATA = {
       "organization": "Auton Lab (Carnegie Mellon University)",
       "url": "https://huggingface.co/AutonLab/MOMENT-1-large",
       "date": "2024-05-09",
+      "purpose": "The large size of MOMENT, and the first one published, a family of open time series foundation models for several tasks.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2402.03885"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -2889,6 +3197,10 @@ window.FEATURES_DATA = {
       "organization": "Emilio Cantu",
       "url": "https://huggingface.co/emiliocantuc/recursive-moirai-2",
       "date": "2026-08-03",
+      "purpose": "A small univariate forecasting model inspired by Moirai 2 and built to improve probabilistic forecasts over long horizons.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -2925,6 +3237,10 @@ window.FEATURES_DATA = {
       "organization": "Salesforce AI Research",
       "url": "https://huggingface.co/Salesforce/moirai-1.0-R-large",
       "date": "2024-02-11",
+      "purpose": "A universal forecasting transformer for zero-shot forecasts of series with any frequency and any number of variables.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2402.02592"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -2963,6 +3279,10 @@ window.FEATURES_DATA = {
       "organization": "Flashmind UAE",
       "url": "https://www.flashmind.com/en/models/pdm",
       "date": "2026-11-01",
+      "purpose": "Three sizes of a zero-shot forecasting model served through an API, for single or related series with covariates.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3001,6 +3321,10 @@ window.FEATURES_DATA = {
       "organization": "IBM Research / Rensselaer Polytechnic Institute",
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r1",
       "date": "2026-03-11",
+      "purpose": "The Apache-2.0 version of PatchTST-FM r1, for zero-shot probabilistic forecasting.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.06909"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3039,6 +3363,10 @@ window.FEATURES_DATA = {
       "organization": "IBM Research / Rensselaer Polytechnic Institute",
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r2",
       "date": "2026-08-07",
+      "purpose": "The second release of PatchTST-FM, for zero-shot probabilistic forecasting.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3075,6 +3403,10 @@ window.FEATURES_DATA = {
       "organization": "Caltech / AWS",
       "url": "https://huggingface.co/autogluon/pathfm-300m",
       "date": "2026-10-12",
+      "purpose": "Generates sample paths of the future of multivariate series, for probabilistic forecasting.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.22358"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3113,6 +3445,10 @@ window.FEATURES_DATA = {
       "organization": "IBM Research",
       "url": "https://huggingface.co/ibm-research/ttm-r3",
       "date": "2026-02-09",
+      "purpose": "Third release of Tiny Time Mixers, small pretrained models for fast forecasting of multivariate series.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [],
@@ -3148,6 +3484,10 @@ window.FEATURES_DATA = {
       "organization": "Tafsut-FM",
       "url": "https://huggingface.co/Tafsut-FM/Tafsut-univariate-base",
       "date": "2026-08-12",
+      "purpose": "An earlier Tafsut model, for zero-shot probabilistic forecasting of single series.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3184,6 +3524,10 @@ window.FEATURES_DATA = {
       "organization": "Tafsut-FM",
       "url": "https://huggingface.co/Tafsut-FM/Tafsut-FEV",
       "date": "2026-11-29",
+      "purpose": "The Tafsut forecasting model adapted with real data selected for zero-shot evaluation on fev-bench.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.38847"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3220,6 +3564,10 @@ window.FEATURES_DATA = {
       "organization": "Tafsut-FM",
       "url": "https://huggingface.co/Tafsut-FM/Tafsut-GIFT",
       "date": "2026-11-29",
+      "purpose": "The Tafsut forecasting model adapted with real data selected for zero-shot evaluation on GIFT-Eval.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.38847"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3256,6 +3604,10 @@ window.FEATURES_DATA = {
       "organization": "NX-AI",
       "url": "https://huggingface.co/NX-AI/TiRex-2-fevbench",
       "date": "2026-06-25",
+      "purpose": "A TiRex-2 checkpoint for zero-shot evaluation on fev-bench.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.01204"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3292,6 +3644,10 @@ window.FEATURES_DATA = {
       "organization": "NX-AI",
       "url": "https://huggingface.co/NX-AI/TiRex-2-gifteval-pretrain",
       "date": "2026-06-24",
+      "purpose": "A TiRex-2 checkpoint for evaluation on GIFT-Eval, trained with the GIFT-Eval-Pretrain collection.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.01204"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3328,6 +3684,10 @@ window.FEATURES_DATA = {
       "organization": "NX-AI",
       "url": "https://huggingface.co/NX-AI/TiRex-2-gifteval-zs",
       "date": "2026-06-24",
+      "purpose": "A TiRex-2 checkpoint for zero-shot evaluation on GIFT-Eval.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.01204"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3364,6 +3724,10 @@ window.FEATURES_DATA = {
       "organization": "Zhejiang University",
       "url": "https://huggingface.co/Lefei/VisionTSpp",
       "date": "2025-08-04",
+      "purpose": "A forecasting model that turns series into images and completes them with a pretrained vision model, for multivariate and probabilistic forecasts.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2508.04379"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3401,6 +3765,10 @@ window.FEATURES_DATA = {
       "organization": "Zitra",
       "url": "https://huggingface.co/tomcupr/Zitra-Core-v3",
       "date": "2026-11-26",
+      "purpose": "A compact zero-shot forecasting model, distilled from Zitra-Titan-v3, for fast use on GPU or CPU.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3437,6 +3805,10 @@ window.FEATURES_DATA = {
       "organization": "360 Labs",
       "url": "https://www.360labs.ai/product/omni-1",
       "date": null,
+      "purpose": "A version of Chronos-2 fine-tuned by 360 Labs for forecasting business time series.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3473,6 +3845,10 @@ window.FEATURES_DATA = {
       "organization": "Alibaba",
       "url": "https://huggingface.co/qcw2333/YingLong_300m",
       "date": "2025-05-17",
+      "purpose": "A family of pretrained models in four sizes for zero-shot forecasting.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2506.11029"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3513,6 +3889,10 @@ window.FEATURES_DATA = {
       "organization": "Ant International",
       "url": "https://github.com/ant-intl/Falcon-TST",
       "date": "2026-08-13",
+      "purpose": "A model for zero-shot probabilistic forecasting of single series, served through an API; no weights are published.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.13262"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3549,6 +3929,10 @@ window.FEATURES_DATA = {
       "organization": "Ant International",
       "url": "https://github.com/ant-intl/Falcon-TST/tree/main/falconx",
       "date": "2026-05-26",
+      "purpose": "A model for zero-shot forecasting of multivariate series whose variables measure different things, served through an API.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.27286"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3585,6 +3969,10 @@ window.FEATURES_DATA = {
       "organization": "Ant",
       "url": "https://arxiv.org/abs/2510.21795",
       "date": "2025-10-20",
+      "purpose": "The largest model of the Xihe family, for zero-shot forecasting; the paper gives no link to weights.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.21795"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3621,6 +4009,10 @@ window.FEATURES_DATA = {
       "organization": "Axiomorph Research",
       "url": "https://huggingface.co/axiomorph-research/Axiomorph-Chronos2-99M-v1",
       "date": "2026-12-14",
+      "purpose": "A reduced version of Chronos-2, with under 100M parameters, for probabilistic forecasting.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3657,6 +4049,10 @@ window.FEATURES_DATA = {
       "organization": "Axiomorph Research",
       "url": "https://huggingface.co/axiomorph-research/Axiomorph-Chronos2-v1",
       "date": "2026-12-13",
+      "purpose": "A version of Chronos-2 with further training, for probabilistic forecasting.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3693,6 +4089,10 @@ window.FEATURES_DATA = {
       "organization": "Axiomorph Research",
       "url": "https://huggingface.co/axiomorph-research/Axiomorph-TimesFM2.5-v1",
       "date": "2026-12-14",
+      "purpose": "A version of TimesFM 2.5 with further training, for probabilistic forecasting.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3730,6 +4130,10 @@ window.FEATURES_DATA = {
       "organization": "Axiomorph Research",
       "url": "https://huggingface.co/axiomorph-research/Axiomorph-TiRex2-v1",
       "date": "2026-12-15",
+      "purpose": "A version of TiRex-2 with further training, for probabilistic forecasting.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3766,6 +4170,10 @@ window.FEATURES_DATA = {
       "organization": "Ben-Gurion University of the Negev",
       "url": "https://huggingface.co/SequentialLearning/SuperLinear",
       "date": "2025-04-23",
+      "purpose": "A small zero-shot forecasting model that combines linear forecasters specialized by frequency.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2509.15105"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3802,6 +4210,10 @@ window.FEATURES_DATA = {
       "organization": "Birla AI Labs",
       "url": "https://huggingface.co/birlaailabs/yug",
       "date": "2026-09-30",
+      "purpose": "A model for zero-shot probabilistic forecasting of single series, with optional covariates.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3838,6 +4250,10 @@ window.FEATURES_DATA = {
       "organization": "Corteri Intelligence",
       "url": "https://huggingface.co/CorteriIntelligence/TimeTron-v2-33M",
       "date": "2026-07-31",
+      "purpose": "A small model distilled from Chronos-2 for probabilistic forecasting of single series.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -3875,6 +4291,10 @@ window.FEATURES_DATA = {
       "organization": "GestaltCog Lab @ ICT",
       "url": "https://huggingface.co/GestaltCog/zeus",
       "date": "2026-07-13",
+      "purpose": "A model for forecasting, imputation, anomaly detection and classification without task-specific tuning.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.01918"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -3914,6 +4334,10 @@ window.FEATURES_DATA = {
       "organization": "Google Cloud AI Research",
       "url": "https://arxiv.org/abs/2605.08625v1",
       "date": "2026-05-09",
+      "purpose": "Chronos-2 trained together with a small language model that adds written reasoning to its forecasts.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.08625"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [],
@@ -3946,6 +4370,10 @@ window.FEATURES_DATA = {
       "organization": "Google Cloud AI Research",
       "url": "https://arxiv.org/abs/2605.08625v1",
       "date": "2026-05-09",
+      "purpose": "Timer-S1 trained together with a small language model that adds written reasoning to its forecasts.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.08625"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [],
@@ -3978,6 +4406,10 @@ window.FEATURES_DATA = {
       "organization": "Gredio",
       "url": "https://huggingface.co/gredio/goia-forecast-nano-v0",
       "date": "2026-07-25",
+      "purpose": "A 4.73M-parameter model for zero-shot probabilistic forecasting of single series.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4014,6 +4446,10 @@ window.FEATURES_DATA = {
       "organization": "Hitachi",
       "url": "https://huggingface.co/hitachi-nlp/citras-fm",
       "date": "2026-06-26",
+      "purpose": "A 7.2M-parameter model for zero-shot forecasting of one or several series, with optional covariates.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.10798"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4050,6 +4486,10 @@ window.FEATURES_DATA = {
       "organization": "JP Morgan Chase",
       "url": "https://arxiv.org/abs/2610.24321",
       "date": "2026-10-16",
+      "purpose": "A probabilistic forecasting model for one or several series with covariates, at different horizons and sampling rates.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.24321"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4086,6 +4526,10 @@ window.FEATURES_DATA = {
       "organization": "LG AI Research",
       "url": "https://github.com/LGAI-Research/EXAONE-Forecast",
       "date": "2026-08-07",
+      "purpose": "A general zero-shot forecasting model for univariate and multivariate series, with or without covariates.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4122,6 +4566,10 @@ window.FEATURES_DATA = {
       "organization": "LITIS",
       "url": "https://huggingface.co/vilhess/PatchFM-1",
       "date": "2025-09-28",
+      "purpose": "A zero-shot forecasting model for single series that predicts the next patch, as language models predict the next token.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4158,6 +4606,10 @@ window.FEATURES_DATA = {
       "organization": "MIT",
       "url": "https://huggingface.co/shinfxh/reverso",
       "date": "2026-02-19",
+      "purpose": "A family of small zero-shot forecasting models, with 200K to 2.6M parameters.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.17634"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4196,6 +4648,10 @@ window.FEATURES_DATA = {
       "organization": "Nankai University et al.",
       "url": "https://arxiv.org/abs/2602.14024",
       "date": "2026-05-01",
+      "purpose": "A forecasting model family pretrained to predict its own internal representations of the series as well as future values.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.14024"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4232,6 +4688,10 @@ window.FEATURES_DATA = {
       "organization": "Predict.ai (CelMind)",
       "url": "https://huggingface.co/CelMind/predict-ai-farda-1",
       "date": "2026-12-04",
+      "purpose": "Probabilistic forecasting models for univariate and multivariate series, with past and known future covariates.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4272,6 +4732,10 @@ window.FEATURES_DATA = {
       "organization": "RAWS Labs",
       "url": "https://huggingface.co/raws-labs/tinycast",
       "date": "2026-07-27",
+      "purpose": "A 146,505-parameter model for zero-shot probabilistic forecasting of single series, including on small embedded devices.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.15767"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4308,6 +4772,10 @@ window.FEATURES_DATA = {
       "organization": "Rensselaer Polytechnic Institute & IBM Research",
       "url": "https://arxiv.org/abs/2602.06909",
       "date": "2026-02-06",
+      "purpose": "A forecasting model that tests how far a standard transformer goes with a broader mix of training data.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.06909"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [],
@@ -4342,6 +4810,10 @@ window.FEATURES_DATA = {
       "organization": "Shandong University",
       "url": "https://huggingface.co/EINK/CleanTS-65M",
       "date": "2026-01-08",
+      "purpose": "A forecasting model meant as a baseline that shows the effect of careful cleaning of training data.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4376,6 +4848,10 @@ window.FEATURES_DATA = {
       "organization": "Software Competence Center Hagenberg",
       "url": "https://huggingface.co/software-competence-center-hagenberg/PCFM",
       "date": "2026-08-26",
+      "purpose": "A forecasting model for systems with many related variables, such as industrial plants, that can also simulate interventions.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "Industry and physical systems",
       "parameters": [
@@ -4413,6 +4889,10 @@ window.FEATURES_DATA = {
       "organization": "tabSutra",
       "url": "https://huggingface.co/tabsutra/tabSutra_39M_v1.0",
       "date": "2026-11-05",
+      "purpose": "A zero-shot forecasting model that reads a series as a table, with covariates and related series.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4450,6 +4930,10 @@ window.FEATURES_DATA = {
       "organization": "University of Freiburg",
       "url": "https://github.com/automl/TempoPFN",
       "date": "2025-11-06",
+      "purpose": "A zero-shot forecasting model for univariate series, pretrained only on synthetic data.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.25502"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4486,6 +4970,10 @@ window.FEATURES_DATA = {
       "organization": "vencortex",
       "url": "https://huggingface.co/vencortexio/DeOSAlphaTimeGPTPredictor-2025",
       "date": "2025-10-13",
+      "purpose": "A probabilistic forecasting model for multivariate series with optional covariates, trained on financial data and used through an API key.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "Finance",
       "parameters": [],
@@ -4518,6 +5006,10 @@ window.FEATURES_DATA = {
       "organization": "Yvann Vincent",
       "url": "https://huggingface.co/IUseAMouse/timessm-10m",
       "date": "2026-11-13",
+      "purpose": "A small zero-shot forecasting model for univariate series that outputs nine quantiles for any horizon.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4554,6 +5046,10 @@ window.FEATURES_DATA = {
       "organization": "Yvann Vincent",
       "url": "https://huggingface.co/IUseAMouse/timessm-2.5m",
       "date": "2026-10-11",
+      "purpose": "A 2.5M-parameter zero-shot forecasting model for univariate series, built on a state space model.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4590,6 +5086,10 @@ window.FEATURES_DATA = {
       "organization": "Nixtla",
       "url": "https://github.com/Nixtla/nixtla",
       "date": "2023-10-05",
+      "purpose": "A closed model, used through an API, for zero-shot forecasting and anomaly detection.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2310.03589"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [],
@@ -4622,6 +5122,10 @@ window.FEATURES_DATA = {
       "organization": "Nixtla",
       "url": "https://www.nixtla.io/blog/timegpt-2-announcement",
       "date": "2025-10-14",
+      "purpose": "A closed family of forecasting models for companies, announced as a private preview.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [],
@@ -4652,6 +5156,10 @@ window.FEATURES_DATA = {
       "organization": "Nixtla",
       "url": "https://www.nixtla.io/blog/timegpt-2-1-announcement",
       "date": "2025-12-10",
+      "purpose": "A closed model for univariate and multivariate forecasting, announced as a private preview.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [],
@@ -4684,6 +5192,10 @@ window.FEATURES_DATA = {
       "organization": "Abacus.AI and Caltech",
       "url": "https://github.com/abacusai/ForecastPFN",
       "date": "2023-10-27",
+      "purpose": "A zero-shot forecasting model for univariate series with short histories.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2311.01933"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [],
@@ -4718,6 +5230,10 @@ window.FEATURES_DATA = {
       "organization": "Siemens Technology and Tsinghua University",
       "url": "https://github.com/cfeng783/GTT",
       "date": "2024-02-12",
+      "purpose": "General Time Transformer, a model for zero-shot forecasting of multivariate series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2402.07570"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4756,6 +5272,10 @@ window.FEATURES_DATA = {
       "organization": "Harvard University, MIT Lincoln Laboratory and University of Virginia",
       "url": "https://github.com/mims-harvard/UniTS",
       "date": "2024-02-16",
+      "purpose": "One model for several time series tasks, adapted to new data with prompts or fine-tuning.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2403.00131"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -4796,6 +5316,10 @@ window.FEATURES_DATA = {
       "organization": "East China Normal University, Aalborg University and Huawei",
       "url": "https://arxiv.org/abs/2405.15273",
       "date": "2024-05-24",
+      "purpose": "A general anomaly detection model, pretrained on many domains, for use on new series without extra training.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2405.15273"
+      },
       "primary_task": "Anomaly detection",
       "domain": "General",
       "parameters": [],
@@ -4831,6 +5355,10 @@ window.FEATURES_DATA = {
       "organization": "East China Normal University, Aalborg University and Huawei",
       "url": "https://github.com/decisionintelligence/ROSE",
       "date": "2025-03-19",
+      "purpose": "A small general forecasting model for zero-shot use or fine-tuning with few examples.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2405.17478"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4867,6 +5395,10 @@ window.FEATURES_DATA = {
       "organization": "Tsinghua University",
       "url": "https://huggingface.co/thuml/timer-base-84m",
       "date": "2024-11-23",
+      "purpose": "A generative transformer for zero-shot point forecasting of univariate series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2402.02368"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4903,6 +5435,10 @@ window.FEATURES_DATA = {
       "organization": "University of Southern California and Google Cloud AI Research",
       "url": "https://huggingface.co/Melady/TEMPO",
       "date": "2024-06-23",
+      "purpose": "A forecasting model built on GPT-2, for zero-shot use on new series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2310.04948"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4939,6 +5475,10 @@ window.FEATURES_DATA = {
       "organization": "Salesforce AI Research",
       "url": "https://huggingface.co/Salesforce/moirai-moe-1.0-R-small",
       "date": "2024-11-01",
+      "purpose": "A version of Moirai with a mixture of experts, for zero-shot probabilistic forecasting.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2410.10469"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -4977,6 +5517,10 @@ window.FEATURES_DATA = {
       "organization": "University of Southern California",
       "url": "https://arxiv.org/abs/2409.02322",
       "date": "2024-09-03",
+      "purpose": "A diffusion model for forecasting, imputation, anomaly detection and data generation on multivariate series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2409.02322"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -5018,6 +5562,10 @@ window.FEATURES_DATA = {
       "organization": "University of Freiburg and ELLIS Institute Tübingen",
       "url": "https://github.com/automl/Mamba4Cast",
       "date": "2024-10-11",
+      "purpose": "A zero-shot forecasting model for univariate series, based on the Mamba state space architecture.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2410.09385"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5054,6 +5602,10 @@ window.FEATURES_DATA = {
       "organization": "East China Normal University and Huawei",
       "url": "https://github.com/decisionintelligence/LightGTS",
       "date": "2025-03-19",
+      "purpose": "A small general model for zero-shot forecasting on limited hardware.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2506.06005"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5091,6 +5643,10 @@ window.FEATURES_DATA = {
       "organization": "Central Institute of Mental Health and Heidelberg University",
       "url": "https://huggingface.co/DurstewitzLab/dynamix",
       "date": "2025-09-15",
+      "purpose": "A very small model for zero-shot reconstruction of dynamical systems and forecasting of general time series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2505.13192"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [],
@@ -5126,6 +5682,10 @@ window.FEATURES_DATA = {
       "organization": "Ant International",
       "url": "https://huggingface.co/ant-intl/Falcon-TST_Large",
       "date": "2025-10-11",
+      "purpose": "A large pretrained model, with about 2.5 billion parameters, for time series forecasting.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5162,6 +5722,10 @@ window.FEATURES_DATA = {
       "organization": "Beijing Institute of Technology, Singapore Management University, State Information Center and Tongji University",
       "url": "https://github.com/mala-lab/SEMPO",
       "date": "2025-10-04",
+      "purpose": "A small forecasting model for zero-shot and few-shot use.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.19710"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5198,6 +5762,10 @@ window.FEATURES_DATA = {
       "organization": "Cisco",
       "url": "https://huggingface.co/cisco-ai/cisco-time-series-model-1.0-preview",
       "date": "2025-11-19",
+      "purpose": "A zero-shot model for univariate series with long histories, with much of its training data from system monitoring.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2511.19841"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5236,6 +5804,10 @@ window.FEATURES_DATA = {
       "organization": "Cisco",
       "url": "https://huggingface.co/cisco-ai/cisco-time-series-model-1.0",
       "date": "2026-03-03",
+      "purpose": "A zero-shot forecasting model for univariate series that reads recent data and a longer, coarser history together.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2511.19841"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5274,6 +5846,10 @@ window.FEATURES_DATA = {
       "organization": "Cisco",
       "url": "https://huggingface.co/cisco-ai/cisco-time-series-model-1.5",
       "date": "2026-11-24",
+      "purpose": "A zero-shot forecasting model with emphasis on daily, weekly and other repeating patterns in machine data.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": null,
       "parameters": [
@@ -5311,6 +5887,10 @@ window.FEATURES_DATA = {
       "organization": "Visa Research",
       "url": "https://sites.google.com/view/tsicl",
       "date": "2025-11-24",
+      "purpose": "A model that classifies new series from a few labeled examples, without fine-tuning.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2511.19694"
+      },
       "primary_task": "Classification",
       "domain": "General",
       "parameters": [],
@@ -5343,6 +5923,10 @@ window.FEATURES_DATA = {
       "organization": "Guangdong University of Technology, Huawei Noah's Ark Lab and others",
       "url": "https://huggingface.co/Jwpqkh/TIC-FM",
       "date": "2026-02-06",
+      "purpose": "A model that classifies new series from labeled examples, without training a classifier for each dataset.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.00620"
+      },
       "primary_task": "Classification",
       "domain": "General",
       "parameters": [],
@@ -5377,6 +5961,10 @@ window.FEATURES_DATA = {
       "organization": "University of Freiburg, Prior Labs and others",
       "url": "https://huggingface.co/liamsbhoo/timee",
       "date": "2026-07-07",
+      "purpose": "A small model that classifies new series from labeled examples in one pass, without training on each dataset.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.07500"
+      },
       "primary_task": "Classification",
       "domain": "General",
       "parameters": [
@@ -5413,6 +6001,10 @@ window.FEATURES_DATA = {
       "organization": "East China Normal University",
       "url": "https://huggingface.co/DecisionIntelligence/Aurora",
       "date": "2026-01-27",
+      "purpose": "A model for zero-shot probabilistic forecasting that can also use text about the series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2509.22295"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5449,6 +6041,10 @@ window.FEATURES_DATA = {
       "organization": "Singapore Management University, Chinese Academy of Sciences and State Information Center",
       "url": "https://github.com/mala-lab/TimeRadar",
       "date": "2026-02-13",
+      "purpose": "A small model for anomaly detection in new series, with zero-shot or few-shot use.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.19068"
+      },
       "primary_task": "Anomaly detection",
       "domain": "General",
       "parameters": [
@@ -5486,6 +6082,10 @@ window.FEATURES_DATA = {
       "organization": "Tncrd (Hugging Face account)",
       "url": "https://huggingface.co/Tncrd/Hirondel-7M",
       "date": "2026-10-23",
+      "purpose": "A small zero-shot model for probabilistic forecasting of univariate series over any horizon.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5523,6 +6123,10 @@ window.FEATURES_DATA = {
       "organization": "Amazon",
       "url": "https://huggingface.co/autogluon/chronos-2-small",
       "date": "2025-12-03",
+      "purpose": "A smaller Chronos-2 for zero-shot probabilistic forecasting with related series and covariates.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.15821"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5559,6 +6163,10 @@ window.FEATURES_DATA = {
       "organization": "East China Normal University and Huawei",
       "url": "https://huggingface.co/DecisionIntelligence/HORAI",
       "date": "2026-12-01",
+      "purpose": "A model that reads a series together with images and text about it, for zero-shot forecasting and anomaly detection.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.05646"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -5595,6 +6203,10 @@ window.FEATURES_DATA = {
       "organization": "NVIDIA",
       "url": "https://huggingface.co/nvidia/Kumo-Anomaly",
       "date": "2026-04-21",
+      "purpose": "A diffusion model that finds anomalies in multivariate series by rebuilding hidden parts of them and measuring the error.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.12754"
+      },
       "primary_task": "Anomaly detection",
       "domain": "General",
       "parameters": [
@@ -5632,6 +6244,10 @@ window.FEATURES_DATA = {
       "organization": "East China Normal University",
       "url": "https://huggingface.co/DecisionIntelligence/FLAME/tree/FLAME_Large",
       "date": "2025-07-21",
+      "purpose": "A family of small forecasting models in three sizes, from 2M to 10M parameters, for point and probabilistic forecasts.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2512.14253"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5670,6 +6286,10 @@ window.FEATURES_DATA = {
       "organization": "Xidian University",
       "url": "https://huggingface.co/FlowVortex/SymTime",
       "date": "2025-03-26",
+      "purpose": "A small pretrained encoder that turns series into representations, to be fine-tuned for forecasting, classification, imputation and anomaly detection.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2502.15466"
+      },
       "primary_task": "Representation learning",
       "domain": "General",
       "parameters": [
@@ -5704,6 +6324,10 @@ window.FEATURES_DATA = {
       "organization": "Prior Labs",
       "url": "https://huggingface.co/Prior-Labs/tabpfn_3_5",
       "date": "2026-09-09",
+      "purpose": "A general tabular foundation model that Prior Labs' forecasting package applies to time series by turning each series into a table.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.17895"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -5743,6 +6367,10 @@ window.FEATURES_DATA = {
       "organization": "Zhejiang University",
       "url": "https://github.com/Keytoyze/VisionTS",
       "date": "2024-08-26",
+      "purpose": "A zero-shot forecasting model that draws a series as an image and lets a vision model, trained only on photographs, fill in the future.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2408.17253"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5780,6 +6408,10 @@ window.FEATURES_DATA = {
       "organization": "East China Normal University",
       "url": "https://arxiv.org/abs/2609.31038",
       "date": "2026-09-25",
+      "purpose": "A forecasting model with about one billion parameters, for single and related series, with covariates and probabilistic output.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.31038"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5816,6 +6448,10 @@ window.FEATURES_DATA = {
       "organization": "Beijing Institute of Technology and others",
       "url": "https://github.com/TSTS13/Olivia",
       "date": "2026-05-17",
+      "purpose": "A family of small forecasting models in three sizes, from 5.1M to 9.6M parameters, for zero-shot use or fine-tuning.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.17340"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5854,6 +6490,10 @@ window.FEATURES_DATA = {
       "organization": "Huawei Noah's Ark Lab and others",
       "url": "https://arxiv.org/abs/2609.13640",
       "date": "2026-09-12",
+      "purpose": "A forecasting model that applies the same transformer block many times, which keeps it at 38.8M parameters.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.13640"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5890,6 +6530,10 @@ window.FEATURES_DATA = {
       "organization": "Sun Yat-sen University, Xiaomi and National University of Singapore",
       "url": "https://arxiv.org/abs/2604.10544",
       "date": "2026-04-12",
+      "purpose": "A forecasting model with a mixture-of-experts design that reads a series both as values and as wavelets, which describe its frequencies over time.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2604.10544"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5926,6 +6570,10 @@ window.FEATURES_DATA = {
       "organization": "Chinese Academy of Sciences and Durham University",
       "url": "https://github.com/Day333/Kairos",
       "date": "2025-09-22",
+      "purpose": "A forecasting model that predicts all future segments at once instead of one after the other, for fast responses.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.02084"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5960,6 +6608,10 @@ window.FEATURES_DATA = {
       "organization": "Alibaba",
       "url": "https://arxiv.org/abs/2603.17439",
       "date": "2026-03-18",
+      "purpose": "A forecasting model for series with covariates that adapts to new data from examples given with the input, without retraining.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2603.17439"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -5996,6 +6648,10 @@ window.FEATURES_DATA = {
       "organization": "Tsinghua University",
       "url": "https://arxiv.org/abs/2502.21245",
       "date": "2025-02-28",
+      "purpose": "A pretrained encoder for understanding series, fine-tuned for classification, imputation, anomaly detection and short-term forecasting.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2502.21245"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -6033,6 +6689,10 @@ window.FEATURES_DATA = {
       "organization": "Tsinghua University",
       "url": "https://huggingface.co/NeoQuasar/Kronos-base",
       "date": "2025-06-30",
+      "purpose": "A family of models for financial candlestick data that forecasts prices and volatility and generates synthetic market series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2508.02739"
+      },
       "primary_task": "Forecasting",
       "domain": "Finance",
       "parameters": [
@@ -6073,6 +6733,10 @@ window.FEATURES_DATA = {
       "organization": "LG AI Research",
       "url": "https://huggingface.co/LG-AI-Research/EXAONE-Forecast-for-Finance-1.0",
       "date": "2026-09-03",
+      "purpose": "A zero-shot probabilistic forecasting model built for financial series, including series with missing values.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.04239"
+      },
       "primary_task": "Forecasting",
       "domain": "Finance",
       "parameters": [
@@ -6109,6 +6773,10 @@ window.FEATURES_DATA = {
       "organization": "LG AI Research",
       "url": "https://huggingface.co/LG-AI-Research/EXAONE-Forecast-for-Demand-1.0",
       "date": "2026-10-02",
+      "purpose": "A zero-shot probabilistic forecasting model built for demand series, such as retail sales and spare-part orders.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.30880"
+      },
       "primary_task": "Forecasting",
       "domain": "Demand and retail",
       "parameters": [
@@ -6145,6 +6813,10 @@ window.FEATURES_DATA = {
       "organization": "University of California, Los Angeles and Southeast University",
       "url": "https://huggingface.co/Lucifer744/KiT_model",
       "date": "2026-10-02",
+      "purpose": "A family of models that forecasts financial candlestick series, prices and trading volume, by generating possible future paths.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.34507"
+      },
       "primary_task": "Forecasting",
       "domain": "Finance",
       "parameters": [
@@ -6184,6 +6856,10 @@ window.FEATURES_DATA = {
       "organization": "Queen Mary University of London and Brandeis University",
       "url": "https://huggingface.co/shubhranshu/MacroCast",
       "date": "2026-06-25",
+      "purpose": "A small model for real-time forecasting of monthly macroeconomic indicators, with a version for each year of available data.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.28670"
+      },
       "primary_task": "Forecasting",
       "domain": "Economics",
       "parameters": [
@@ -6221,6 +6897,10 @@ window.FEATURES_DATA = {
       "organization": "North China Electric Power University and Tsinghua University",
       "url": "https://huggingface.co/NeoQuasar/WindFM",
       "date": "2025-09-05",
+      "purpose": "A small model for zero-shot probabilistic forecasting of wind power, using weather variables.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2509.06311"
+      },
       "primary_task": "Forecasting",
       "domain": "Energy",
       "parameters": [
@@ -6257,6 +6937,10 @@ window.FEATURES_DATA = {
       "organization": "Georgia Institute of Technology and Argonne National Laboratory",
       "url": "https://arxiv.org/abs/2609.01896",
       "date": "2026-09-01",
+      "purpose": "A model that forecasts power outages by county for the next seven days and generates possible scenarios.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.01896"
+      },
       "primary_task": "Forecasting",
       "domain": "Energy",
       "parameters": [
@@ -6293,6 +6977,10 @@ window.FEATURES_DATA = {
       "organization": "Zhejiang University, Shanghai Innovation Institute, Fudan University and others",
       "url": "https://huggingface.co/SII-fkchen/SOTER",
       "date": "2026-09-09",
+      "purpose": "Forecasts, classifies and fills in missing values in signals from wearable sensors, such as heart and sleep recordings.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.16804"
+      },
       "primary_task": "Several tasks",
       "domain": "Health",
       "parameters": [
@@ -6330,6 +7018,10 @@ window.FEATURES_DATA = {
       "organization": "Sorbonne Université, Inria, INSA-Lyon and others",
       "url": "https://github.com/Jeremstym/TSPFN",
       "date": "2026-08-31",
+      "purpose": "A model that classifies physiological series, such as heart and brain signals, from a small set of labeled examples.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.31013"
+      },
       "primary_task": "Classification",
       "domain": "Health",
       "parameters": [],
@@ -6365,6 +7057,10 @@ window.FEATURES_DATA = {
       "organization": "InertialAI and Queen's University",
       "url": "https://huggingface.co/InertialAI/Chronicle",
       "date": "2026-07-08",
+      "purpose": "A model for text and time series together, for forecasting, classification and language understanding.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.20268"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -6403,6 +7099,10 @@ window.FEATURES_DATA = {
       "organization": "University of California San Diego, University of Southern California and Aether AI",
       "url": "https://huggingface.co/XinyueWangg/TimeBraid-2.5B",
       "date": "2026-09-25",
+      "purpose": "A family of models that answers questions about time series in words and forecasts them, with or without text context.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.29792"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -6442,6 +7142,10 @@ window.FEATURES_DATA = {
       "organization": "Beijing University of Posts and Telecommunications, Pengcheng Laboratory and China Unicom",
       "url": "https://huggingface.co/ChengsenWang/ChatTime-1-7B-Chat",
       "date": "2024-07-08",
+      "purpose": "A language model adapted to time series, for zero-shot forecasting, forecasting guided by text, and answers to questions about series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2412.11376"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -6478,6 +7182,10 @@ window.FEATURES_DATA = {
       "organization": "IBM Research",
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-flowstate-r1/tree/r1.1",
       "date": "2026-03-16",
+      "purpose": "Second version of FlowState, a forecasting model that adapts to any sampling rate.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2508.05287"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -6514,6 +7222,10 @@ window.FEATURES_DATA = {
       "organization": "IBM Research",
       "url": "https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2/tree/512-96-ft-r2.1",
       "date": "2025-01-31",
+      "purpose": "Update of TTM-R2, small pretrained forecasting models, that adds support for daily and weekly series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2401.03955"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -6551,6 +7263,10 @@ window.FEATURES_DATA = {
       "organization": "Google Research",
       "url": "https://arxiv.org/abs/2410.24087",
       "date": "2024-10-31",
+      "purpose": "A version of TimesFM that also reads related series, given as examples, when it forecasts.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2410.24087"
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [],
@@ -6585,6 +7301,10 @@ window.FEATURES_DATA = {
       "organization": "Preferred Networks",
       "url": "https://huggingface.co/pfnet/timesfm-1.0-200m-fin",
       "date": "2024-08-02",
+      "purpose": "TimesFM 1.0 trained further on market prices, to predict the prices of stocks, currencies and cryptocurrencies.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2412.09880"
+      },
       "primary_task": "Forecasting",
       "domain": "Finance",
       "parameters": [
@@ -6621,6 +7341,10 @@ window.FEATURES_DATA = {
       "organization": "Nanyang Technological University and A*STAR",
       "url": "https://github.com/jjchat/taildart",
       "date": "2026-10-12",
+      "purpose": "A small model that forecasts the returns of financial assets, such as stocks, with fast responses.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.09176"
+      },
       "primary_task": "Forecasting",
       "domain": "Finance",
       "parameters": [
@@ -6657,6 +7381,10 @@ window.FEATURES_DATA = {
       "organization": "CentraleSupélec, Université Paris-Saclay",
       "url": "https://arxiv.org/abs/2609.20535",
       "date": "2026-09-17",
+      "purpose": "A model for machine maintenance that finds faults from vibration and other sensor signals.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.20535"
+      },
       "primary_task": "Classification",
       "domain": "Industry and physical systems",
       "parameters": [],
@@ -6689,6 +7417,10 @@ window.FEATURES_DATA = {
       "organization": "Griffith University, Zhejiang University, NVIDIA and others",
       "url": "https://huggingface.co/TimeOmni-VL/TimeOmni-VL",
       "date": "2026-05-21",
+      "purpose": "A vision and language model that answers questions about series, forecasts them and fills gaps, by working on images of the series.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.17149"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [
@@ -6722,6 +7454,10 @@ window.FEATURES_DATA = {
       "organization": "Synthefy",
       "url": "https://huggingface.co/Synthefy/migas-1.5",
       "date": "2026-03-07",
+      "purpose": "A forecasting model that also reads text, such as news, made mainly for financial and economic series.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "Finance",
       "parameters": [],
@@ -6754,6 +7490,10 @@ window.FEATURES_DATA = {
       "organization": "Tsinghua University and Shanghai Artificial Intelligence Laboratory",
       "url": "https://github.com/OpenTSLab/TimeOmni-o1",
       "date": "2026-10-09",
+      "purpose": "A model that joins Chronos-2 and a language model, to answer questions about series and forecast them with the help of text.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.12902"
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [],
@@ -6786,6 +7526,10 @@ window.FEATURES_DATA = {
       "organization": "Prior Labs",
       "url": "https://docs.priorlabs.ai/changelog/tabpfn-4",
       "date": "2026-12-01",
+      "purpose": "A general tabular foundation model, offered online, that Prior Labs' forecasting package applies to time series by turning each series into a table.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Several tasks",
       "domain": "General",
       "parameters": [],
@@ -6820,6 +7564,10 @@ window.FEATURES_DATA = {
       "organization": "INIT Grupa",
       "url": "https://huggingface.co/init-grupa/SeqFM-25M",
       "date": "2026-12-28",
+      "purpose": "A small model for zero-shot probabilistic forecasting, which can use covariates with known future values.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -6856,6 +7604,10 @@ window.FEATURES_DATA = {
       "organization": "Syn Research",
       "url": "https://huggingface.co/ravlad/Syn1-Hybrid-10M",
       "date": "2027-01-02",
+      "purpose": "A compact model for zero-shot probabilistic forecasting, with an optional part that reads covariates.",
+      "links": {
+        "paper": null
+      },
       "primary_task": "Forecasting",
       "domain": "General",
       "parameters": [
@@ -6893,6 +7645,10 @@ window.FEATURES_DATA = {
       "organization": "Tsinghua University",
       "url": "https://arxiv.org/abs/2612.10678",
       "date": "2026-12-07",
+      "purpose": "A model for zero-shot forecasting of electricity load, solar power and wind power, using weather variables.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.10678"
+      },
       "primary_task": "Forecasting",
       "domain": "Energy",
       "parameters": [

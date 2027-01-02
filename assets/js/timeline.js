@@ -84,30 +84,8 @@
   }
 
   function drawDetails(model = current) {
-    const paper = model.links && model.links.paper;
     details.replaceChildren(
-      // The name links to the model's official page.
-      el("p", { class: "details-name" }, model.url ? el("a", { href: model.url }, model.name) : model.name),
-      el(
-        "p",
-        { class: "muted" },
-        el("time", { datetime: model.date }, model.date),
-        ` · ${t(model.organization || "Organization not stated")}`
-      ),
-      el("p", {}, t(model.purpose)),
-      el(
-        "ul",
-        { class: "details-links" },
-        model.url
-          ? el("li", {}, el("a", { href: model.url, "aria-label": t("Official page for {name}", { name: model.name }) }, t("Official page")))
-          : el("li", {}, `${t("Official page")} `, missing(t("Not available"))),
-        paper
-          ? el("li", {}, el("a", { href: paper, "aria-label": t("Paper for {name}", { name: model.name }) }, t("Paper")))
-          : el("li", {}, `${t("Paper")} `, missing(t("Not available"))),
-        listed(model)
-          ? el("li", {}, el("a", { href: "leaderboard.html" }, t("On the leaderboard")))
-          : el("li", { class: "muted" }, t("Not on the leaderboard"))
-      ),
+      ...modelDetails(model),
       el(
         "p",
         { class: "muted" },

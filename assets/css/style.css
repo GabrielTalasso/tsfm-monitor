@@ -808,16 +808,42 @@ thead button:focus-visible {
   padding: var(--space-s);
 }
 
-.details-box > span {
+.details-box > * {
   display: block;
   padding: var(--space-m);
   border: 1px solid var(--color-accent);
   background: var(--color-box);
 }
 
-.details-box a {
+.details-box > span a {
   display: table; /* On its own line, as wide as its text. */
   margin-top: var(--space-s);
+}
+
+.details-box p {
+  margin: 0 0 0.25rem;
+}
+
+/* A sticky cell is a layer of its own: keep its open box above the next names. */
+.sticky:has(> .details-box:not([hidden])) {
+  z-index: 1;
+}
+
+/* The details of one model (modelDetails in common.js), on the timeline and on the
+   names of the Models page. */
+.details-name {
+  font-family: var(--font-display);
+  font-size: var(--size-heading);
+  line-height: 1.25;
+}
+
+.details-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-l);
+  margin: 0 0 0.25rem;
+  padding: 0;
+  list-style: none;
 }
 
 /* Small screens. Keep this width in step with SMALL_SCREEN in leaderboard.js. */

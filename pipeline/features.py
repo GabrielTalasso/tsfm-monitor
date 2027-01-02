@@ -4,7 +4,7 @@ Run from the repository root:  python3 -m pipeline.features
 
 One row of the page is one release of data/releases.csv: a model, or the sizes of a
 model published together. A release without a verified date is listed here too, but
-not on the timeline. The characteristics come from:
+not on the timeline. Its purpose and paper also come from there. The characteristics come from:
 - data/models.csv, per model: parameters (a whole number, empty when not stated),
   parameters_source (where the number was read) and open_weights.
 - data/features.csv, per release, curated by hand:
@@ -115,6 +115,8 @@ def main() -> None:
             "organization": org,
             "url": registry[r["page_model_id"]]["url"] or None,
             "date": r["date"] or None,
+            "purpose": r["purpose"],
+            "links": {"paper": f"https://arxiv.org/abs/{r['paper_arxiv']}" if r["paper_arxiv"] else None},
             "primary_task": f.get("primary_task") or None,
             "domain": f.get("domain") or None,
             "parameters": sorted({int(registry[i]["parameters"]) for i in ids if registry[i]["parameters"]}),
