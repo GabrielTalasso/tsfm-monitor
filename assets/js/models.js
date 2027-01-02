@@ -31,6 +31,18 @@
     return text + letter;
   }
 
+  // 32,768 in English, 32.768 in the other languages.
+  function formatSteps(value) {
+    return String(value).replace(/\B(?=(\d{3})+$)/g, document.documentElement.lang === "en" ? "," : ".");
+  }
+
+  const CONTEXTS = [
+    { name: t("Under {n} steps", { n: formatSteps(1000) }), min: 0, max: 1000 },
+    { name: t("{min} to {max} steps", { min: formatSteps(1000), max: formatSteps(4999) }), min: 1000, max: 5000 },
+    { name: t("{min} to {max} steps", { min: formatSteps(5000), max: formatSteps(9999) }), min: 5000, max: 10000 },
+    { name: t("{n} steps or more", { n: formatSteps(10000) }), min: 10000, max: Infinity },
+  ];
+
   function weights(value) {
     if (value === null) return missing(t("Not verified"), "?");
     if (value === false) return el("span", { class: "visually-hidden" }, t("No"));
@@ -41,6 +53,7 @@
   }
 
   const translated = (text) => (text === null ? null : t(text));
+  const joined = (texts) => texts.map((text) => t(text)).join(", ") || null;
   const rows = data.releases.map((release) => ({
     ...release,
     organization: translated(release.organization),
@@ -48,12 +61,26 @@
     domainName: translated(release.domain),
     architectureName: translated(release.architecture),
     detail: translated(release.architecture_detail),
+    typeName: joined(release.types),
+    outputName: joined(release.outputs),
+    outputDetail: translated(release.output_detail),
+    contextName: release.max_context !== null ? formatSteps(release.max_context) : release.no_context_limit ? t("No fixed limit") : null,
+    contextDetail: release.context_detail.map((text) => t(text)).join(" ") || null,
+    seriesName: translated(release.series),
+    seriesDetail: translated(release.series_detail),
+    covariatesName: translated(release.covariates),
+    covariatesDetail: translated(release.covariates_detail),
     trainingMix: translated(release.training_mix),
     trainingData: translated(release.training_data),
     highlight: translated(release.highlight),
   }));
   for (const row of rows) {
-    row.text = fold([row.name, row.organization, row.primaryTask, row.domainName, row.architectureName, row.detail, row.trainingMix, row.trainingData, row.highlight].join(" "));
+    row.text = fold(
+      [
+        row.name, row.organization, row.primaryTask, row.typeName, row.domainName, row.architectureName, row.detail,
+        row.outputName, row.outputDetail, row.seriesName, row.trainingMix, row.trainingData, row.highlight,
+      ].join(" ")
+    );
   }
 
   // Search ignores case and accents.
@@ -68,6 +95,7 @@
     { id: "organization", name: t("Organization"), value: (row) => row.organization },
     { id: "date", name: t("Released"), highestFirst: true, value: (row) => row.date },
     { id: "task", name: t("Primary task"), value: (row) => row.primaryTask },
+    { id: "type", name: t("Type"), value: (row) => row.typeName },
     { id: "domain", name: t("Domain"), value: (row) => row.domainName },
     {
       // A release with several sizes sorts by its smallest or its largest one.
@@ -83,6 +111,10 @@
       value: (row) => ({ true: 2, some: 1, false: 0 })[row.open_weights] ?? null,
     },
     { id: "architecture", name: t("Architecture"), value: (row) => row.architectureName },
+    { id: "output", name: t("Output"), value: (row) => row.outputName },
+    { id: "context", name: t("Max. context"), highestFirst: true, value: (row) => row.max_context },
+    { id: "series", name: t("Series"), value: (row) => row.seriesName },
+    { id: "covariates", name: t("Covariates"), value: (row) => row.covariatesName },
     // Sorts by the number of time points, the unit that most authors give.
     { id: "training", name: t("Training data"), highestFirst: true, value: (row) => row.training_points },
     { id: "highlight", name: t("What is different, according to its authors"), fixed: true },
@@ -175,16 +207,22 @@
       el("td", {}, row.organization ?? none()),
       el("td", {}, row.date === null ? none() : el("time", { datetime: row.date }, row.date)),
       el("td", {}, row.primaryTask ?? none()),
+      el("td", {}, row.typeName ?? none()),
       el("td", {}, row.domainName ?? none()),
       el("td", {}, row.parameters.length ? row.parameters.map(formatSize).join(", ") : none()),
       el("td", { class: "center" }, weights(row.open_weights)),
       summary(row.architectureName, row.detail),
+      summary(row.outputName, row.outputDetail),
+      summary(row.contextName, row.contextDetail),
+      summary(row.seriesName, row.seriesDetail),
+      summary(row.covariatesName, row.covariatesDetail),
       summary(row.trainingMix, row.trainingData),
       el("td", {}, row.highlight === null ? none() : highlight()),
     ];
   }
 
-  // Filters. Each option holds the test that a row must pass.
+  // Filters. Each option holds the test that a row must pass. The ones marked "extra"
+  // show after "More filters" (maintainer request, 2027-01-02).
   const search = el("input", { type: "search", id: "filter-search", autocomplete: "off" });
   const selects = [
     {
@@ -222,8 +260,63 @@
       ],
     },
     {
+      id: "leaderboard",
+      name: t("On the leaderboard"),
+      options: [
+        [t("Yes"), (row) => row.on_leaderboard],
+        [t("No"), (row) => !row.on_leaderboard],
+      ],
+    },
+    {
+      id: "type",
+      name: t("Type"),
+      extra: true,
+      options: [
+        ...data.types.map((type) => [t(type), (row) => row.types.includes(type)]),
+        [NOT_STATED, (row) => row.types.length === 0],
+      ],
+    },
+    {
+      id: "output",
+      name: t("Output"),
+      extra: true,
+      options: [
+        ...data.outputs.map((output) => [t(output), (row) => row.outputs.includes(output)]),
+        [NOT_STATED, (row) => row.outputs.length === 0],
+      ],
+    },
+    {
+      id: "context",
+      name: t("Max. context"),
+      extra: true,
+      options: [
+        ...CONTEXTS.map(({ name, min, max }) => [name, (row) => row.max_context !== null && row.max_context >= min && row.max_context < max]),
+        [t("No fixed limit"), (row) => row.no_context_limit],
+        [NOT_STATED, (row) => row.max_context === null && !row.no_context_limit],
+      ],
+    },
+    {
+      id: "series",
+      name: t("Series"),
+      extra: true,
+      options: [
+        ...data.series.map((series) => [t(series), (row) => row.series === series]),
+        [NOT_STATED, (row) => row.series === null],
+      ],
+    },
+    {
+      id: "covariates",
+      name: t("Covariates"),
+      extra: true,
+      options: [
+        ...data.covariates.map((kind) => [t(kind), (row) => row.covariates === kind]),
+        [NOT_STATED, (row) => row.covariates === null],
+      ],
+    },
+    {
       id: "architecture",
       name: t("Architecture"),
+      extra: true,
       options: [
         [t("Any transformer"), (row) => (row.architecture || "").startsWith("Transformer")],
         ...data.architectures.map((name) => [
@@ -236,6 +329,7 @@
     {
       id: "training",
       name: t("Training data"),
+      extra: true,
       options: [
         ...data.training_mixes.map((mix) => [t(mix), (row) => row.training_mix === mix]),
         [t("Synthetic, all or part"), (row) => row.training_mix !== null && row.training_mix !== "Only real"],
@@ -245,23 +339,27 @@
     {
       id: "amount",
       name: t("Amount of data"),
+      extra: true,
       options: [
         [t("Stated"), (row) => row.training_amount],
         [NOT_STATED, (row) => !row.training_amount],
-      ],
-    },
-    {
-      id: "leaderboard",
-      name: t("On the leaderboard"),
-      options: [
-        [t("Yes"), (row) => row.on_leaderboard],
-        [t("No"), (row) => !row.on_leaderboard],
       ],
     },
   ];
 
   function field(id, name, control) {
     return el("div", { class: "filter" }, el("label", { for: id }, name), control);
+  }
+
+  const moreFilters = el("button", { type: "button", class: "show-all more-filters", "aria-expanded": "false", "aria-controls": "extra-filters" });
+  const extraFilters = el("div", { id: "extra-filters", class: "filters", hidden: "" });
+
+  // The closed button says how many of its filters are in use.
+  function labelMoreFilters() {
+    const open = !extraFilters.hidden;
+    const used = selects.filter((s) => s.extra && s.control.value !== "").length;
+    moreFilters.setAttribute("aria-expanded", String(open));
+    moreFilters.textContent = open ? t("Fewer filters") : used ? t("More filters ({n} in use)", { n: used }) : t("More filters");
   }
 
   filterForm.append(field("filter-search", t("Search"), search));
@@ -274,8 +372,13 @@
       el("option", { value: "" }, t("All")),
       ...item.options.map(([name], i) => el("option", { value: String(i) }, name))
     );
-    filterForm.append(field(item.control.id, item.name, item.control));
+    (item.extra ? extraFilters : filterForm).append(field(item.control.id, item.name, item.control));
   }
+  filterForm.append(moreFilters, extraFilters);
+  moreFilters.addEventListener("click", () => {
+    extraFilters.hidden = !extraFilters.hidden;
+    labelMoreFilters();
+  });
 
   function visibleRows() {
     const words = fold(search.value).split(/\s+/).filter(Boolean);
@@ -336,6 +439,7 @@
     const filtered = search.value.trim() !== "" || selects.some((s) => s.control.value !== "");
     count.textContent = t("{n} of {total} models", { n: found.length, total: rows.length });
     clearButton.hidden = !filtered;
+    labelMoreFilters();
     moreButton.hidden = found.length <= ROW_LIMIT;
     moreButton.setAttribute("aria-expanded", String(!limited));
     moreButton.textContent = limited ? t("Show all {n} models", { n: found.length }) : t("Show the first {n}", { n: ROW_LIMIT });

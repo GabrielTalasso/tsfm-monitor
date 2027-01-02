@@ -9,7 +9,7 @@ Method (docs/method/forecasting.md, the same for every task):
   4. ranked only with at least MIN_SOURCES[task] sources; others are provisional.
 
 Run from the repository root:  python3 -m pipeline.score
-Writes data/scores/<task>.csv and prints entries that are not in data/aliases.csv.
+Writes data/scores/<task>.csv (score as shown, score_exact before rounding, for the overall score) and prints entries that are not in data/aliases.csv.
 """
 from __future__ import annotations
 
@@ -68,7 +68,7 @@ def score_task(task: str, models: dict, aliases: dict) -> list[dict]:
     for mid, vals in per_model.items():
         score = sum(vals.values()) / len(vals)
         rows.append({"model_id": mid, "name": models[mid]["name"], "organization": models[mid]["organization"],
-                     "score": round(score, 1), "n_sources": len(vals),
+                     "score": round(score, 1), "score_exact": round(score, 6), "n_sources": len(vals),
                      "ranked": len(vals) >= MIN_SOURCES[task],
                      "per_source": json.dumps({k: round(v, 1) for k, v in sorted(vals.items())})})
     rows.sort(key=lambda r: (not r["ranked"], -r["score"], r["name"]))
@@ -79,7 +79,7 @@ def score_task(task: str, models: dict, aliases: dict) -> list[dict]:
     out = DATA / "scores" / f"{task}.csv"
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", newline="") as f:
-        w = csv.DictWriter(f, ["rank", "model_id", "name", "organization", "score", "n_sources", "ranked", "per_source"])
+        w = csv.DictWriter(f, ["rank", "model_id", "name", "organization", "score", "score_exact", "n_sources", "ranked", "per_source"])
         w.writeheader()
         w.writerows(rows)
 

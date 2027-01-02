@@ -3,7 +3,7 @@ TydFlow-1.0,2026-12-27,Hugging Face repository creation,tydflow-1.0-base,,"A fam
 TimeSSM-2,2026-12-26,Hugging Face repository creation,timessm-2,,A 9.6M-parameter zero-shot forecasting model that reads a series together with related series and covariates.,timessm-2
 Goia TS Anomalies Nano,2026-12-22,Hugging Face repository creation,goia-ts-anomalies-nano-v0,,"A 1.2M-parameter model that finds anomalies in single series, trained on synthetic signals and real data.",goia-ts-anomalies-nano-v0
 IJON-0.0,2026-12-22,Hugging Face repository creation (model card only),ijon-0.0,,"A proprietary model that forecasts non-negative demand in retail and manufacturing, with a range of likely values.",ijon-0.0
-Utopia-1.0-Base,2026-12-19,GitHub repository creation,utopia-1.0-base,,A zero-shot forecasting model; its author says it was trained only on synthetic series and that weights will follow a technical report.,utopia-1.0-base
+Utopia-1.0-Base,2026-12-19,GitHub repository creation,utopia-1.0-base,,A zero-shot forecasting model; its author says it was trained only on synthetic series.,utopia-1.0-base
 PatchFM-2,2026-12-17,Hugging Face repository creation,patchfm-2,,"The second version of PatchFM, a zero-shot forecasting model.",patchfm-2
 Chronos-3-Synth,2026-12-18,Hugging Face repository creation,chronos-3-synth-large,,"Versions of the five Chronos-3 sizes trained only on synthetic series, with no real-world data.",chronos-3-synth-tiny chronos-3-synth-mini chronos-3-synth-small chronos-3-synth-base chronos-3-synth-large
 NiTSFM,2026-12-18,Hugging Face repository creation (model card only),nitsfm,,A forecasting model of about 300M parameters; its model card says NIO developed it and that weights are not yet available.,nitsfm
@@ -185,3 +185,6 @@ TimeOmni-VL,2026-05-21,Hugging Face repository creation,timeomni-vl,2602.17149,"
 Migas 1.5,2026-03-07,Hugging Face repository creation,migas-1.5,,"A forecasting model that also reads text, such as news, made mainly for financial and economic series.",migas-1.5
 TimeOmni-o1,2026-10-09,GitHub repository creation,timeomni-o1,2611.12902,"A model that joins Chronos-2 and a language model, to answer questions about series and forecast them with the help of text.",timeomni-o1
 TabPFN-4,2026-12-01,official announcement on the developer's site,tabpfn-4,,"A general tabular foundation model, offered online, that Prior Labs' forecasting package applies to time series by turning each series into a table.",tabpfn-4
+SeqFM-25M,2026-12-28,Hugging Face repository creation,seqfm-25m,,"A small model for zero-shot probabilistic forecasting, which can use covariates with known future values.",seqfm-25m
+Syn1-Hybrid-10M,2027-01-02,Hugging Face repository creation,syn1-hybrid-10m,,"A compact model for zero-shot probabilistic forecasting, with an optional part that reads covariates.",syn1-hybrid-10m
+VOLT,2026-12-07,arXiv v1,volt,2612.10678,"A model for zero-shot forecasting of electricity load, solar power and wind power, using weather variables.",volt

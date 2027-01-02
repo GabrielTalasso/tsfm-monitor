@@ -220,7 +220,7 @@ window.LEADERBOARD_DATA = {
       "url": "https://huggingface.co/amazon/chronos-2",
       "open_weights": true,
       "scores": {
-        "overall": 64.8,
+        "overall": 64.7,
         "forecasting": 62.7,
         "anomaly_detection": 63.2,
         "classification": 68.4
@@ -495,7 +495,7 @@ window.LEADERBOARD_DATA = {
     },
     {
       "name": "HART-36M",
-      "organization": "(not stated by the source)",
+      "organization": "Guangdong University of Technology, Huawei Noah's Ark Lab and others",
       "url": "https://www.modelscope.cn/models/q935499957/HART-36M",
       "open_weights": true,
       "scores": {
@@ -1276,7 +1276,7 @@ window.LEADERBOARD_DATA = {
     },
     {
       "name": "Time-MoE 200M",
-      "organization": "Maple728",
+      "organization": "Princeton University, Squirrel Ai Learning, Griffith University and Xiaohongshu",
       "url": "https://huggingface.co/Maple728/TimeMoE-200M",
       "open_weights": true,
       "scores": {
@@ -1294,7 +1294,7 @@ window.LEADERBOARD_DATA = {
     },
     {
       "name": "Time-MoE 50M",
-      "organization": "Maple728",
+      "organization": "Princeton University, Squirrel Ai Learning, Griffith University and Xiaohongshu",
       "url": "https://huggingface.co/Maple728/TimeMoE-50M",
       "open_weights": true,
       "scores": {

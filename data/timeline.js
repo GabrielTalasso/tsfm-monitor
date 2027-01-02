@@ -52,8 +52,8 @@ window.TIMELINE_DATA = {
       "name": "Utopia-1.0-Base",
       "organization": "Theylor Machado",
       "date": "2026-12-19",
-      "purpose": "A zero-shot forecasting model; its author says it was trained only on synthetic series and that weights will follow a technical report.",
-      "url": "https://github.com/theylor999/Utopia",
+      "purpose": "A zero-shot forecasting model; its author says it was trained only on synthetic series.",
+      "url": "https://huggingface.co/theylor999/Utopia-1.0-Base",
       "on_leaderboard": false,
       "links": {
         "paper": null
@@ -446,7 +446,7 @@ window.TIMELINE_DATA = {
     },
     {
       "name": "HART-36M",
-      "organization": null,
+      "organization": "Guangdong University of Technology, Huawei Noah's Ark Lab and others",
       "date": "2026-10-12",
       "purpose": "A forecasting foundation model that combines attention layers with RWKV recurrent layers.",
       "url": "https://www.modelscope.cn/models/q935499957/HART-36M",
@@ -556,7 +556,7 @@ window.TIMELINE_DATA = {
     },
     {
       "name": "Time-MoE",
-      "organization": "Maple728",
+      "organization": "Princeton University, Squirrel Ai Learning, Griffith University and Xiaohongshu",
       "date": "2024-09-21",
       "purpose": "Forecasting models with a mixture-of-experts design, which runs only part of the model for each input.",
       "url": "https://huggingface.co/Maple728/TimeMoE-200M",
@@ -1472,7 +1472,7 @@ window.TIMELINE_DATA = {
       "organization": "Salesforce AI Research",
       "date": "2024-11-01",
       "purpose": "A version of Moirai with a mixture of experts, for zero-shot probabilistic forecasting.",
-      "url": "https://huggingface.co/Salesforce/moirai-moe-1.0-R-base",
+      "url": "https://huggingface.co/Salesforce/moirai-moe-1.0-R-small",
       "on_leaderboard": false,
       "links": {
         "paper": "https://arxiv.org/abs/2410.10469"
@@ -2037,6 +2037,39 @@ window.TIMELINE_DATA = {
       "on_leaderboard": false,
       "links": {
         "paper": null
+      }
+    },
+    {
+      "name": "SeqFM-25M",
+      "organization": "INIT Grupa",
+      "date": "2026-12-28",
+      "purpose": "A small model for zero-shot probabilistic forecasting, which can use covariates with known future values.",
+      "url": "https://huggingface.co/init-grupa/SeqFM-25M",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "Syn1-Hybrid-10M",
+      "organization": "Syn Research",
+      "date": "2027-01-02",
+      "purpose": "A compact model for zero-shot probabilistic forecasting, with an optional part that reads covariates.",
+      "url": "https://huggingface.co/ravlad/Syn1-Hybrid-10M",
+      "on_leaderboard": false,
+      "links": {
+        "paper": null
+      }
+    },
+    {
+      "name": "VOLT",
+      "organization": "Tsinghua University",
+      "date": "2026-12-07",
+      "purpose": "A model for zero-shot forecasting of electricity load, solar power and wind power, using weather variables.",
+      "url": "https://arxiv.org/abs/2612.10678",
+      "on_leaderboard": false,
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.10678"
       }
     }
   ]

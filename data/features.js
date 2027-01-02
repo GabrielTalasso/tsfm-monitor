@@ -32,6 +32,31 @@ window.FEATURES_DATA = {
     "Hybrid",
     "Other"
   ],
+  "types": [
+    "Forecasting",
+    "Reconstruction",
+    "Classes or anomalies",
+    "Embeddings"
+  ],
+  "outputs": [
+    "Single value",
+    "Quantiles",
+    "Distribution",
+    "Class",
+    "Anomaly score",
+    "Embedding"
+  ],
+  "series": [
+    "Univariate",
+    "Multivariate",
+    "Varies by version"
+  ],
+  "covariates": [
+    "Past and future",
+    "Past only",
+    "Only with an add-on",
+    "No"
+  ],
   "training_mixes": [
     "Only synthetic",
     "Real and synthetic",
@@ -54,6 +79,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Causal attention over time and across series; patches of 8, 16, 32",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 16384,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": null,
       "training_points": null,
       "training_data": null,
@@ -74,6 +115,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "Eight S4D and causal attention layers; patches of 16; attention across series",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Multivariate",
+      "series_detail": null,
+      "covariates": "Past and future",
+      "covariates_detail": "Numeric or categorical",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Public and synthetic series, with and without covariates; amount not stated",
@@ -94,6 +151,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Pairs of 512-sample windows, patches of 8, six blocks, patch memory",
+      "types": [
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Anomaly score"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "4.6M training pairs of windows, 168 synthetic for every 24 real (GiftEvalPretrain)",
@@ -112,6 +185,20 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": null,
       "architecture_detail": null,
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": null,
       "training_points": null,
       "training_data": null,
@@ -122,14 +209,33 @@ window.FEATURES_DATA = {
     {
       "name": "Utopia-1.0-Base",
       "organization": "Theylor Machado",
-      "url": "https://github.com/theylor999/Utopia",
+      "url": "https://huggingface.co/theylor999/Utopia-1.0-Base",
       "date": "2026-12-19",
       "primary_task": "Forecasting",
       "domain": "General",
-      "parameters": [],
-      "open_weights": false,
-      "architecture": null,
-      "architecture_detail": "Not autoregressive; outputs several quantiles in one pass",
+      "parameters": [
+        334273356
+      ],
+      "open_weights": true,
+      "architecture": "Transformer",
+      "architecture_detail": "Three bidirectional networks with patches of 2, 4 and 8, combined by weights",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "41 quantiles, and the probability that the value is zero",
+      "max_context": 10240,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts.",
+        "This is the longest of its three networks."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "No",
+      "covariates_detail": "Uses dates and times only",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Only synthetic, procedurally generated series; amount not stated",
@@ -150,6 +256,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Patch size 32, 20 layers, contiguous patch masking, nine quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 1024,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "GIFT-Eval-Pretrain, BOOM, 10M TSMixup series, 2M synthetic series and other generated signals; total not stated",
@@ -174,6 +296,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Chronos-3 architecture, trained only on synthetic series",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "103 quantiles, 0.001 to 0.999",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Only synthetic series, no real-world data, amount not stated",
@@ -194,6 +332,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer",
       "architecture_detail": "Several patch sizes (2, 4, 8, 16), known future covariates, quantile output",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "Number of quantiles not stated",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "GIFT-Eval-Pretrain, synthetic series and other undisclosed datasets, amount not stated",
@@ -214,6 +368,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "PatchTST-FM design, ten layers, patch size 32, nine quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 16384,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "It includes the forecast, so the history is shorter."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "74 public real-world datasets, mainly from LOTSA and UTSD, amount not stated",
@@ -234,6 +405,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Mixture of 8 experts, continuous-time rotary encoding, neural ODE extrapolation",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Uses dates and times only",
       "training_mix": null,
       "training_points": null,
       "training_data": "Over 454B time points of public medical data for the original MIRA; for this update, amount not stated",
@@ -254,6 +441,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Frozen image encoder (MAE) and series encoder (Time-RCD), fused by cross-attention",
+      "types": [
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Anomaly score"
+      ],
+      "output_detail": null,
+      "max_context": 5000,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only synthetic",
       "training_points": 500000000,
       "training_data": "0.5B synthetic time points generated from mathematical equations, with many types of anomaly",
@@ -274,6 +477,25 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Per-channel encoder, 12-block regressor attending across time and variates, 99 quantiles",
+      "types": [
+        "Forecasting",
+        "Reconstruction",
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Quantiles",
+        "Class"
+      ],
+      "output_detail": "99 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Forecasts one series at a time, and can read others as covariates",
+      "covariates": "Past and future",
+      "covariates_detail": "Also those known for only part of the time",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Mostly synthetic series from many generators, plus curated public real series, amount not stated",
@@ -296,6 +518,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "8 blocks, 16-step patches, any number of channels",
+      "types": [
+        "Embeddings"
+      ],
+      "outputs": [
+        "Embedding"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length."
+      ],
+      "series": "Multivariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Only synthetic sensor recordings from the authors' simulator of physical systems, amount not stated",
@@ -316,6 +554,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Patch size 16, inputs with differences, local statistics and neighbor distances",
+      "types": [
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Anomaly score"
+      ],
+      "output_detail": null,
+      "max_context": 10192,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts.",
+        "It is a default that the user can change."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Synthetic series only, amount not stated",
@@ -336,6 +591,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Two frozen encoders; patches of 16; reference memory; gated adapters",
+      "types": [
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Anomaly score"
+      ],
+      "output_detail": null,
+      "max_context": 10000,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Reads a normal part of the series as a reference, not covariates",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "About 1M synthetic examples; frozen base model also pretrained on synthetic series",
@@ -360,6 +631,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Patches of 16 steps, attention across time and series, optional text tokens",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "103 quantiles, 0.001 to 0.999, also for the sum, the maximum or the minimum of the period",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": "Also a text that steers the forecast",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Real data from dozens of public sources plus synthetic data, amount not stated",
@@ -378,6 +665,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": null,
       "architecture_detail": null,
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together",
+      "covariates": "Past and future",
+      "covariates_detail": "Numeric or categorical. Static ones only in the hosted version",
       "training_mix": null,
       "training_points": null,
       "training_data": null,
@@ -398,6 +701,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Patches of 16 steps, attention across time and variables, quantile output",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": "Numeric or categorical",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Synthetic series and public real-world time series, amount not stated",
@@ -419,6 +738,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Patches of 2 to 16 steps; separate adapter for known-future covariates",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 16384,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts.",
+        "With patches of 16 steps, and less with smaller ones."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "Past and future",
+      "covariates_detail": "Only those whose future values are known, through a trained adapter",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Synthetic series from temporal causal models, mixed with public real datasets; amount not stated",
@@ -439,6 +775,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "Alternates Mamba-3 over time with attention across series; patches of 32",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 2048000,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "The card says 2M+, and this is the longest test in the paper."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": "Numeric or categorical, and also related series",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Parts of Chronos and GIFT-Eval Pretrain data, other public datasets, synthetic series; amount not stated",
@@ -460,6 +813,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Titan combines five open models; Core is distilled into t0-gamma's architecture",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "This is Titan, and Core reads 8,192."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Its card is tagged as multivariate, without details",
+      "covariates": "Only with an add-on",
+      "covariates_detail": "Through a calibration step outside the networks",
       "training_mix": null,
       "training_points": null,
       "training_data": null,
@@ -483,6 +853,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Causal attention over time, attention across series; patches of 32 steps",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together",
+      "covariates": "Past and future",
+      "covariates_detail": "Numeric or categorical",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Pretrained only on synthetic series, then post-trained on real and synthetic data; amount not stated",
@@ -506,6 +892,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Causal attention over 32-step patches, final attention layer across variates, 9 quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "The two smaller sizes read 16,384."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": "Only those whose future values are known, up to 16 per series",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Synthetic series, 11.3B public real observations (63% of the real data) and private data",
@@ -526,6 +929,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer",
       "architecture_detail": "Patches of 32; text and image features from frozen CLIP; retrieval module",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "Number of quantiles not stated",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": null,
+      "covariates_detail": "Reads text and images. Its pages do not mention numeric covariates",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "GIFT-Eval pretrain and training sets, Chronos corpus, 15M multimodal samples built from them",
@@ -550,6 +969,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Alternates causal attention over time and across series; patches of 32",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 4096,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "57.5% synthetic, 42.5% Datadog internal metrics; 3.4T (small sizes) to 5.04T points seen in training",
@@ -570,6 +1005,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Transformer encoder and patch decoder with four experts; patches of 16",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "From the published configuration, while the paper says 4,096."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": "Numeric or categorical",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "About 72.5M series, with real ones from Chronos, GIFT-Eval Pretrain and UCR, plus synthetic and mixed series",
@@ -590,6 +1042,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Alternates causal attention over time and across series; patches of 32",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "5 quantiles, 0.1 to 0.9",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": 150610000000,
       "training_data": "About 151B steps, 24.9B of them real (GIFT-Eval Pretrain), the rest synthetic or mixed",
@@ -610,6 +1078,20 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Alternates causal attention over time and across series; patches of 32",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Public real data combined with synthetic series in which covariates influence the target; amount not stated",
@@ -630,6 +1112,20 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Alternates causal attention over time and across series; patches of 32",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": null,
       "training_points": null,
       "training_data": null,
@@ -650,6 +1146,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Patches of 16 steps, attention across time and related series, quantile output",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": "Numeric or categorical",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Chronos and GIFT-Eval pretraining datasets plus synthetic series, all multivariate data synthetic, amount not stated",
@@ -671,6 +1183,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "20 layers, 16-step patches, 99 quantiles; Tabby adds a 160-token trained prompt",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "99 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts.",
+        "It includes the forecast, so the history is shorter."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": 311720000000,
       "training_data": "311.7B real time points (GIFT-Eval-Pretrain+, BLAST) and 48M synthetic samples",
@@ -691,6 +1220,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "State space or recurrent",
       "architecture_detail": "xLSTM with sLSTM blocks, 32-step patches, quantile output",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "47.5M series, with 30M mixed from Chronos data, 15M synthetic and 2.5M from GIFT-Eval-Pretrain",
@@ -711,6 +1256,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "State space or recurrent",
       "architecture_detail": "Same xLSTM network as TiRex, with long period normalization at inference",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Chronos data, part of GIFT-Eval-Pretrain and synthetic series, amount not stated",
@@ -731,6 +1292,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "12 xLSTM blocks for time, attention across variates, 32-step patches, 9 quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts.",
+        "Its streaming mode reads longer histories."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "About 47.5M series, with 30M from Chronos, 15M synthetic and 2.5M from GIFT-Eval-Pretrain",
@@ -751,6 +1329,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Patches of 32 steps; alternates causal attention over time and across series",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 15360,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series, up to 32",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": 1000000000000,
       "training_data": "More than 1T time points, real and synthetic, including GIFT-Eval Pretrain, Wikipedia page views and Google Trends",
@@ -771,6 +1365,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "20 layers; patches of 32 steps; optional 30M-parameter quantile head",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value",
+        "Quantiles"
+      ],
+      "output_detail": "Mean and 9 quantiles, 0.1 to 0.9",
+      "max_context": 16384,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "Only with an add-on",
+      "covariates_detail": "Through XReg, a linear regression outside the network",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "GIFT-Eval Pretrain, Wikipedia page views, Google Trends, synthetic and augmented data; amount not stated",
@@ -791,6 +1402,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "50 layers; input patches of 32 steps, output patches of 128",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value",
+        "Quantiles"
+      ],
+      "output_detail": "Experimental quantiles too, not calibrated",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "Only with an add-on",
+      "covariates_detail": "Through a separate regression outside the network",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "TimesFM-1.0 training set (which includes synthetic series) plus LOTSA datasets; amount not stated",
@@ -811,6 +1439,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Input patches of 32 steps, output patches of 128 steps",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": "Experimental quantiles too, not calibrated",
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "Only with an add-on",
+      "covariates_detail": "Through a separate regression outside the network",
       "training_mix": "Real and synthetic",
       "training_points": 381361642059,
       "training_data": "About 381B time points, mostly Wikipedia page views; 6.1B synthetic",
@@ -831,6 +1475,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "14 blocks, 16-step patches, gated bidirectional attention, 9 quantiles, univariate",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "Only with an add-on",
+      "covariates_detail": "Through a separate adapter",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Only series created during training by the authors' open generator, total not stated",
@@ -851,6 +1511,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "State space or recurrent",
       "architecture_detail": "S5 state space encoder with MLP layers, functional basis decoder",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Subsets of GIFT-Eval-Pretrain and Chronos datasets plus synthetic series, amount not stated",
@@ -860,7 +1536,7 @@ window.FEATURES_DATA = {
     },
     {
       "name": "HART-36M",
-      "organization": null,
+      "organization": "Guangdong University of Technology, Huawei Noah's Ark Lab and others",
       "url": "https://www.modelscope.cn/models/q935499957/HART-36M",
       "date": "2026-10-12",
       "primary_task": "Forecasting",
@@ -871,6 +1547,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "Alternates causal attention blocks and recurrent RWKV-7 blocks; patches of 16",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "About 86.7M sequences, 43.7M real (GIFT-Eval Pretrain, Chronos, Code15) and 43M synthetic",
@@ -891,6 +1583,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Fine-tuned TabPFN-3 regressor, a three-stage tabular transformer with 24 main layers",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Probability of each interval of values",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "It is a default that the user can change."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "Past and future",
+      "covariates_detail": "Only those whose future values are known",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Synthetic tables (TabPFN-3), then fine-tuning on synthetic time series, amount not stated",
@@ -911,6 +1620,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Built on TabPFN-v2, a tabular transformer with alternating row and feature attention",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Probability of each interval of values",
+      "max_context": 4096,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "Its authors chose it for speed."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "Past and future",
+      "covariates_detail": "Only those whose future values are known",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Base model TabPFN-v2, trained only on synthetic tables; no time series, amount not stated",
@@ -931,6 +1657,24 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Patches of 16 steps, 20 layers, 99-quantile head",
+      "types": [
+        "Forecasting",
+        "Reconstruction"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "99 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "It includes the forecast, so the history is shorter."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 230000000000,
       "training_data": "230B real observations, plus 10M synthetic series and 4M mixed series",
@@ -953,6 +1697,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-decoder",
       "architecture_detail": "Dynamic patch sizes, rotary positions adapted to each series, parallel multi-patch decoder",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 300000000000,
       "training_data": "Over 300B real observations plus 15B synthetic points (PreSTS); training samples 80% real, 20% synthetic",
@@ -973,6 +1733,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Mixture of experts, 0.75B parameters active per token; patch size 16",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 11520,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": 1032000000000,
       "training_data": "TimeBench, 1.032T time points, real series (including Chronos and LOTSA data) and synthetic signals",
@@ -993,6 +1769,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Patches of 16 steps, several patches predicted at once, quantile output",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit.",
+        "Calculated from 512 tokens of 16 steps, which the forecast and other series may share."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": 295000000000,
       "training_data": "36M series with about 295B observations, from GIFT-Eval, Chronos mixtures, synthetic KernelSynth (1M series) and Salesforce data",
@@ -1015,6 +1808,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Masked encoder, several patch sizes, attention across variates, mixture distribution output",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Mixture of four types of distribution, from which futures are sampled",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [
+        "512 tokens of 8 to 128 steps each, shared with the forecast and other series."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": null,
       "training_points": null,
       "training_data": null,
@@ -1038,6 +1847,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-decoder",
       "architecture_detail": "T5 encoder-decoder, patches of 16 steps, direct multi-step quantile output",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "Only with an add-on",
+      "covariates_detail": "Through a separate regression outside the network",
       "training_mix": null,
       "training_points": 100000000000,
       "training_data": "Nearly 100B time series observations, datasets not stated",
@@ -1058,6 +1883,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "12 layers, 16-step patches, flow-matching output head (TimeFlow Loss)",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Possible futures, sampled from the model",
+      "max_context": 2880,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": 1032000000000,
       "training_data": "TimeBench, 1.032T time points, 99.95% real (mostly ERA5 weather data) and 0.05% synthetic",
@@ -1067,7 +1908,7 @@ window.FEATURES_DATA = {
     },
     {
       "name": "Time-MoE",
-      "organization": "Maple728",
+      "organization": "Princeton University, Squirrel Ai Learning, Griffith University and Xiaohongshu",
       "url": "https://huggingface.co/Maple728/TimeMoE-200M",
       "date": "2024-09-21",
       "primary_task": "Forecasting",
@@ -1079,6 +1920,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Mixture of 8 experts, 2 active; one token per time point",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 4096,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 309090000000,
       "training_data": "Time-300B, 309B time points in 48.2M series, 3% synthetic",
@@ -1099,6 +1956,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "MLP or mixer",
       "architecture_detail": "TSMixer blocks (MLP layers with gated attention), adaptive patching",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 1024,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length.",
+        "One version per length, and this is the longest."
+      ],
+      "series": "Varies by version",
+      "series_detail": "Reads each series alone as released. Further training can make it mix them",
+      "covariates": "Only with an add-on",
+      "covariates_detail": "Only after further training",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "250M real samples from public datasets of the Monash repository",
@@ -1119,6 +1993,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "MLP or mixer",
       "architecture_detail": "TSMixer blocks (MLP with gated attention), one model per context and horizon",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 1536,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length.",
+        "One version per length, and this is the longest."
+      ],
+      "series": "Varies by version",
+      "series_detail": "Reads each series alone as released. Further training can make it mix them",
+      "covariates": "Only with an add-on",
+      "covariates_detail": "Only after further training",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "About 700M real samples from public datasets (Monash, traffic)",
@@ -1139,6 +2030,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Attention over time and across series; patches of 64; Student-T mixture output",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Mixture of Student's t distributions, from which futures are sampled",
+      "max_context": 4096,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": 2360000000000,
       "training_data": "About 2.36T points, 43% Datadog internal metrics, about 33% synthetic, the rest public datasets",
@@ -1159,6 +2066,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Patches of 16, each channel forecast separately, 11 quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "11 quantiles, 0.05 to 0.95",
+      "max_context": 768,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 18000000000,
       "training_data": "18B time points from measured, augmented and synthetic wireless spectra, plus 67 public time series collections",
@@ -1179,9 +2102,25 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Convolutional",
       "architecture_detail": "Dilated causal convolutions with shared weights; encoder and decoder; 48-step output",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
-      "training_points": 549850000000,
-      "training_data": "About 549.85B points from GIFT-Eval pretraining data, LOTSA, Chronos, BOOM, FEV and synthetic TinyCast data",
+      "training_points": null,
+      "training_data": "62.65M series from GIFT-Eval pretraining data, LOTSA, Chronos, BOOM, FEV and synthetic TinyCast data. The full collection has about 549.85B points in 69.61M series",
       "training_amount": true,
       "highlight": "The paper presents weight sharing across time scales. One block is reused at every scale, so the size does not grow with the number of scales.",
       "on_leaderboard": true
@@ -1199,6 +2138,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Encoder and in-context regressor, 32 latent tokens per series, no patches",
+      "types": [
+        "Forecasting",
+        "Reconstruction"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "Number of quantiles not stated",
+      "max_context": 4096,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Forecasts one series at a time, and can read others as covariates",
+      "covariates": "Past and future",
+      "covariates_detail": "Also those known for only part of the time",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "40 datasets from LOTSA, Chronos and TempoPFN's synthetic generators, total amount not stated",
@@ -1219,6 +2175,25 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Convolutional input layer, patches of 16, channel descriptions as input, quantile decoder",
+      "types": [
+        "Forecasting",
+        "Reconstruction",
+        "Embeddings"
+      ],
+      "outputs": [
+        "Quantiles",
+        "Embedding"
+      ],
+      "output_detail": "Quantiles for the future and for the rebuilt past",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past only",
+      "covariates_detail": "Read as extra series, with descriptions in text",
       "training_mix": null,
       "training_points": null,
       "training_data": "Public sensor datasets for the version in the paper; for the served version, amount not stated",
@@ -1239,6 +2214,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Standard Transformer, 8 layers, patches of 16; separate univariate and multivariate checkpoints",
+      "types": [
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Anomaly score"
+      ],
+      "output_detail": null,
+      "max_context": 10000,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Varies by version",
+      "series_detail": "Separate versions for one and for several series",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only synthetic",
       "training_points": 2500000000,
       "training_data": "Only synthetic, 2.5B data points from the authors' generator",
@@ -1259,6 +2250,24 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "MLP or mixer",
       "architecture_detail": "TSMixer backbone with gated attention, 512-step context, time and frequency inputs",
+      "types": [
+        "Reconstruction",
+        "Embeddings"
+      ],
+      "outputs": [
+        "Single value",
+        "Embedding"
+      ],
+      "output_detail": "The rebuilt series, one value per step",
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length."
+      ],
+      "series": "Varies by version",
+      "series_detail": "Reads each series alone as released. Further training can make it mix them",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": 1000000000,
       "training_data": "About 1B time points from the Monash and LibCity collections",
@@ -1280,6 +2289,24 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "T5-style encoder, patches of 8 steps, masked reconstruction, lightweight task heads",
+      "types": [
+        "Reconstruction",
+        "Embeddings"
+      ],
+      "outputs": [
+        "Single value",
+        "Embedding"
+      ],
+      "output_detail": "The rebuilt series, one value per step",
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 1230000000,
       "training_data": "Time Series Pile, 13M series with 1.23B timestamps from public datasets, some of them synthetic",
@@ -1300,6 +2327,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Univariate, past lags as covariates, Student's t distribution head",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Student's t distribution, from which futures are sampled",
+      "max_context": null,
+      "no_context_limit": true,
+      "context_detail": [
+        "The model has no fixed limit.",
+        "Trained with 32 steps."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Uses only its own past values and dates",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "7,965 single series from public datasets, about 352M data windows",
@@ -1324,6 +2368,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-decoder",
       "architecture_detail": "T5, values quantized into 4096 tokens, forecasts sampled step by step",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Values turned into tokens, from which futures are sampled",
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "Only with an add-on",
+      "covariates_detail": "Through a separate regression outside the network",
       "training_mix": "Real and synthetic",
       "training_points": 84000000000,
       "training_data": "28 real datasets (890K series, 84B observations); 10% of training samples from 1M synthetic series",
@@ -1342,6 +2402,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Attention over time and channels, then in-context classifier over labeled examples",
+      "types": [
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Class"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "No",
+      "covariates_detail": "Reads labeled example series, not covariates",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Synthetic labeled classification tasks generated during training, in 6,000 steps of 36 tasks each",
@@ -1362,6 +2438,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Vision Transformer (ViT) design, convolutional patch tokens, contrastive pretraining",
+      "types": [
+        "Embeddings"
+      ],
+      "outputs": [
+        "Embedding"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "7M time series examples from public datasets, including UCR, UEA, ECG, EMG and HAR",
@@ -1382,6 +2474,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Convolutional patch tokens, rotary position encoding, contrastive pretraining on synthetic series",
+      "types": [
+        "Embeddings"
+      ],
+      "outputs": [
+        "Embedding"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "2M synthetic time series generated with CauKer",
@@ -1402,6 +2510,24 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Transformer encoder on multi-scale subsequences chosen by a convolution and attention adapter",
+      "types": [
+        "Classes or anomalies",
+        "Embeddings"
+      ],
+      "outputs": [
+        "Class",
+        "Embedding"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "1.89M samples from public UCR, UEA and eight other datasets",
@@ -1420,6 +2546,20 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Tabular model with attention over columns, then rows, then a 12-layer in-context transformer",
+      "types": [
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Class"
+      ],
+      "output_detail": null,
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": null,
+      "series_detail": null,
+      "covariates": null,
+      "covariates_detail": null,
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "About 83M synthetic tables, plus further training on newer synthetic tables; no time series",
@@ -1438,6 +2578,24 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Tabular model with column, row and in-context stages; attention scaled to table size",
+      "types": [
+        "Forecasting",
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Quantiles",
+        "Class"
+      ],
+      "output_detail": "999 quantiles, 0.001 to 0.999",
+      "max_context": null,
+      "no_context_limit": true,
+      "context_detail": [
+        "The model has no fixed limit."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "Past and future",
+      "covariates_detail": "Only those whose future values are known",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "About 35M synthetic tables from the authors' generator; no time series",
@@ -1456,6 +2614,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Six layers, window size 16, embeds window shape, mean and standard deviation",
+      "types": [
+        "Embeddings"
+      ],
+      "outputs": [
+        "Embedding"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": null,
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "About 1.89M single series from public UCR, UEA and other datasets",
@@ -1476,6 +2650,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Three blocks, patches of 16, attention across all sensors, 32 learned filters",
+      "types": [
+        "Embeddings"
+      ],
+      "outputs": [
+        "Embedding"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Only generated data, 85% synthetic series and 15% robot simulations, amount not stated",
@@ -1496,6 +2686,18 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Encoder over patches of 16; predictor with cross-attention to the context",
+      "types": [],
+      "outputs": [],
+      "output_detail": "One number that says how plausible a possible future is",
+      "max_context": 1024,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 15850000000,
       "training_data": "15.85B observations from LOTSA plus a synthetic generator; split not stated",
@@ -1516,6 +2718,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Frozen MOMENT-1-large encoder, trained forecasting head, optional retrieval of similar windows",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts one series at a time, and can read others as covariates",
+      "covariates": "Past only",
+      "covariates_detail": "Read as extra series",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "3M data points from the Monash archive for the forecasting head; the base model is MOMENT",
@@ -1536,6 +2754,20 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Hybrid",
       "architecture_detail": "State-space encoder with cross-attention; separate univariate and multivariate encoders",
+      "types": [
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Anomaly score"
+      ],
+      "output_detail": null,
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Varies by version",
+      "series_detail": "One encoder for single series and another across series",
+      "covariates": null,
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Synthetic waveforms and other data not named; amount not stated",
@@ -1556,6 +2788,21 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Convolutional",
       "architecture_detail": "Tokenizer (VQVAE) of 1D convolutions with 256 codes; separate transformer for forecasting",
+      "types": [
+        "Forecasting",
+        "Reconstruction"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "Real public datasets for each task, such as Electricity, Weather and ETT, amount not stated",
@@ -1576,6 +2823,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Chronos-2 architecture, trained only on synthetic series",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "13 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": "Numeric or categorical",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Only synthetic univariate and multivariate series, amount not stated",
@@ -1596,6 +2859,24 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "T5-style encoder, patches of 8 steps, masked reconstruction, lightweight task heads",
+      "types": [
+        "Reconstruction",
+        "Embeddings"
+      ],
+      "outputs": [
+        "Single value",
+        "Embedding"
+      ],
+      "output_detail": "The rebuilt series, one value per step",
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 1230000000,
       "training_data": "Time Series Pile, 13M series with 1.23B timestamps from public datasets, some of them synthetic",
@@ -1616,6 +2897,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Patches of 32 steps, latent state fed back for long horizons",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "4.2M series from GIFT-Eval, Chronos mixtures of real series and synthetic KernelSynth (20% of training)",
@@ -1638,6 +2935,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Masked encoder, several patch sizes, attention across variates, mixture distribution output",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Mixture of four types of distribution, from which futures are sampled",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [
+        "512 tokens of 8 to 128 steps each, shared with the forecast and other series."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Only real",
       "training_points": 27646462733,
       "training_data": "LOTSA, 27.6B observations from nine domains",
@@ -1660,6 +2973,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": null,
       "architecture_detail": null,
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 16336,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": null,
       "training_points": null,
       "training_data": null,
@@ -1680,6 +3009,24 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Patches of 16 steps, 20 layers, 99-quantile head",
+      "types": [
+        "Forecasting",
+        "Reconstruction"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "99 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "It includes the forecast, so the history is shorter."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Selected GIFT-Eval-Pretrain datasets, synthetic KernelSynth series, mixtures of real series (TSMixup), amount not stated",
@@ -1700,6 +3047,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "30 Conformer blocks (attention plus convolution), overlapping patches, 99-quantile head",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "99 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "GIFT-Eval-Pretrain subset, TSMixup mixtures, synthetic KernelSynth and 0.5M CauKer series, total not stated",
@@ -1721,6 +3084,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "T5-style blocks, attention across time and channels, flow matching, 16-step patches",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Possible futures, sampled from the model",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit.",
+        "Its Hugging Face cards say 512."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "83M rows of real and synthetic series, following the Chronos-2 data recipe",
@@ -1739,6 +3119,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "MLP or mixer",
       "architecture_detail": "Mixture of mixer experts, 1M to 35M parameters, gated attention, multi-quantile head",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "Number of quantiles not stated",
+      "max_context": 3072,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length.",
+        "One version per length, and this is the longest."
+      ],
+      "series": "Varies by version",
+      "series_detail": "Reads each series alone as released, although its code can mix them",
+      "covariates": "Only with an add-on",
+      "covariates_detail": "Only after further training",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "GIFT-Eval-Pretrain, GIFT-Eval training split and synthetic series based on KernelSynth, amount not stated",
@@ -1759,6 +3156,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "14 blocks, 32-step patches, context up to 32,768 steps, 9 quantiles, univariate",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "About 40M synthetic series, then 30M real series (GIFT-Eval-Pretrain, Chronos)",
@@ -1779,6 +3192,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "14 blocks, 16-step patches, gated bidirectional attention, 9 quantiles, univariate",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "Only with an add-on",
+      "covariates_detail": "Through a separate adapter",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Series from the authors' generator, then real series (GIFT-Eval-Pretrain, Chronos, BOOM), amount not stated",
@@ -1799,6 +3228,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "14 blocks, 16-step patches, gated bidirectional attention, 9 quantiles, univariate",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "Only with an add-on",
+      "covariates_detail": "Through a separate adapter",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Series from the authors' generator, then 178 real source sets (GIFT-Eval-Pretrain, Chronos), amount not stated",
@@ -1819,6 +3264,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "12 xLSTM blocks for time, attention across variates, 32-step patches, 9 quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Chronos and LOTSA series without fev-bench datasets, plus synthetic series, amount not stated",
@@ -1839,6 +3300,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "12 xLSTM blocks for time, attention across variates, 32-step patches, 9 quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Chronos, LOTSA and GIFT-Eval-Pretrain series, plus synthetic series, amount not stated",
@@ -1859,6 +3336,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "12 xLSTM blocks for time, attention across variates, 32-step patches, 9 quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Chronos and LOTSA series without GIFT-Eval data, plus synthetic series, amount not stated",
@@ -1879,6 +3372,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Image masked autoencoder (ViT) from ImageNet; nine quantile heads",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": null,
+      "no_context_limit": true,
+      "context_detail": [
+        "The model has no fixed limit.",
+        "The history is drawn as an image of fixed size."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Several series drawn in one image",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": 231000000000,
       "training_data": "LOTSA, more than 231B observations from several domains; starts from ImageNet weights",
@@ -1899,6 +3409,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Built on t0-gamma; distilled from Zitra-Titan-v3, a combination of four models",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "At least the quantiles 0.1, 0.5 and 0.9",
+      "max_context": 16384,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Its card is tagged as multivariate, without details",
+      "covariates": "Past and future",
+      "covariates_detail": "Also has built-in public holidays",
       "training_mix": null,
       "training_points": null,
       "training_data": null,
@@ -1919,6 +3445,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Chronos-2 fine-tuned with LoRA; architecture unchanged",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Fine-tuning on private business series; base model Chronos-2 used real and synthetic series, amount not stated",
@@ -1942,6 +3484,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Bidirectional attention, U-shaped with long skip connections; patches of 32",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "99 quantiles",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit.",
+        "It includes the forecast, so the history is shorter."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 78000000000,
       "training_data": "78B time points, mostly WeatherBench; also Monash and Chronos data, with 3.2B synthetic points",
@@ -1962,6 +3521,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Patches of 16, univariate, missing-value indicators, parallel multi-patch quantile prediction",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "70 real datasets (GIFT-Eval pretrain, Chronos, Quito) plus synthetic series, amount not stated",
@@ -1982,6 +3557,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Patches of 16; time attention, then attention across series through shared prototypes",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Real series (GIFT-Eval pretrain, Chronos, QuitoBench) plus synthetic single and multivariate series, amount not stated",
@@ -2002,6 +3593,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer",
       "architecture_detail": "Patches of 8; non-causal attention within blocks, causal attention between blocks",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 2688,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": 325000000000,
       "training_data": "325B time points from LOTSA, part of the Chronos datasets and synthetic series",
@@ -2022,6 +3629,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Reduced Chronos-2 with narrower feed-forward layers, patches of 16",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Further training on real series (GiftEvalPretrain); base model Chronos-2 used real and synthetic series, amount not stated",
@@ -2042,6 +3665,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Chronos-2 with further training and no architectural change, patches of 16",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Further training on real series (GiftEvalPretrain); base model Chronos-2 used real and synthetic series, amount not stated",
@@ -2062,6 +3701,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "TimesFM 2.5 with further training and no architectural change, patches of 32",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value",
+        "Quantiles"
+      ],
+      "output_detail": "Mean and 9 quantiles, 0.1 to 0.9",
+      "max_context": 16384,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": null,
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Further training on real series (GiftEvalPretrain); base model TimesFM-2.5 used real and synthetic series, amount not stated",
@@ -2082,6 +3738,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "TiRex-2 with further training; bidirectional xLSTM blocks and attention across series",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Further training on real series (GiftEvalPretrain); base model TiRex-2 used real and synthetic series, amount not stated",
@@ -2102,6 +3774,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Other",
       "architecture_detail": "Mixture of linear forecasters by frequency, selected by a Fourier-based gate",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "Real public datasets from Monash and PEMS, resampled to other frequencies, amount not stated",
@@ -2122,6 +3810,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Patches of 16, 64 points per pass, cross-attention to covariates",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Forecasts one series at a time, and can read others as covariates",
+      "covariates": "Past only",
+      "covariates_detail": "Read as extra series",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Part of the Chronos datasets and GIFT-Eval pretrain, plus proprietary synthetic data, amount not stated",
@@ -2142,6 +3846,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Distilled from Chronos-2, patches of 32, bidirectional attention, 21 quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "It was trained with 512 at most."
+      ],
+      "series": "Univariate",
+      "series_detail": "Its attention across series was not trained",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "8.25B points seen in distillation, from LOTSA, Time-300B (partly synthetic) and GIFT-Eval pretrain",
@@ -2162,6 +3883,25 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "One token per time step, U-shaped, five time scales, 12 layers",
+      "types": [
+        "Forecasting",
+        "Reconstruction",
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Quantiles",
+        "Class"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9, rebuilt values or classes",
+      "max_context": 4096,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 300000000000,
       "training_data": "About 300B observations from Chronos datasets, GiftEvalPretrain and synthetic series (10% of sampled sequences)",
@@ -2180,6 +3920,20 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Chronos-2 with a reasoning signal from a fine-tuned Gemma 3 4B",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9, and a written explanation",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Multivariate",
+      "series_detail": "Its reasoning step also reads all the series together",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "About 275,000 samples from GIFT-Eval training splits, with AI-written reasoning; base model Chronos-2 used real and synthetic series",
@@ -2198,6 +3952,20 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Timer-S1 (mixture of experts) with a reasoning signal from Gemma 3 4B",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9, and a written explanation",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": null,
+      "series_detail": "Its reasoning step reads all the series together, but its base model reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "About 275,000 samples from GIFT-Eval training splits, with AI-written reasoning; base model Timer-S1 used real and synthetic series",
@@ -2218,6 +3986,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "Convolutions with two attention layers, patches of 16 to 64, cross-attention decoder",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 4096,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "About 90% GiftEvalPretrain (real) and 10% synthetic series (TempoPFN, KernelSynth), amount not stated",
@@ -2238,6 +4022,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Patch size 24, attention across series, shifted attention for known covariates",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 1032,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": 34000000000,
       "training_data": "19B real points (GIFT-Eval-Pretrain subset), 11B from TSMixup, 4B synthetic from CauKer",
@@ -2258,6 +4058,22 @@ window.FEATURES_DATA = {
       "open_weights": null,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Five encoders with patch widths 2, 4 and 8, combined by weights",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": 251400000000,
       "training_data": "229.1B real observations (GIFT-Eval Pretrain) and 22.3B synthetic (MySTiC, their own generator)",
@@ -2278,6 +4094,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "24 layers, patch size 16, attention across series only in last layer",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together",
+      "covariates": "Past and future",
+      "covariates_detail": "Read as extra series",
       "training_mix": "Real and synthetic",
       "training_points": 2011770000000,
       "training_data": "About 2T observations, 24.5B of them real, the rest synthetic or augmented (CKD-GP and other generators)",
@@ -2298,6 +4130,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Patch size 32, 20 layers, causal normalization, nine quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 1024,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "About 600K real GIFT-Eval-Pretrain series, 5M from BOOM, 10M from TSMixup, 2M synthetic",
@@ -2320,6 +4168,22 @@ window.FEATURES_DATA = {
       "open_weights": "some",
       "architecture": "Hybrid",
       "architecture_detail": "Long convolution and DeltaNet (linear recurrent) layers, attention-based output head, no patching",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 230000000000,
       "training_data": "GIFT-Eval-Pretrain (about 4.5M series, 230B points) and 1M synthetic series",
@@ -2340,6 +4204,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Causal, point-wise input without patching, multi-quantile head, six layers",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 4096,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 173401568755,
       "training_data": "173.4B observations, about 109B real (Chronos corpus, GIFT-Eval-Pretrain) and 64.4B synthetic (CauKer)",
@@ -2364,6 +4244,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Causal attention over time and across series, patch size 16, 21 quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Public real series and synthetic series (55% synthetic in the last stage), amount not stated",
@@ -2384,6 +4280,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Convolutional",
       "architecture_detail": "Ten dilated causal convolution blocks, computed periodicity, quantile head, no attention",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "GIFT-Eval-Pretrain, KernelSynth and 250K other synthetic series; 150M samples drawn in training",
@@ -2402,6 +4314,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Standard patch transformer, 20 layers, contiguous patch masking, 99 quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "99 quantiles",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "4.5M real series (230B observations), 10M synthetic (KernelSynth) and 10M mixed (TSMixup)",
@@ -2422,6 +4350,20 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Unmodified standard transformer, patch size 32, nine quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": null,
+      "series_detail": null,
+      "covariates": null,
+      "covariates_detail": null,
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "Public real-world datasets, no synthetic series, amount not stated",
@@ -2442,6 +4384,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "Temporal transformer blocks interleaved with graph message passing, patch size 32",
+      "types": [
+        "Forecasting",
+        "Reconstruction"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together",
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": 103000000000,
       "training_data": "103B time points in 12.8M samples with causal graphs, from synthetic generators, GIFT-Eval-Pretrain and TSMixup",
@@ -2462,6 +4421,23 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": null,
       "architecture_detail": "Reads series as table rows; up to 9,984 past steps; 19 quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "19 quantiles, 0.05 to 0.95",
+      "max_context": 9984,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "Only the last 768 steps are read at full detail."
+      ],
+      "series": "Multivariate",
+      "series_detail": null,
+      "covariates": "Past and future",
+      "covariates_detail": "Numeric or categorical, also static",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Only synthetic, about 3.6M generated tables",
@@ -2482,6 +4458,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "State space or recurrent",
       "architecture_detail": "Linear RNN (GatedDeltaProduct), 10 layers with state-weaving; no patching; quantile output",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Only synthetic, about 10M generated series of up to 2,048 steps",
@@ -2500,6 +4492,20 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Other",
       "architecture_detail": "Ensemble of several foundation model paradigms with a neurosymbolic controller",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Possible futures, sampled from the model",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": null,
+      "series_detail": null,
+      "covariates": null,
+      "covariates_detail": null,
       "training_mix": null,
       "training_points": 1000000000000,
       "training_data": "Close to 1T financial data points at several frequencies",
@@ -2520,6 +4526,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "S4D state space layers alternating with causal attention; patches of 16",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles",
+      "max_context": 4096,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 13300000000,
       "training_data": "13.3B points of public and synthetic series; split not stated",
@@ -2540,6 +4562,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "State space or recurrent",
       "architecture_detail": "Six S4D blocks; one token per step; cross-attention in quantile head",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 1024,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 15850000000,
       "training_data": "15.85B observations from LOTSA subsets, four Chronos datasets and synthetic series",
@@ -2558,6 +4596,20 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-decoder",
       "architecture_detail": "Attention with residual connections, linear layer to the forecast window",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": "Intervals are added afterwards, from past errors",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "Past and future",
+      "covariates_detail": "Also events",
       "training_mix": null,
       "training_points": 100000000000,
       "training_data": "Over 100B data points from publicly available series in many domains",
@@ -2576,6 +4628,18 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": null,
       "architecture_detail": null,
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [],
+      "output_detail": null,
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": null,
+      "covariates_detail": null,
       "training_mix": null,
       "training_points": null,
       "training_data": null,
@@ -2594,6 +4658,20 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": null,
       "architecture_detail": null,
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": "Also intervals at the chosen levels",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Multivariate",
+      "series_detail": "Forecasts several series together when this option is on",
+      "covariates": "Past and future",
+      "covariates_detail": "Numeric or categorical",
       "training_mix": null,
       "training_points": null,
       "training_data": null,
@@ -2612,6 +4690,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Two encoder layers, one token per time step, calendar features",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 100,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "300,000 synthetic series of length 200, daily, weekly and monthly, with trend, seasonality and noise",
@@ -2634,6 +4728,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Non-overlapping patches, extra attention stage across channels",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 1024,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "No",
+      "covariates_detail": "Uses dates and times only",
       "training_mix": null,
       "training_points": 2400000000,
       "training_data": "2.4B time points in about 180,000 series, from internal and public sources in several domains",
@@ -2655,6 +4765,25 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Attention over time and variables, prompt and task tokens",
+      "types": [
+        "Forecasting",
+        "Reconstruction",
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Single value",
+        "Class"
+      ],
+      "output_detail": null,
+      "max_context": null,
+      "no_context_limit": true,
+      "context_detail": [
+        "The model has no fixed limit."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": null,
       "training_points": 35000000,
       "training_data": "Over 35M time steps from 38 public forecasting and classification datasets",
@@ -2673,6 +4802,23 @@ window.FEATURES_DATA = {
       "open_weights": null,
       "architecture": "Convolutional",
       "architecture_detail": "Dilated CNN encoder, patches of 5, adaptive bottlenecks, two decoders",
+      "types": [
+        "Reconstruction",
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Anomaly score"
+      ],
+      "output_detail": "From how much several reconstructions differ",
+      "max_context": 100,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": null,
       "training_points": 400000000,
       "training_data": "About 400M time points from Monash series, also with injected anomalies, and 12 anomaly detection datasets",
@@ -2693,6 +4839,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-decoder",
       "architecture_detail": "Patches of 64, register tokens, separate reconstruction and prediction decoders",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": 887000000,
       "training_data": "About 887M time points from public datasets, including parts of Monash, UEA and UCR",
@@ -2713,6 +4875,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "8 layers, patches of 96 steps, context up to 2880",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 2880,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": null,
       "training_points": 260000000000,
       "training_data": "260B time points, sources not stated",
@@ -2733,6 +4911,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "6-layer GPT-2 backbone; trend, seasonality and residual as separate inputs",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 336,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": null,
       "training_points": null,
       "training_data": null,
@@ -2743,7 +4937,7 @@ window.FEATURES_DATA = {
     {
       "name": "Moirai-MoE-1.0-R",
       "organization": "Salesforce AI Research",
-      "url": "https://huggingface.co/Salesforce/moirai-moe-1.0-R-base",
+      "url": "https://huggingface.co/Salesforce/moirai-moe-1.0-R-small",
       "date": "2024-11-01",
       "primary_task": "Forecasting",
       "domain": "General",
@@ -2754,6 +4948,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Mixture of 32 experts (2 active), patches of 16, attention across variates",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Mixture of four types of distribution, from which futures are sampled",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit.",
+        "Calculated from 512 tokens of 16 steps, which the forecast and other series may share."
+      ],
+      "series": "Multivariate",
+      "series_detail": null,
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Only real",
       "training_points": 27646462733,
       "training_data": "LOTSA, 27.6B observations from nine domains",
@@ -2777,6 +4988,24 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer",
       "architecture_detail": "Diffusion transformer with position, stride and block masks",
+      "types": [
+        "Forecasting",
+        "Reconstruction"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Possible futures, sampled from the model",
+      "max_context": 198,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit.",
+        "It includes the forecast, so the history is shorter."
+      ],
+      "series": "Multivariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": null,
       "training_points": 5000000000,
       "training_data": "About 5B time points from the Chronos datasets",
@@ -2797,6 +5026,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "State space or recurrent",
       "architecture_detail": "Two Mamba2 encoder layers, dilated convolutions, linear output layer",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Uses dates and times only",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Only synthetic series, 70% Gaussian process and 30% ForecastPFN generators; 420K batches of 64",
@@ -2818,6 +5063,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-decoder",
       "architecture_detail": "Patch length follows the period of each series, parallel decoding",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 480,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "Public datasets, including parts of Monash, UEA and UCR, amount not stated",
@@ -2836,6 +5097,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "State space or recurrent",
       "architecture_detail": "Mixture of small recurrent experts, chosen by a gating network from context",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": null,
+      "no_context_limit": true,
+      "context_detail": [
+        "The model has no fixed limit.",
+        "Trained with 500 steps."
+      ],
+      "series": "Multivariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "About 600,000 simulated multivariate series from 34 chaotic and cyclic dynamical systems",
@@ -2856,6 +5134,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Mixture of 4 experts with patches of 36, 64, 96 and 120",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 2880,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": null,
       "training_points": null,
       "training_data": null,
@@ -2876,6 +5170,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-decoder",
       "architecture_detail": "Patches of 64, spectral masking, mixture of 128 prompts",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 1536,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": 83000000,
       "training_data": "About 83M time points, a subset of the UTSD collection from several domains",
@@ -2896,6 +5206,24 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "50 layers, patches of 32, fine and coarse contexts read together",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value",
+        "Quantiles"
+      ],
+      "output_detail": "Mean and 9 quantiles, 0.1 to 0.9",
+      "max_context": 30720,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "Only the last 512 steps are read at full detail, the older ones as averages of 60."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 300000000000,
       "training_data": "Over 300B data points, half system monitoring, a third GIFT-Eval and Chronos data, 15% synthetic",
@@ -2916,6 +5244,24 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "25 layers, fine and coarse contexts, bidirectional attention over the coarse one",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value",
+        "Quantiles"
+      ],
+      "output_detail": "Mean and 15 quantiles, 0.01 to 0.99",
+      "max_context": 30720,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "Only the last 512 steps are read at full detail, the older ones as averages of 60."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "68% system monitoring data, 22.5% GIFT-Eval and Chronos data, 9.5% synthetic, amount not stated",
@@ -2936,6 +5282,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Fine context up to 4096 steps, coarse up to 512, calendar inputs",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "15 quantiles, 0.01 to 0.99",
+      "max_context": 30720,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "Only the last 4,096 steps are read at full detail, the older ones as averages of 60."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Uses dates and times only",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "System monitoring data at several resolutions plus synthetic series with seasonal patterns, amount not stated",
@@ -2954,6 +5317,20 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-decoder",
       "architecture_detail": "1D ResNet or transformer series encoder, labels encoded as bits",
+      "types": [
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Class"
+      ],
+      "output_detail": null,
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": null,
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Reads labeled example series, not covariates",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Synthetic classification tasks made by mixing pairs of KernelSynth series, amount not stated",
@@ -2972,6 +5349,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "6-layer series encoder, adapter, 12-block classifier with latent memory",
+      "types": [
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Class"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "100,000 synthetic series (encoder), synthetic tasks (classifier), UCR training splits (adapter only)",
@@ -2992,6 +5385,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Patches of 16; attention over time, across series and to labeled examples",
+      "types": [
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Class"
+      ],
+      "output_detail": null,
+      "max_context": 1024,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Reads labeled example series, not covariates",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "7M synthetic classification tasks, made from 1.5M generated datasets",
@@ -3012,6 +5421,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-decoder",
       "architecture_detail": "Text and image encoders (BERT, ViT), flow matching decoder",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Possible futures, sampled from the model",
+      "max_context": 528,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": null,
+      "covariates_detail": "Reads text and images. Its pages do not mention numeric covariates",
       "training_mix": "Only real",
       "training_points": 1000000000,
       "training_data": "Over 1B time points from public datasets, with text descriptions written by GPT-4",
@@ -3032,6 +5457,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Convolutional",
       "architecture_detail": "Dilated convolutions in a learned time-frequency domain, encoder-only, complementary masks",
+      "types": [
+        "Reconstruction",
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Anomaly score"
+      ],
+      "output_detail": "From the gap between the series and its reconstruction",
+      "max_context": 100,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": 408000000,
       "training_data": "About 408M time points from a subset of the Monash repository, with injected anomalies",
@@ -3052,6 +5494,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "Alternating gated delta (linear recurrent) and attention blocks, patches of 16",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "Only the last 2,048 steps are read at full detail."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "Only with an add-on",
+      "covariates_detail": "Through a separate regression outside the network",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "56 real sources with licenses that allow release, about 50% synthetic windows, amount not stated",
@@ -3072,6 +5531,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Same design as Chronos-2, smaller size, patches of 16",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "13 quantiles",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "Past and future",
+      "covariates_detail": "Numeric or categorical",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Chronos and GIFT-Eval pretraining datasets plus synthetic series, amount not stated",
@@ -3092,6 +5567,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-decoder",
       "architecture_detail": "Text and image encoders (Qwen-0.5B, ViT), patches of 48, mixture of experts",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 576,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": null,
+      "covariates_detail": "Reads text. Its pages do not mention numeric covariates",
       "training_mix": "Only real",
       "training_points": 1000000000,
       "training_data": "MM-TS, about 1B time points from six domains, with plots, generated descriptions and news",
@@ -3112,6 +5603,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Diffusion model with a transformer denoiser; windows of 100 steps, adaptive thresholds",
+      "types": [
+        "Reconstruction",
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Anomaly score"
+      ],
+      "output_detail": "From how much several reconstructions differ",
+      "max_context": 100,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length."
+      ],
+      "series": "Multivariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 3000000,
       "training_data": "3M data points from public labeled multivariate series, partly synthetic",
@@ -3134,6 +5642,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "Attention encoder, state space decoder, normalizing flow output; patches of 48",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Possible futures, sampled from the model",
+      "max_context": 576,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "Public datasets from six domains, including parts of Monash, UEA and UCR, total not stated",
@@ -3154,6 +5678,20 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "6 layers, patches of 16; separate symbol encoder used in pretraining",
+      "types": [
+        "Embeddings"
+      ],
+      "outputs": [
+        "Embedding"
+      ],
+      "output_detail": null,
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only synthetic",
       "training_points": 50000000000,
       "training_data": "50B synthetic time points in 40M series, each paired with the formula that generated it",
@@ -3174,6 +5712,25 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Tabular model with an in-context transformer twice as wide as in TabPFN-3",
+      "types": [
+        "Forecasting",
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Distribution",
+        "Class"
+      ],
+      "output_detail": "Probability of each interval of values",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give.",
+        "It is a default that the user can change."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "Past and future",
+      "covariates_detail": "Only those whose future values are known",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Synthetic tables only; no time series, amount not stated",
@@ -3194,6 +5751,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Image masked autoencoder (ViT Base) from ImageNet, used without changes",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": null,
+      "no_context_limit": true,
+      "context_detail": [
+        "The model has no fixed limit.",
+        "The history is drawn as an image of fixed size."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "ImageNet photographs only; no time series, amount not stated",
@@ -3214,6 +5788,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer",
       "architecture_detail": "Mixture of 16 experts (4 active), patches of 48, attention across series",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "Any quantile, on request",
+      "max_context": 8160,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": null,
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": null,
       "training_points": null,
       "training_data": "TimeBench, then a 1B-point subset of the ROSE and LightGTS pretraining data, total not stated",
@@ -3236,6 +5826,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-decoder",
       "architecture_detail": "6 layers, patches of 64, attention through few intermediate tokens",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 1536,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": 67000000,
       "training_data": "About 67M time points, a subset of the UTSD collection from several domains",
@@ -3256,6 +5862,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "One shared block applied 12 times, patches of 16, 99 quantiles",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "99 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": null,
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Half GIFT-Eval pretraining data, half synthetic series, amount not stated",
@@ -3276,6 +5898,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Mixture of 8 experts, 2 active; 12 layers, patches of 8",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 4096,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": 98000000000,
       "training_data": "About 98B time points from Time-300B, filtered and balanced (with synthetic data), plus UTSD sensor data",
@@ -3296,6 +5934,20 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-decoder",
       "architecture_detail": "Mixture of experts, adaptive patch sizes, all future segments in parallel",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": 321000000000,
       "training_data": "BLAST, 321B observations, mostly climate and weather data, plus energy and over 300 public datasets",
@@ -3316,6 +5968,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "12 blocks with attention over time, variables and examples; patches of 8",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Probability of each interval of values",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "Past and future",
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "GIFT-Eval pretraining data plus synthetic series with covariates, amount not stated",
@@ -3336,6 +6004,23 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "12 layers, as BERT Base; patches of 4 to 36",
+      "types": [
+        "Reconstruction",
+        "Embeddings"
+      ],
+      "outputs": [
+        "Embedding"
+      ],
+      "output_detail": null,
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [
+        "512 patches of 4 to 36 steps each."
+      ],
+      "series": "Multivariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": 260000000000,
       "training_data": "260B time points, mainly from LOTSA, plus the UEA archive",
@@ -3359,6 +6044,23 @@ window.FEATURES_DATA = {
       "open_weights": "some",
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "A tokenizer turns each candlestick into coarse and fine discrete tokens",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Values turned into tokens, from which futures are sampled",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts.",
+        "This is the mini size, and the others read 512."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Reads the price and volume values of one asset together",
+      "covariates": "No",
+      "covariates_detail": "Uses dates and times only",
       "training_mix": "Only real",
       "training_points": 12000000000,
       "training_data": "Over 12 billion candlestick records from 45 exchanges, at seven sampling frequencies",
@@ -3379,6 +6081,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Convolutional",
       "architecture_detail": "12 blocks; causal convolutions, pooled MLP across series; patches of 16",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "Synthetic financial series plus general synthetic series (KernelSynth), no real market data, amount not stated",
@@ -3399,6 +6117,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Frozen 24-block base model, adapter with five small branches, patches of 16",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, 0.01 to 0.99",
+      "max_context": 8192,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": null,
       "training_mix": "Only synthetic",
       "training_points": null,
       "training_data": "KernelSynth series for the base model, 47,500 synthetic demand series for the adapter, total not stated",
@@ -3421,6 +6155,23 @@ window.FEATURES_DATA = {
       "open_weights": "some",
       "architecture": "Transformer",
       "architecture_detail": "Diffusion transformer with flow matching; history and forecast in one sequence",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Possible futures, sampled from the model",
+      "max_context": 1200,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length.",
+        "It goes from 250 to 1,200, by the time between candlesticks."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Reads the price and volume values of one asset together",
+      "covariates": "No",
+      "covariates_detail": "Uses the asset's identity and the calendar",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "About 3 billion candlestick bars, 4,830 instruments (stocks, cryptocurrencies), including validation and test periods",
@@ -3441,6 +6192,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "State space or recurrent",
       "architecture_detail": "Linear RNN (GatedDeltaProduct) based on TempoPFN, 3 layers, quantile output",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 2048,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit.",
+        "It includes the forecast, so the history is shorter."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "About ten million synthetic series, then panels simulated or resampled from real macroeconomic data (FRED-MD)",
@@ -3461,6 +6229,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "4 layers; a tokenizer turns weather and power values into discrete tokens",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Values turned into tokens, from which futures are sampled",
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Reads power and weather values together",
+      "covariates": "Past only",
+      "covariates_detail": "Past weather beside past power",
       "training_mix": "Only real",
       "training_points": 150000000000,
       "training_data": "About 150 billion multivariate time steps from over 126,000 United States wind sites (WIND Toolkit)",
@@ -3481,6 +6265,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-decoder",
       "architecture_detail": "Four encoder and two flow matching decoder blocks, patches of 4",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Possible futures, sampled from the model",
+      "max_context": 1344,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length."
+      ],
+      "series": "Univariate",
+      "series_detail": "Forecasts one series, the number of outages",
+      "covariates": "Past and future",
+      "covariates_detail": "Weather, past customer counts and calendar",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "United States county outage records every 15 minutes (2018–2024) with weather data, amount not stated",
@@ -3501,6 +6301,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Hybrid",
       "architecture_detail": "Causal attention, eight experts by frequency band, continuous-time decoder (neural differential equations)",
+      "types": [
+        "Forecasting",
+        "Reconstruction"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Only real",
       "training_points": 226000000000,
       "training_data": "About 226 billion time points from five public physiological datasets, including MIMIC-III Waveform and PTB-XL",
@@ -3519,6 +6336,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Built on TabPFN, with added position encodings for time and channel",
+      "types": [
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Class"
+      ],
+      "output_detail": null,
+      "max_context": 500,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts.",
+        "All the series share it."
+      ],
+      "series": "Multivariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Reads labeled example series, not covariates",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "About 140,000 real heart, brain and intensive care series; starts from TabPFN weights (synthetic tables)",
@@ -3539,6 +6373,24 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "16 layers, shared by text tokens and time series patches of 32",
+      "types": [
+        "Forecasting",
+        "Embeddings"
+      ],
+      "outputs": [
+        "Quantiles",
+        "Embedding"
+      ],
+      "output_detail": "21 quantiles, also text",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [
+        "4,096 tokens, shared with text."
+      ],
+      "series": "Multivariate",
+      "series_detail": null,
+      "covariates": null,
+      "covariates_detail": "Reads text. Its pages do not mention numeric covariates",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "About 12 billion series patches (GiftEvalPretrain, synthetic series) and 138 billion text tokens",
@@ -3561,6 +6413,23 @@ window.FEATURES_DATA = {
       "open_weights": "some",
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Qwen3 language model and a TimesFM-based model joined by shared attention layers",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value",
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9, also text",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [
+        "The paper says 4,096, without the unit."
+      ],
+      "series": "Multivariate",
+      "series_detail": null,
+      "covariates": null,
+      "covariates_detail": "Reads text. Its pages do not mention numeric covariates",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "2.2M series and text pairs, then 4.9M instruction samples, including CAF-7M and GIFT-Eval Pretrain",
@@ -3581,6 +6450,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Built on LLaMA-2-7B, with series values added to its vocabulary",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Values turned into tokens, also text",
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": null,
+      "series_detail": null,
+      "covariates": null,
+      "covariates_detail": "Reads text. Its pages do not mention numeric covariates",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "1M series slices from Monash and TFB, then 100,000 instruction samples, some of them synthetic",
@@ -3601,6 +6486,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "State space or recurrent",
       "architecture_detail": "S5 state space encoder with gated output, functional basis decoder",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 4096,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "Adds synthetic series made with the CauKer method to the training data, amount not stated",
@@ -3621,6 +6522,23 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "MLP or mixer",
       "architecture_detail": "TSMixer blocks (MLP with gated attention), one model per context and horizon",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The model always reads a window of this length.",
+        "One version per length, and this is the longest."
+      ],
+      "series": "Varies by version",
+      "series_detail": "Reads each series alone as released. Further training can make it mix them",
+      "covariates": "Only with an add-on",
+      "covariates_detail": "Only after further training",
       "training_mix": null,
       "training_points": null,
       "training_data": "About 1B samples, against about 700M for TTM-R2",
@@ -3639,6 +6557,22 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "TimesFM with separators between example series and no position encoding",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": null,
+      "series_detail": "Forecasts one series, with related series as examples",
+      "covariates": "No",
+      "covariates_detail": "Its official pages show no input for covariates, although they do not say it is impossible",
       "training_mix": "Real and synthetic",
       "training_points": null,
       "training_data": "TimesFM training data (90% real, 10% synthetic), then more training with example series, amount not stated",
@@ -3659,6 +6593,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "TimesFM 1.0 with further training and no architectural change",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 512,
+      "no_context_limit": false,
+      "context_detail": [
+        "The maximum that its authors or its configuration give."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": null,
+      "covariates_detail": null,
       "training_mix": "Real and synthetic",
       "training_points": 90000000,
       "training_data": "Over 90M points of real prices; base model TimesFM-1.0 used real and synthetic series",
@@ -3679,6 +6629,22 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, decoder-only",
       "architecture_detail": "Grouped-query attention, with an output head for extreme values",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Distribution"
+      ],
+      "output_detail": "Mixture of Student's t distributions",
+      "max_context": 32,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "No",
+      "covariates_detail": "Uses dates and times only",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "21 public datasets of several domains, then 6 more with short histories, amount not stated",
@@ -3697,6 +6663,20 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "4 PatchTST-style layers whose normalization depends on the sampling frequency",
+      "types": [
+        "Embeddings"
+      ],
+      "outputs": [
+        "Embedding"
+      ],
+      "output_detail": null,
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "No",
+      "covariates_detail": "Reads the sampling frequency",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "Five public datasets on bearings and turbofan engines, amount not stated",
@@ -3717,6 +6697,19 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer",
       "architecture_detail": "Built on Bagel-7B, a model that reads and generates images",
+      "types": [
+        "Forecasting",
+        "Reconstruction"
+      ],
+      "outputs": [],
+      "output_detail": "An image of the series, turned back into values, or text",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Multivariate",
+      "series_detail": "Several series drawn in one image",
+      "covariates": null,
+      "covariates_detail": "Reads text. Its pages do not mention numeric covariates",
       "training_mix": "Only real",
       "training_points": null,
       "training_data": "10,000 forecasting and gap-filling samples from GIFT-Eval data, and 9,409 questions with answers",
@@ -3735,6 +6728,20 @@ window.FEATURES_DATA = {
       "open_weights": true,
       "architecture": "Transformer, encoder-only",
       "architecture_detail": "Chronos-2, kept unchanged, joined with text summaries by gated attention",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": "The forecast of Chronos-2, adjusted with text",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": null,
+      "covariates_detail": "Reads text. Its pages do not mention numeric covariates",
       "training_mix": null,
       "training_points": null,
       "training_data": null,
@@ -3753,9 +6760,23 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": "Transformer",
       "architecture_detail": "Chronos-2 and Qwen3.5-9B, joined in both directions by attention layers",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "21 quantiles, also text",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": "Multivariate",
+      "series_detail": "Attention across series",
+      "covariates": null,
+      "covariates_detail": "Reads text. Its pages do not mention numeric covariates",
       "training_mix": "Real and synthetic",
       "training_points": null,
-      "training_data": "573,653 samples of real and synthetic series with text and written reasoning, from 12 domains",
+      "training_data": "502,586 training samples of real and synthetic series with text and written reasoning, from 12 domains",
       "training_amount": true,
       "highlight": "The authors pass information both ways. The language model reads the series through the forecasting model, and its reasoning then guides the forecast.",
       "on_leaderboard": false
@@ -3771,11 +6792,137 @@ window.FEATURES_DATA = {
       "open_weights": false,
       "architecture": null,
       "architecture_detail": null,
+      "types": [
+        "Forecasting",
+        "Classes or anomalies"
+      ],
+      "outputs": [
+        "Distribution",
+        "Class"
+      ],
+      "output_detail": "Probability of each interval of values",
+      "max_context": null,
+      "no_context_limit": false,
+      "context_detail": [],
+      "series": null,
+      "series_detail": "One target column per table",
+      "covariates": "Past and future",
+      "covariates_detail": "Only those whose future values are known",
       "training_mix": null,
       "training_points": null,
       "training_data": null,
       "training_amount": false,
       "highlight": "The authors say it learns from tables of up to 10 million rows, ten times more than TabPFN-3.5, and answers up to 100 times faster on large tables.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "SeqFM-25M",
+      "organization": "INIT Grupa",
+      "url": "https://huggingface.co/init-grupa/SeqFM-25M",
+      "date": "2026-12-28",
+      "primary_task": "Forecasting",
+      "domain": "General",
+      "parameters": [
+        24816160
+      ],
+      "open_weights": true,
+      "architecture": "Transformer, decoder-only",
+      "architecture_detail": "Patches of 32, 12 layers, simple candidate forecasts as extra inputs",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts."
+      ],
+      "series": "Univariate",
+      "series_detail": "Accepts several series, but reads each one alone",
+      "covariates": "Past and future",
+      "covariates_detail": "Only those whose future values are known",
+      "training_mix": "Real and synthetic",
+      "training_points": null,
+      "training_data": "121 groups of real series (GIFT-Eval-Pretrain, Simons-Pretrain, public statistics) plus synthetic series; amount not stated",
+      "training_amount": false,
+      "highlight": "Its README says that the model also reads simple candidate forecasts with their past errors, and uses covariates only as far as they improved its own forecasts over the history.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "Syn1-Hybrid-10M",
+      "organization": "Syn Research",
+      "url": "https://huggingface.co/ravlad/Syn1-Hybrid-10M",
+      "date": "2027-01-02",
+      "primary_task": "Forecasting",
+      "domain": "General",
+      "parameters": [
+        9910000
+      ],
+      "open_weights": true,
+      "architecture": "Transformer",
+      "architecture_detail": "Causal attention, patches of 4, 8 and 16, separate covariate adapter",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Quantiles"
+      ],
+      "output_detail": "9 quantiles, 0.1 to 0.9",
+      "max_context": 32768,
+      "no_context_limit": false,
+      "context_detail": [
+        "Longer series are cut to this length or read in parts.",
+        "With patches of 16 steps, and less with smaller ones."
+      ],
+      "series": "Univariate",
+      "series_detail": null,
+      "covariates": "Past and future",
+      "covariates_detail": "Through a separate adapter",
+      "training_mix": "Real and synthetic",
+      "training_points": null,
+      "training_data": "GIFT-Eval-Pretrain, eight Chronos training datasets and synthetic series; amount not stated",
+      "training_amount": false,
+      "highlight": "Its model card says that covariates go through a separate adapter of 1.75M parameters, which is skipped when no covariate is given.",
+      "on_leaderboard": false
+    },
+    {
+      "name": "VOLT",
+      "organization": "Tsinghua University",
+      "url": "https://arxiv.org/abs/2612.10678",
+      "date": "2026-12-07",
+      "primary_task": "Forecasting",
+      "domain": "Energy",
+      "parameters": [
+        97000000
+      ],
+      "open_weights": false,
+      "architecture": "Transformer, encoder-decoder",
+      "architecture_detail": "Patches of 32, mixture of 12 experts, recurrent connector before the decoder",
+      "types": [
+        "Forecasting"
+      ],
+      "outputs": [
+        "Single value"
+      ],
+      "output_detail": null,
+      "max_context": 864,
+      "no_context_limit": false,
+      "context_detail": [
+        "The longest length used in training, not a stated limit.",
+        "It was trained with 864 steps, and the authors say that it accepts other lengths."
+      ],
+      "series": "Univariate",
+      "series_detail": "Forecasts one series at a time, and can read others as covariates",
+      "covariates": "Past and future",
+      "covariates_detail": "Weather variables, with their forecasts for the future",
+      "training_mix": "Only real",
+      "training_points": 81597024,
+      "training_data": "432 series of load, solar and wind power, about 81.6M time steps, from several countries",
+      "training_amount": true,
+      "highlight": "The authors say one model covers load, solar and wind power, and finds the weather information most related to each target, so that it can forecast new sites without training on them.",
       "on_leaderboard": false
     }
   ]

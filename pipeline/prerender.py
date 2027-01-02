@@ -393,6 +393,11 @@ def format_size(value: int) -> str:
     return (str(math.floor(tenths / 10 + 0.5)) if whole else format_score(tenths / 10)) + letter
 
 
+def format_steps(value: int) -> str:
+    """32,768, as formatSteps() in assets/js/models.js."""
+    return f"{value:,}".replace(",", "," if language == "en" else ".")
+
+
 def models_table(features: dict) -> str:
     """Every release, newest first. Those without a date go last. All the details are in the
     HTML; on the Models page, models.js shows the longer ones on request instead."""
@@ -400,16 +405,26 @@ def models_table(features: dict) -> str:
     text = lambda value: escape(t(value)) if value else none
 
     def two_lines(value: str | None, detail: str | None) -> str:
-        first = text(value) if value or not detail else ""
-        return f'<td>{first}' + (f'<span class="cell-detail">{escape(t(detail))}</span>' if detail else "") + "</td>"
+        return with_detail(escape(t(value)) if value else "", escape(t(detail)) if detail else "")
+
+    def with_detail(value: str, detail: str) -> str:
+        first = value or ("" if detail else none)
+        return f'<td>{first}' + (f'<span class="cell-detail">{detail}</span>' if detail else "") + "</td>"
+
+    join = lambda values: escape(", ".join(map(t, values)))
+
+    def context(m: dict) -> str:
+        value = format_steps(m["max_context"]) if m["max_context"] else escape(t("No fixed limit")) if m["no_context_limit"] else ""
+        return with_detail(value, escape(" ".join(map(t, m["context_detail"]))))
 
     arrow = '<span aria-hidden="true">&nbsp;&nbsp;</span>'
     head = "".join(
         f'<th scope="col"{extra}>{t(name)}{mark}</th>' for name, extra, mark in [
             ("Model", ' class="sticky"', arrow), ("Organization", "", arrow),
             ("Released", ' aria-sort="descending"', '<span aria-hidden="true">&nbsp;▼</span>'),
-            ("Primary task", "", arrow), ("Domain", "", arrow), ("Parameters", "", arrow),
+            ("Primary task", "", arrow), ("Type", "", arrow), ("Domain", "", arrow), ("Parameters", "", arrow),
             ("Open weights", ' class="center"', arrow), ("Architecture", "", arrow),
+            ("Output", "", arrow), ("Max. context", "", arrow), ("Series", "", arrow), ("Covariates", "", arrow),
             ("Training data", "", arrow), ("What is different, according to its authors", "", "")])
     ordered = sorted(sorted(features["releases"], key=lambda m: name_key(m["name"])),
                      key=lambda m: m["date"] or "", reverse=True)
@@ -422,9 +437,12 @@ def models_table(features: dict) -> str:
             f'<th scope="row" class="sticky">{link(m["url"], m["name"])}</th>'
             f'<td>{escape(t_name(m["organization"])) if m["organization"] else none}</td>'
             f'<td>{time_tag(m["date"]) if m["date"] else none}</td><td>{text(m["primary_task"])}</td>'
-            f'<td>{text(m["domain"])}</td>'
+            f'<td>{join(m["types"]) or none}</td><td>{text(m["domain"])}</td>'
             f'<td>{", ".join(map(format_size, m["parameters"])) or none}</td><td class="center">{open_weights}</td>'
-            f'{two_lines(m["architecture"], m["architecture_detail"])}{two_lines(m["training_mix"], m["training_data"])}'
+            f'{two_lines(m["architecture"], m["architecture_detail"])}'
+            f'{with_detail(join(m["outputs"]), escape(t(m["output_detail"])) if m["output_detail"] else "")}{context(m)}'
+            f'{two_lines(m["series"], m["series_detail"])}{two_lines(m["covariates"], m["covariates_detail"])}'
+            f'{two_lines(m["training_mix"], m["training_data"])}'
             f'<td>{f"""<span class="cell-text">{text(m["highlight"])}</span>""" if m["highlight"] else none}</td></tr>')
     return f"<thead><tr>{head}</tr></thead>\n<tbody>\n" + "\n".join(rows) + "\n</tbody>"
 

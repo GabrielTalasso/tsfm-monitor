@@ -22,16 +22,16 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Time Series Foundation Models Monitor, with releases, performance, weights and news">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Sundial, versiones y resultados de los modelos de series temporales | TSFM Monitor", "description": "Sundial, modelos fundacionales de series temporales (Tsinghua University), con lanzamientos, tamaños, arquitectura, pesos abiertos y resultados en leaderboards públicos.", "inLanguage": "es", "dateModified": "2026-12-31", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "es", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://tsfm-monitor.com/es/"}, "url": "https://tsfm-monitor.com/es/models/sundial.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Sundial, versiones y resultados de los modelos de series temporales | TSFM Monitor", "description": "Sundial, modelos fundacionales de series temporales (Tsinghua University), con lanzamientos, tamaños, arquitectura, pesos abiertos y resultados en leaderboards públicos.", "inLanguage": "es", "dateModified": "2027-01-02", "isPartOf": {"@type": "WebSite", "name": "TSFM Monitor", "alternateName": "Time Series Foundation Models Monitor", "inLanguage": "es", "author": {"@type": "Person", "name": "Gabriel Talasso", "url": "https://gabrieltalasso.github.io/", "sameAs": ["https://www.linkedin.com/in/gabriel-ukstin-talasso/"]}, "url": "https://tsfm-monitor.com/es/"}, "url": "https://tsfm-monitor.com/es/models/sundial.html"}</script>
 <!-- /prerender:head -->
     <link rel="icon" href="../../favicon.ico" sizes="48x48">
     <link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
     <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
-    <link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-31e">
-    <script src="../../assets/js/theme.js?v=2026-12-31e"></script>
-    <script src="../../data/i18n/es.js?v=2026-12-31e" defer></script>
-    <script src="../../assets/js/links.js?v=2026-12-31e" defer></script>
-    <script src="../../assets/js/analytics.js?v=2026-12-31e" defer></script>
+    <link rel="stylesheet" href="../../assets/css/style.css?v=2027-01-02">
+    <script src="../../assets/js/theme.js?v=2027-01-02"></script>
+    <script src="../../data/i18n/es.js?v=2027-01-02" defer></script>
+    <script src="../../assets/js/links.js?v=2027-01-02" defer></script>
+    <script src="../../assets/js/analytics.js?v=2027-01-02" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -86,9 +86,9 @@
       <section class="panel is-wide" aria-labelledby="models-heading">
       <h2 id="models-heading">Características de los modelos</h2>
       <div class="panel-body">
-      <div class="table-scroll"><table id="models" aria-labelledby="models-heading"><thead><tr><th scope="col" class="sticky">Modelo<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Organización<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" aria-sort="descending">Lanzamiento<span aria-hidden="true">&nbsp;▼</span></th><th scope="col">Tarea principal<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Dominio<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Parámetros<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" class="center">Pesos abiertos<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Arquitectura<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Datos de entrenamiento<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Qué es diferente, según sus autores</th></tr></thead>
+      <div class="table-scroll"><table id="models" aria-labelledby="models-heading"><thead><tr><th scope="col" class="sticky">Modelo<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Organización<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" aria-sort="descending">Lanzamiento<span aria-hidden="true">&nbsp;▼</span></th><th scope="col">Tarea principal<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Tipo<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Dominio<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Parámetros<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col" class="center">Pesos abiertos<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Arquitectura<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Salida<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Contexto máx.<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Series<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Covariables<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Datos de entrenamiento<span aria-hidden="true">&nbsp;&nbsp;</span></th><th scope="col">Qué es diferente, según sus autores</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="sticky"><a href="https://huggingface.co/thuml/sundial-base-128m">Sundial Base 128M</a></th><td>Tsinghua University</td><td><time datetime="2025-05-13">2025-05-13</time></td><td>Pronóstico</td><td>General</td><td>128M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sí</span></span></td><td>Transformer, solo decoder<span class="cell-detail">12 capas, patches de 16 pasos, salida por flow matching (TimeFlow Loss)</span></td><td>Reales y sintéticos<span class="cell-detail">TimeBench, 1,032 billones de puntos, 99,95% reales (sobre todo datos meteorológicos ERA5) y 0,05% sintéticos</span></td><td><span class="cell-text">Presentado como un modelo generativo que aprende la distribución del siguiente patch por flow matching, sin convertir los valores en tokens discretos ni suponer una distribución, y muestrea varios futuros posibles.</span></td></tr>
+<tr><th scope="row" class="sticky"><a href="https://huggingface.co/thuml/sundial-base-128m">Sundial Base 128M</a></th><td>Tsinghua University</td><td><time datetime="2025-05-13">2025-05-13</time></td><td>Pronóstico</td><td>Pronóstico</td><td>General</td><td>128M</td><td class="center"><span><span aria-hidden="true">√</span><span class="visually-hidden">Sí</span></span></td><td>Transformer, solo decoder<span class="cell-detail">12 capas, patches de 16 pasos, salida por flow matching (TimeFlow Loss)</span></td><td>Distribución<span class="cell-detail">Futuros posibles, sorteados del modelo</span></td><td>2.880<span class="cell-detail">El máximo que indican sus autores o su configuración.</span></td><td>Univariado<span class="cell-detail">Acepta varias series, pero lee cada una por separado</span></td><td>No</td><td>Reales y sintéticos<span class="cell-detail">TimeBench, 1,032 billones de puntos, 99,95% reales (sobre todo datos meteorológicos ERA5) y 0,05% sintéticos</span></td><td><span class="cell-text">Presentado como un modelo generativo que aprende la distribución del siguiente patch por flow matching, sin convertir los valores en tokens discretos ni suponer una distribución, y muestrea varios futuros posibles.</span></td></tr>
 </tbody></table></div>
       </div>
       </section>
@@ -114,7 +114,7 @@
         <a class="support-button" href="https://buymeacoffee.com/tsfmmonitor"><span>Invítame a un café <span aria-hidden="true">→</span></span></a>
         <p>Las donaciones ayudan a mantener este sitio en línea y gratuito.</p>
       </div>
-      <p><!-- prerender:updated -->Última actualización <time datetime="2026-12-31">2026-12-31</time>.<!-- /prerender:updated --> Sitio mantenido por <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
+      <p><!-- prerender:updated -->Última actualización <time datetime="2027-01-02">2027-01-02</time>.<!-- /prerender:updated --> Sitio mantenido por <a href="https://gabrieltalasso.github.io/">Gabriel Talasso</a>.</p>
       <p>Las puntuaciones provienen de leaderboards públicos, citados en la <a href="../leaderboard.html#sources-heading">página del leaderboard</a>.</p>
     </footer>
   </body>

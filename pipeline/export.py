@@ -26,7 +26,7 @@ OPEN_WEIGHTS = {"yes": True, "no": False, "": None}
 def main() -> None:
     registry = {m["model_id"]: m for m in csv.DictReader(open(DATA / "models.csv"))}
     sources: dict[str, dict] = {}
-    scores: dict[str, dict] = {}  # model_id -> task -> (score, [source ids])
+    scores: dict[str, dict] = {}  # model_id -> task -> (score, [source ids], score before rounding)
     for task in MIN_SOURCES:
         for s in json.loads((DATA / "records" / f"{task}-sources.json").read_text()):
             entry = sources.setdefault(s["id"], {"id": s["id"], "name": s["name"], "tasks": [], "url": s["url"],
@@ -35,13 +35,15 @@ def main() -> None:
             entry["retrieved"] = max(entry["retrieved"], s["retrieved"])
         for r in csv.DictReader(open(DATA / "scores" / f"{task}.csv")):
             if r["ranked"] == "True":
-                scores.setdefault(r["model_id"], {})[task] = (float(r["score"]), sorted(json.loads(r["per_source"])))
+                scores.setdefault(r["model_id"], {})[task] = (float(r["score"]), sorted(json.loads(r["per_source"])),
+                                                            float(r["score_exact"]))
 
     models = []
     for mid, by_task in scores.items():
         m = registry[mid]
         task_scores = {t: by_task[t][0] if t in by_task else None for t in MIN_SOURCES}
-        overall = (round(sum(task_scores.values()) / len(task_scores), 1)
+        # From the scores before rounding, so that the average is not rounded twice.
+        overall = (round(sum(v[2] for v in by_task.values()) / len(task_scores), 1)
                    if all(v is not None for v in task_scores.values()) else None)
         models.append({"name": m["name"], "organization": m["organization"], "url": m["url"] or None,
                        "open_weights": OPEN_WEIGHTS[m["open_weights"]],

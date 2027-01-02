@@ -14,6 +14,7 @@ python3 -m pipeline.evidence     # model links per source entry, to review new n
 python3 -m pipeline.export       # scores + registry -> data/leaderboard.js (read by the site)
 python3 -m pipeline.timeline     # data/releases.csv -> data/timeline.js (read by the site)
 python3 -m pipeline.features     # data/releases.csv, features.csv, models.csv -> data/features.js (read by the site)
+python3 -m pipeline.pages        # official pages of each new model -> cache/<date>/, text only (not in git)
 python3 -m pipeline.prerender    # data/*.js -> the HTML pages, robots.txt, sitemap.xml
 ```
 
@@ -21,6 +22,7 @@ python3 -m pipeline.prerender    # data/*.js -> the HTML pages, robots.txt, site
 - TIME downloads about 5,500 small files. When Hugging Face rate-limits the requests, the run waits and resumes from the cache.
 - `check_lists` reads every row of kind `list` in `data/model-sources.csv` and compares it with the site's models, papers, repositories and News, and with the list's previous snapshot in `data/snapshots/<date>/lists/` (ignored by git). It prints the entries that are new and not on the site; `--all` adds the older ones, `--only <ids>` runs some lists. Broad paper lists are filtered to entries that look related to foundation or pretrained models, and the output says so. A list that cannot be read is reported as FAILED and the command ends with an error. It needs only the Python standard library. A list only points to a model: the values on the site are read on the developer's page.
 
+- `pages` saves the official pages of each release that has none yet, with an `index.json` that gives the link, the file and the date of each one. `--add "<release>" <url>` saves an extra page and `--check` lists what is missing. Of a PDF it keeps only the text, and it needs `pdftotext` (poppler-utils) for that. The pages belong to their authors: they stay on the machine that runs it.
 - `prerender` writes the lists and tables into the HTML pages, because most AI crawlers do not run JavaScript. Run it last, after every change to `data/leaderboard.js`, `data/timeline.js`, `data/features.js`, `data/news.js` or `data/i18n/*.js`, and after changing the version tags. It replaces only the text between the `prerender` markers. Its markup repeats what the page scripts draw: when one changes, change the other.
 - Languages: the English pages are in the repository root, Portuguese in `pt/` and Spanish in `es/`. The text of each page is written by hand in each folder. Texts from the data and the page scripts are translated in `data/i18n/<language>.js`, keyed by the English text. `prerender` lists the texts that have no translation; they show in English until one is added. `python3 -m pipeline.prerender pt` writes one language only.
 - `prerender` also writes the pages of the main model families, `models/<id>.html`, whole and in every language. The families are in `FAMILIES` in `pipeline/prerender.py`; their models are those with the same `family` and `organization` in `data/models.csv`, so fill in `family` when adding a model to one of them.
@@ -35,10 +37,10 @@ python3 -m pipeline.prerender    # data/*.js -> the HTML pages, robots.txt, site
 | `data/records/<task>-sources.json` | Source metadata and retrieval date. |
 | `data/models.csv` | Foundation models: one row per model and size. `url` is the official page the site links to: the weights page the developer publishes (usually Hugging Face), or the developer's own page when there are no public weights. `open_weights` is `yes` when that page holds downloadable weight files (sometimes after accepting terms), `no` when the developer publishes none (an API-only model, or a model card without files), and empty when not checked; `open_weights_checked` is the date of the check. `parameters` is the size of the model, a whole number, and `parameters_source` says where it was read; both are empty when no page states it. |
 | `data/model-sources.csv` | Where the models come from: `list` rows are the curated lists that `check_lists` reads, `primary` rows are the kinds of page where the values are read. `prerender` writes it as the Sources table at the end of the Models page. `retrieved` is the date each one was last checked. |
-| `data/features.csv` | The characteristics on the Models page, curated by hand: one row per release, with its primary task, domain, architecture, what its authors present as different, and the pages that were opened. Column details and the allowed values are in `pipeline/features.py`. |
+| `data/features.csv` | The characteristics on the Models page, curated by hand: one row per release, with its primary task, domain, architecture, type, output, maximum context, series, covariates, what its authors present as different, and the pages that were opened. Column details and the allowed values are in `pipeline/features.py`. |
 | `data/releases.csv` | The releases on the timeline and on the Models page, curated by hand: one row per release, with its date (empty when not verified; the release is then on the Models page only) and where the date comes from, a one-sentence purpose, the arXiv paper and the models it covers. Column details are in `pipeline/timeline.py`. |
 | `data/aliases.csv` | Links each source name to a `model_id`, with the evidence. An empty `model_id` means the entry was reviewed and left out; `note` says why. |
-| `data/scores/<task>.csv` | Task score, rank and per-source 0-100 values. |
+| `data/scores/<task>.csv` | Task score (`score` as shown, `score_exact` before rounding, used for the overall score), rank and per-source 0-100 values. |
 
 ## Weekly update
 

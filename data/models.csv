@@ -28,7 +28,7 @@ chronos-bolt-small,Chronos-Bolt Small,Chronos,Amazon,amazon/chronos-bolt-small,h
 chronos-bolt-tiny,Chronos-Bolt Tiny,Chronos,Amazon,amazon/chronos-bolt-tiny,https://huggingface.co/amazon/chronos-bolt-tiny,yes,2026-12-30,9000000,"model card, table of sizes"
 chronos-t5-base,Chronos-T5 Base,Chronos,Amazon,amazon/chronos-t5-base,https://huggingface.co/amazon/chronos-t5-base,yes,2026-12-20,200000000,"model card, table of sizes"
 chronos-t5-large,Chronos-T5 Large,Chronos,Amazon,amazon/chronos-t5-large,https://huggingface.co/amazon/chronos-t5-large,yes,2026-12-30,710000000,"model card, table of sizes"
-chronos-t5-mini,Chronos-T5 Mini,Chronos,Amazon,,https://huggingface.co/amazon/chronos-t5-tiny,yes,2026-12-30,20000000,"model card, table of sizes"
+chronos-t5-mini,Chronos-T5 Mini,Chronos,Amazon,,https://huggingface.co/amazon/chronos-t5-mini,yes,2027-01-02,20000000,"model card, table of sizes"
 chronos-t5-small,Chronos-T5 Small,Chronos,Amazon,amazon/chronos-t5-small,https://huggingface.co/amazon/chronos-t5-small,yes,2026-12-30,46000000,"model card, table of sizes"
 chronos-t5-tiny,Chronos-T5 Tiny,Chronos,Amazon,,https://huggingface.co/amazon/chronos-t5-tiny,yes,2026-12-30,8000000,"model card, table of sizes"
 ci-proto,ci-proto,ci-proto,Continuous Intelligence,ContinuousIntelligence/ci-proto,https://huggingface.co/ContinuousIntelligence/ci-proto,yes,2026-12-20,167190592,"config.json, parameters (model card: 167M)"
@@ -58,7 +58,7 @@ granite-patchtst-fm-r2,Granite PatchTST-FM r2,PatchTST-FM,IBM Research / Renssel
 gtt-large,GTT Large,,Siemens Technology and Tsinghua University,,https://github.com/cfeng783/GTT,yes,2026-12-30,57000000,"paper, Table 1"
 gtt-small,GTT Small,,Siemens Technology and Tsinghua University,,https://github.com/cfeng783/GTT,yes,2026-12-30,19000000,"paper, Table 1"
 gtt-tiny,GTT Tiny,,Siemens Technology and Tsinghua University,,https://github.com/cfeng783/GTT,yes,2026-12-30,7000000,"paper, Table 1"
-hart-36m,HART-36M,,(not stated by the source),,https://www.modelscope.cn/models/q935499957/HART-36M,yes,2026-12-20,36000000,"paper, abstract, and GitHub README"
+hart-36m,HART-36M,,"Guangdong University of Technology, Huawei Noah's Ark Lab and others",,https://www.modelscope.cn/models/q935499957/HART-36M,yes,2026-12-20,36000000,"paper, abstract, and GitHub README"
 hirondel-7m,Hirondel-7M,,Tncrd (Hugging Face account),,https://huggingface.co/Tncrd/Hirondel-7M,yes,2026-12-30,7500000,"model card, table of models (7.5M)"
 iamtime,iAmTime,iAmTime,Walmart Labs,anishsaha/iamtime-base-forecast,https://huggingface.co/anishsaha/iamtime-base-forecast,yes,2026-12-20,300000000,"paper, table of hyperparameters (300M)"
 ijon-0.0,IJON-0.0,,Forecast Intelligence Labs,,https://huggingface.co/forecast-intelligence-labs/IJON-0.0,no,2026-12-29,,
@@ -91,7 +91,7 @@ moirai-1.1-r-large,Moirai-1.1-R Large,Moirai,Salesforce AI Research,Salesforce/m
 moirai-1.1-r-small,Moirai-1.1-R Small,Moirai,Salesforce AI Research,Salesforce/moirai-1.1-R-small,https://huggingface.co/Salesforce/moirai-1.1-R-small,yes,2026-12-20,13827528,number of parameters in the weights file (safetensors total)
 moirai-2.0-r-small,Moirai-2.0-R Small,Moirai,Salesforce AI Research,Salesforce/moirai-2.0-R-small,https://huggingface.co/Salesforce/moirai-2.0-R-small,yes,2026-12-20,11400000,"paper, Table 1 (11.4M)"
 moirai-moe-1.0-r-base,Moirai-MoE-1.0-R Base,Moirai,Salesforce AI Research,,https://huggingface.co/Salesforce/moirai-moe-1.0-R-base,yes,2026-12-30,935000000,"paper, Table 1 (total parameters)"
-moirai-moe-1.0-r-small,Moirai-MoE-1.0-R Small,Moirai,Salesforce AI Research,,https://huggingface.co/Salesforce/moirai-moe-1.0-R-base,yes,2026-12-30,117000000,"paper, Table 1 (total parameters)"
+moirai-moe-1.0-r-small,Moirai-MoE-1.0-R Small,Moirai,Salesforce AI Research,,https://huggingface.co/Salesforce/moirai-moe-1.0-R-small,yes,2027-01-02,117000000,"paper, Table 1 (total parameters)"
 moment-1-base,MOMENT-1 Base,MOMENT,Auton Lab (Carnegie Mellon University),AutonLab/MOMENT-1-base,https://huggingface.co/AutonLab/MOMENT-1-base,yes,2026-12-20,125000000,"paper, Pre-training Setup (""approximately 125 (40, 385) million parameters"")"
 moment-1-large,MOMENT-1 Large,MOMENT,Auton Lab (Carnegie Mellon University),AutonLab/MOMENT-1-large,https://huggingface.co/AutonLab/MOMENT-1-large,yes,2026-12-30,385000000,"paper, Pre-training Setup (""approximately 125 (40, 385) million parameters"")"
 moment-1-small,MOMENT-1 Small,MOMENT,Auton Lab (Carnegie Mellon University),AutonLab/MOMENT-1-small,https://huggingface.co/AutonLab/MOMENT-1-small,yes,2026-12-30,40000000,"paper, Pre-training Setup (""approximately 125 (40, 385) million parameters"")"
@@ -147,8 +147,8 @@ tempopfn,TempoPFN,,University of Freiburg,,https://github.com/automl/TempoPFN,ye
 tic-fm,TIC-FM,,"Guangdong University of Technology, Huawei Noah's Ark Lab and others",,https://huggingface.co/Jwpqkh/TIC-FM,yes,2026-12-30,,
 tict,TiCT,,Visa Research,,https://sites.google.com/view/tsicl,yes,2026-12-30,,
 tifad,TiFAD,,"LITIS, INSA Rouen Normandie",vilhess/patch-anomaly-detector,https://huggingface.co/vilhess/patch-anomaly-detector,yes,2026-12-23,8000000,pull request 94 to TSB-AD by its developer (8M)
-time-moe-200m,Time-MoE 200M,Time-MoE,Maple728,Maple728/TimeMoE-200M,https://huggingface.co/Maple728/TimeMoE-200M,yes,2026-12-20,453000000,"paper, table of model sizes, column Total Params"
-time-moe-50m,Time-MoE 50M,Time-MoE,Maple728,Maple728/TimeMoE-50M,https://huggingface.co/Maple728/TimeMoE-50M,yes,2026-12-20,113000000,"paper, table of model sizes, column Total Params"
+time-moe-200m,Time-MoE 200M,Time-MoE,"Princeton University, Squirrel Ai Learning, Griffith University and Xiaohongshu",Maple728/TimeMoE-200M,https://huggingface.co/Maple728/TimeMoE-200M,yes,2026-12-20,453000000,"paper, table of model sizes, column Total Params"
+time-moe-50m,Time-MoE 50M,Time-MoE,"Princeton University, Squirrel Ai Learning, Griffith University and Xiaohongshu",Maple728/TimeMoE-50M,https://huggingface.co/Maple728/TimeMoE-50M,yes,2026-12-20,113000000,"paper, table of model sizes, column Total Params"
 time-rcd,Time-RCD,,Tsinghua University (SAIL),thu-sail-lab/Time-RCD,https://huggingface.co/thu-sail-lab/Time-RCD,yes,2026-12-20,37056643,safetensors.total on Hugging Face
 timedit-b-130m,TimeDiT-B,,University of Southern California,,https://arxiv.org/abs/2409.02322,no,2026-12-30,130000000,"paper, appendix (33M, 130M, 460M, 680M)"
 timedit-l-460m,TimeDiT-L,,University of Southern California,,https://arxiv.org/abs/2409.02322,no,2026-12-30,460000000,"paper, appendix (33M, 130M, 460M, 680M)"
@@ -213,7 +213,7 @@ tydflow-1.0-tiny,TydFlow-1.0 Tiny,TydFlow,Guanqiao Chen,chenguanqiao55/TydFlow-1
 unishape,UniShape,,"SCUT, A*STAR and Khalifa University",,https://github.com/qianlima-lab/UniShape,yes,2026-12-20,3100000,"arXiv 2601.06429, Table 1 (3.1M)"
 units-x128,UniTS x128,,"Harvard University, MIT Lincoln Laboratory and University of Virginia",,https://github.com/mims-harvard/UniTS,yes,2026-12-30,8240000,"paper, Table 14 (sizes x32 and x128)"
 units-x32,UniTS x32,,"Harvard University, MIT Lincoln Laboratory and University of Virginia",,https://github.com/mims-harvard/UniTS,yes,2026-12-30,1570000,"paper, Table 14 (sizes x32 and x128)"
-utopia-1.0-base,Utopia-1.0-Base,,Theylor Machado,,https://github.com/theylor999/Utopia,no,2026-12-29,,
+utopia-1.0-base,Utopia-1.0-Base,,Theylor Machado,theylor999/Utopia-1.0-Base,https://huggingface.co/theylor999/Utopia-1.0-Base,yes,2027-01-02,334273356,"model card (334,273,356, three networks together)"
 vetime-tsb-ad,VETime,VETime,"Tsinghua University, Huawei and Datadog",yyyang0/VETime_tsb-ad,https://huggingface.co/yyyang0/VETime_tsb-ad,yes,2026-12-23,157960000,"paper, Table 12 (157.96 M)"
 visionts-pp-base,VisionTS++ Base,VisionTS,Zhejiang University,Lefei/VisionTSpp,https://huggingface.co/Lefei/VisionTSpp,yes,2026-12-30,112000000,"paper, section Model Architecture (112M)"
 visit-1.0,VISIT-1.0,,(not stated by the source),,,,,,
@@ -277,3 +277,6 @@ timeomni-vl,TimeOmni-VL,,"Griffith University, Zhejiang University, NVIDIA and o
 migas-1.5,Migas 1.5,,Synthefy,Synthefy/migas-1.5,https://huggingface.co/Synthefy/migas-1.5,yes,2026-12-30,,
 timeomni-o1,TimeOmni-o1,,Tsinghua University and Shanghai Artificial Intelligence Laboratory,,https://github.com/OpenTSLab/TimeOmni-o1,no,2026-12-30,,
 tabpfn-4,TabPFN-4,TabPFN,Prior Labs,,https://docs.priorlabs.ai/changelog/tabpfn-4,no,2026-12-30,,
+seqfm-25m,SeqFM-25M,,INIT Grupa,init-grupa/SeqFM-25M,https://huggingface.co/init-grupa/SeqFM-25M,yes,2027-01-02,24816160,"model card (24,816,160)"
+syn1-hybrid-10m,Syn1-Hybrid-10M,,Syn Research,ravlad/Syn1-Hybrid-10M,https://huggingface.co/ravlad/Syn1-Hybrid-10M,yes,2027-01-02,9910000,"model card (9.91M, with the covariate adapter)"
+volt,VOLT,,Tsinghua University,,https://arxiv.org/abs/2612.10678,no,2027-01-02,97000000,"paper, Table VII (97M)"

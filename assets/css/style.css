@@ -700,6 +700,16 @@ thead button:focus-visible {
   max-width: 100%;
 }
 
+/* The button that opens the other filters, in line with the fields, and their row. */
+.more-filters {
+  align-self: flex-end;
+  height: 2.25rem;
+}
+
+#extra-filters {
+  flex-basis: 100%;
+}
+
 .filter label {
   color: var(--color-muted);
 }
@@ -716,10 +726,10 @@ thead button:focus-visible {
   font: inherit;
 }
 
-/* Columns, in order: model, organization, date, task, domain, size, open weights,
-   architecture, training data, what is different. Slightly smaller text, so that
-   every column fits a laptop screen. The Models page shows the details of the last
-   three on request (.is-compact); the family pages show them in the table. */
+/* Columns, in order: model, organization, date, task, type, domain, size, open weights,
+   architecture, output, context, series, covariates, training data, what is different.
+   Slightly smaller text; the table scrolls sideways. The Models page shows the details
+   of the last seven on request (.is-compact); the family pages show them in the table. */
 #models {
   font-size: 0.875rem;
 }
@@ -740,11 +750,11 @@ thead button:focus-visible {
   min-width: 0;
 }
 
-#models :is(td, th):is(:nth-child(8), :nth-child(9)) {
+#models :is(td, th):is(:nth-child(9), :nth-child(10), :nth-child(11), :nth-child(12), :nth-child(13), :nth-child(14)) {
   min-width: 11rem;
 }
 
-#models :is(td, th):nth-child(10) {
+#models :is(td, th):nth-child(15) {
   min-width: 20rem;
 }
 
@@ -753,8 +763,8 @@ thead button:focus-visible {
   vertical-align: top;
 }
 
-#models.is-compact :is(td, th):is(:nth-child(8), :nth-child(9), :nth-child(10)) {
-  min-width: 8.5rem;
+#models.is-compact :is(td, th):nth-child(n + 9) {
+  min-width: 7.5rem;
 }
 
 #models thead th {
